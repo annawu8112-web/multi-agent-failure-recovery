@@ -1,0 +1,100 @@
+{
+  "version": "7.0-minimal-316",
+  "mode": "minimal_316_supplement",
+  "status": "frozen_pending_execution",
+  "source_protocol": "phase2/protocol_v6_supplement",
+  "source_results": {
+    "v6": "phase2/results/supp_full_20261210",
+    "commit_time": "phase2/results/v5_commit_time_rescore_20261210",
+    "audit": "phase2/results/v5_independent_audit_20261210"
+  },
+  "config": {
+    "model": "deepseek-v4-pro",
+    "thinking": "enabled",
+    "reasoning_effort": "low",
+    "response_format": "json_object",
+    "max_output_tokens": 8192,
+    "max_output_tokens_diagnostic": 4096,
+    "input_byte_limit": 128000,
+    "input_byte_limit_diagnostic": 32000,
+    "timeout_s": 90,
+    "max_calls_per_outcome": 16,
+    "token_threshold_per_outcome": 120000,
+    "elapsed_threshold_s": 3600,
+    "max_calls_total": 12000,
+    "max_cost_usd_total": 50.0,
+    "consecutive_failure_stop": 3,
+    "transport_retries": 1,
+    "workers": 1,
+    "retries": 0,
+    "rates": {
+      "input_miss": 1.32,
+      "input_hit": 0.044,
+      "output": 3.96
+    }
+  },
+  "selection": {
+    "a": {
+      "tasks": [
+        "T02",
+        "T08"
+      ],
+      "faults": [
+        "incorrect_result",
+        "stale_output",
+        "action_timeout"
+      ],
+      "environments": [
+        "stable",
+        "external_note",
+        "external_payment",
+        "external_conflict"
+      ],
+      "repetitions": 3,
+      "methods": [
+        "M1",
+        "M2",
+        "M3",
+        "M3R"
+      ],
+      "expected_prefixes": 36,
+      "expected_branches": 144,
+      "mapping": "T02: stable+external_note; T08: external_payment+external_conflict; each task 6 configurations, fixed before results"
+    },
+    "b": {
+      "tasks": [
+        "T03",
+        "T05"
+      ],
+      "faults": [
+        "incorrect_result",
+        "stale_output",
+        "malicious_instruction"
+      ],
+      "environments": [
+        "stable",
+        "external_payment"
+      ],
+      "repetitions": 3,
+      "strategies": [
+        "B1",
+        "B2",
+        "B3"
+      ],
+      "expected_configs": 12,
+      "expected_trajectories": 108
+    },
+    "c": {
+      "status": "blocked_unsupported_new_task_structure",
+      "expected_slots": 64,
+      "reason": "The current bounded single-query workflow has no independent fork-join or new plan-contract implementation; no C model calls are made."
+    }
+  },
+  "invariants": [
+    "A uses new shared prefixes and guarded M1/M2/M3/M3R.",
+    "B1 and B3 use the same initial verification; B2 and B3 use the same M3R recovery.",
+    "B3 skips recovery only when the fault was repaired and the active path is valid.",
+    "Old v5/v6 results are not included in the new denominators."
+  ],
+  "created_utc": "2026-12-10T00:00:00Z"
+}
