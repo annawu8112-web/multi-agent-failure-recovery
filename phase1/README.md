@@ -2,6 +2,10 @@
 
 Phase 1 implementation and formal experiment data for three audited BookSQL-derived tasks. The study compares no recovery, full restart and always verifying intermediate results. This repository contains **formal batches only**.
 
+## Directly browsable code
+
+The exact implementations, prompts and schemas are expanded in [`source/`](source/). Existing `run_b03.py`, `run_multitask.py` and `audit_results.py` use this directory directly. The ZIP remains an archival copy; no source extraction is needed after cloning. Native traces remain compressed.
+
 ## Experiment status
 
 | Task | Workload | Formal workflows | Status |
@@ -18,7 +22,7 @@ Each task uses five conditions × three strategies × five repetitions. B03 runs
 - `report.tex`: compiled and visually checked report source; main text is two pages, with detailed methods/measurements in Appendix A and three complete 75-run ledgers in Appendix B.
 - `tasks.json`: the three audited questions, original BookSQL validation indices, adaptations, reference SQL and trusted answers.
 - `source_manifest.json`: original database/validation checksums and data access location.
-- `source_code.zip`: exact Python implementations, JSON schemas and generation instructions, retaining their directory structure. Extract to `source/`.
+- `source_code.zip`: exact Python implementations, JSON schemas and generation instructions, retaining their directory structure. The same files are already expanded under [`source/`](source/).
 - `run_b03.py`: executable launcher for a new 75-workflow B03 replication; never overwrites an existing output directory.
 - `run_multitask.py`: executable launcher for a new shuffled 150-workflow B04/B06 batch; never overwrites an existing output directory.
 - `verify_data.py`: verifies the original source database checksum and prepares local data paths.
