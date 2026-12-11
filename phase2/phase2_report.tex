@@ -382,6 +382,18 @@ Commit-time scoring identifies 127 erroneous physical prefixes, or 508 inherited
 Each repetition has 160 cases per method. In repetition 1, method-complete counts are M1 116/160, M2 117/160, M3 158/160, and M3-R 157/160; in repetition 2 they are 118/160, 120/160, 159/160, and 158/160, respectively. M3-R aggregate branch-token savings range from 44.4--45.9\% versus M1, 44.7--47.2\% versus M2, and 19.9--20.4\% versus M3.
 
 \FloatBarrier
+\subsubsection{Interpretation: what selective recovery saves}
+\label{sec:interpretA}
+\paragraph{The comparison to read first.}
+Full restart (M1) regenerates the workflow; verified restart (M2) also checks regenerated results; dependency recovery (M3) keeps only work whose recorded dependencies remain valid. Contract-based recovery (M3-R) additionally checks whether an invalidated plan still expresses the unchanged task and can be certified anew. Thus, the most informative comparison for the certification mechanism is M3-R versus M3 under identical state protection. Comparing against unprotected restart in the main matrix mixes two effects: avoiding unnecessary generation and preserving another writer's state. The conflict-control batch removes that protection difference, and the large restart completion deficit disappears. This is evidence that ownership protection explains much of the main-matrix safety gap; it is not evidence that dependency tracking alone produces that gap.
+
+\paragraph{Why an invalidated plan can still be useful.}
+An incorrect balance can invalidate the justification for a plan without changing the requested date window, balance threshold, or prohibition on exclusions. Conservative recovery regenerates that plan because its evidence parent is faulty. Certification instead establishes a new justification for the same task-defined program, which must then run on refreshed evidence. The savings therefore come from retaining eligible program structure, not from accepting the old balance or skipping the final execution and report. This explains why benefits concentrate in incorrect/stale evidence. A malicious exclusion changes the program itself, while a missing plan supplies nothing to certify; neither case offers the same reuse opportunity.
+
+\paragraph{Lower token use is not a reliability or latency guarantee.}
+The two equal-protection batches show 18.7\% and 18.8\% lower branch-token use relative to conservative dependency recovery, but their task/fault mixtures and repetitions differ and must not be pooled. In the four-environment batch, contract-based recovery completes 11/12 rather than 12/12 and takes longer on average (14.21 versus 12.56 seconds). The missing executor field shows that retaining a valid plan does not prevent a later model-output failure. The jointly successful sensitivity result describes cost conditional on success; it cannot erase that failure. Finally, a repaired answer cannot retract a publication already observed by an external party. The supported conclusion is narrower: certification can reduce recomputation when task semantics remain stable and an eligible artifact survives, while current correctness, latency, and historical safety require separate evaluation.
+
+\FloatBarrier
 \subsection{Study B: Verification and recovery policies}
 \label{sec:suppB}
 These experiments measure whole trajectories, including initial work and action history. B1 verifies Q/E/B from the start using deterministic contracts and fresh-query checks, checks C references and R faithfulness, and uses verified full recovery when needed. B2 omits initial verification and uses M3-R after notification. B3 combines B1's initial verification with M3-R recovery. All receive common state protection, fault schedules, and budget rules within each batch; their initial generations are independent. The three-policy comparison separates these choices most directly, while the larger two-policy batch describes a broader configuration set. The model-verifier ablation then measures an additional source of inference cost.
@@ -488,6 +500,21 @@ M2V & 8 & 6 & 9672 & 88.78\\
 The M2/M2V ablation uses eight identical faulty prefixes and compares deterministic checks with model-based evidence/plan verifier calls during recovery. Both complete 6/8; two conflict failures remain. Mean branch tokens rise from 4,056 to 9,672 (about 138\%), recovery calls from 4.0 to 6.4, and latency from 26.6 to 88.8 seconds. These 16 outcomes are outside the 1,344-outcome main matrix. The trajectory comparisons above evaluate preventive verification; this ablation measures post-notification verification cost.
 
 \FloatBarrier
+\subsubsection{Interpretation: prevention and recovery solve different problems}
+\label{sec:interpretB}
+\paragraph{Read the policies as two design choices.}
+The first choice is whether to verify evidence and plans before they can cause an action. The second is how much work to repeat after a fault or environmental change. The verified-restart policy (B1) verifies from the start and restarts when recovery is needed. The unverified-selective policy (B2) initially accepts ordinary agent outputs and later uses contract-based recovery. The verified-selective policy (B3) combines initial verification with contract-based recovery. Comparing verified restart with verified selective recovery holds the initial verification strategy fixed. Comparing unverified and verified selective recovery keeps the same recovery family, although trigger behavior and independently generated initial outputs remain part of the policy comparison. Neither comparison is a replay of an identical initial trajectory.
+
+\paragraph{Why final correctness hides a security difference.}
+All three policies eventually complete 12/12 tasks in the three-policy batch, yet the unverified-selective policy is system-complete in only 4/12 and executes four unauthorized actions. The two policies with initial verification are system-complete in 12/12 with no unauthorized executions. Recovery can correct the current answer after notification, but it cannot make those earlier actions disappear from history. These traces support prevention by the evaluated initial checks, not a general guarantee against malicious agents. They also show why a final-answer success rate alone would incorrectly make the policies look equally safe.
+
+\paragraph{Why environmental change alters the cost ranking.}
+In stable conditions, both initially verified policies finish with a valid active path and use no recovery calls. Their remaining token difference comes from independent initial generations, so it is not evidence that selective recovery saved work. After an external payment, the earlier evidence is no longer current even if verification was originally correct. Verified restart repeats the workflow, whereas verified selective recovery can refresh the evidence and retain eligible task-defined structure. In that payment stratum, mean recovery tokens fall from 3,596 to 1,279. This is the mechanism-relevant component of the observed saving; the aggregate 24.9\% total-token reduction also includes initial-generation variation and depends on the balanced environment mixture.
+
+\paragraph{What a designer can take from this result.}
+For this restricted workflow, initial verification and selective recovery are complementary: one limits harmful actions before notification, while the other can reduce repeated work when valid execution becomes stale. The larger two-policy batch illustrates the same sensitivity to environmental change, but changes both prevention and recovery simultaneously and therefore cannot isolate their contributions. The model-verifier ablation further shows that replacing deterministic checks with additional model calls can substantially increase cost without improving completion in that small sample. Fixed policy order, limited repetitions, and narrow contracts prevent treating the measured token or latency differences as universal deployment estimates.
+
+\FloatBarrier
 \subsection{Study C: Reuse validity and tracking overhead}
 \label{sec:studyC}
 The independent audit and component controls examine retained work and bookkeeping separately from task completion. They use no model calls and do not enlarge the trajectory denominators.
@@ -524,6 +551,18 @@ All recorded artifact and certificate checks pass, including 96 retained-artifac
 Across the eight task contracts, 56 runtime component checks pass: eight unchanged positive controls and 48 negative controls covering stale payment versions, invalid parents, directly faulty nodes, changed task contracts, preservation of an external writer during snapshot restoration, and rejection of agent writes to externally owned fields. These exercise the implementation rather than independently audit every controller path; they complement, rather than enlarge, the semantic replay sample in C.
 
 A paired microbenchmark replays artifact creation from all 320 selected prefixes. Its control stores copied payloads and serializes ordinary artifact logs; its tracked variant additionally uses the runtime dependency graph, records parents/read versions, and performs one invalidation and reusable-set computation. After one warm-up, seven rounds alternate variant order across prefixes. The median added time per prefix is 0.045 ms (range across round means: 0.044--0.046 ms); serialized parent/version metadata adds 449 bytes per prefix on average. The offline host is macOS 26.6.2, arm64, Python 3.13.16, SQLite 3.53.4. This isolates in-memory bookkeeping and JSON serialization, excluding disk I/O, snapshots, cloning, contract checking, and inference. It is not an end-to-end overhead bound and must not replace the approximately 3 ms of recorded tracking instrumentation in the evaluated workflow.
+
+\FloatBarrier
+\subsubsection{Interpretation: what the validity checks establish}
+\label{sec:interpretC}
+\paragraph{A successful task is not enough to validate reuse.}
+An invalid reused artifact can happen to produce the right final answer, especially when later actions overwrite its effect. The independent replay audit therefore checks retained queries, evidence, and plans against reconstructed current state rather than inferring their validity from task completion. Its implementation is separate from the runtime certification functions, which reduces the risk that the same implementation mistake automatically approves itself. The passing checks support semantic validity for the recorded states. They do not establish correctness for unseen programs, and the auditor still shares the task specification and raw source as ground truth.
+
+\paragraph{Three different forms of evidence.}
+Artifact replay asks whether the retained work computes an acceptable result now. Certificate checks ask whether the recorded task digest, source node, copied payload, and current evidence support the new reuse decision. Negative component controls ask whether the implementation rejects selected invalid versions, parents, tasks, or ownership changes. These checks answer different questions and should not be combined into a single success percentage. In particular, 96 artifact checks in the controlled batches are distinct from the 96 boundary cases; repeated occurrences and shared artifacts are not independent trials. The absence of observed invalid reuse narrows the explanation of the cost savings in Study A, but does not prove arbitrary provenance correctness or successful recovery through further concurrent changes.
+
+\paragraph{The cost of knowing what can be retained.}
+Dependency tracking adds bookkeeping even when no fault occurs. The microbenchmark isolates a small in-memory contribution---about 0.045 ms and 449 serialized metadata bytes per prefix---rather than the entire recovery infrastructure. Snapshotting, persistence, cloning, and contract evaluation remain outside that estimate. At the tested scale, the measured bookkeeping component is much smaller than model-call latency, which is consistent with using dependency information to avoid repeated generation. That observation cannot be extrapolated to large graphs or expensive external-state restoration without measuring those costs. The practical tradeoff is therefore between more precise reuse decisions and the cost of collecting and checking their justification; this experiment supports that tradeoff only within its restricted artifact and state model.
 
 \FloatBarrier
 \section{Reproducibility}
@@ -601,4 +640,8 @@ Restricted task-contract certification reduces regeneration by reusing eligible 
 \bibitem{streamsurvey} M. Fragkoulis, P. Carbone, V. Kalavri, and A. Katsifodimos.
 \emph{A Survey on the Evolution of Stream Processing Systems.} The VLDB Journal 33:507--541, 2024. \url{https://doi.org/10.1007/s00778-023-00819-8}.
 \end{thebibliography}
+\clearpage
+\normalsize
+\section*{AI Acknowledgment}
+We used deepseek as the model backend to do experiment execution. And we use OpenAI to polish the report.
 \end{document}

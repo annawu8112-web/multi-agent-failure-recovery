@@ -15,6 +15,8 @@ Compile `phase2_report.tex` directly; it includes all results in one source file
 
 Batches retain separate denominators. Audit checks are not additional agent trials.
 
+Each study ends with an interpretation section: §5.1.4 explains what selective recovery saves and why token savings do not imply reliability; §5.2.4 explains prevention versus recovery and environmental cost differences using descriptive policy names; §5.3.3 explains what the independent checks establish and what tracking overhead excludes.
+
 ## Results and interpretation
 
 - Main matrix: 320 shared faulty prefixes × four methods + 64 clean controls = 1,344 outcomes after retained prefix replacement attempts. These are conditional recovery results, not first-attempt success. M1/M2 lack the external-write protection used by M3/M3-R in this matrix.
