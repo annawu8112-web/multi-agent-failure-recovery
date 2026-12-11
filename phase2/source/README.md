@@ -48,4 +48,31 @@ These are new paid stochastic runs, not exact replay of published outputs. Set `
 python3 phase2/run_v5_formal.py --protocol phase2/protocol_v5_deepseek --backend deepseek --coverage --output fresh_coverage
 ```
 
-Use `--formal` instead of `--coverage` for the full matrix. Inspect configuration and budgets before launching. The controlled driver retains its original larger schedule: use `deadline_extension/amendment.json` to identify the reported repetition-1 subset; its default is not an 84-outcome run. Historical model names and pricing are recorded configuration, not promises of current availability or prices.
+Use `--formal` instead of `--coverage` for the full matrix. Inspect configuration and budgets before launching. For the report's **48 guarded branches + 36 policy trajectories**, use the dedicated entry point from the repository root (no manual subset selection):
+
+```bash
+# Preview exact cases and frozen budgets; no database, API key or model calls.
+python3 phase2/run_report84.py
+
+# Fresh paid replication; supply the authorized database and a new output path.
+# Set DEEPSEEK_API_KEY in your local environment first.
+python3 phase2/run_report84.py --execute \
+  --database /absolute/path/to/accounting.sqlite \
+  --output /tmp/report84-new-run
+```
+
+The entry point consumes the exact repetition-1 `a_specs` and `b_specs` in `deadline_extension/amendment.json`. It runs B's 36 trajectories first, then A's 12 shared prefixes with four recovery branches each. It preserves each recorded method/strategy order, the common ownership guard and outbox, and the frozen model/resource configuration. It does not launch repetitions 2–3, seven prechecks, or the 64 unimplemented new-task slots. In the final report, these batches belong to Study A §5.1.2 and Study B §5.2.1; Study C is the reuse/overhead audit, not the old unimplemented C schedule.
+
+`run_manifest.json` records the selected cases, frozen budgets, database hash and current source hashes. `summary.json` is updated after every case, including unsuccessful outcomes, with usage and elapsed time. Native case directories contain request/response records, artifacts and action traces. An interruption retains completed results; existing output directories are rejected. No outcome-based replacement is performed. A failed prefix may leave planned branches unreached: 84 is the planned sample, not a guarantee of 84 completed tasks.
+
+This is a **new serial replication of the published primary configurations**, not a reconstruction of historical concurrency, inherited runs, service load, or the original deadline. It does not reproduce the broader 160/128/1,344 batches, extra repetitions, or all independent audits. Stochastic scores, latency and usage can differ from the report. The protocol's $50 estimated-cost and 12,000-call global launch limits are ceilings inherited from its larger schedule, not an estimate for this 84-outcome run; per-outcome limits and all settings are printed in preview mode. Recorded prices are historical accounting assumptions. Do not use the old `run_minimal_316.py --mode all` command for this subset.
+
+Offline verification of the entry point:
+
+```bash
+python3 -m unittest discover -s phase2 -p test_report84.py
+```
+
+These tests compare the selection with the original runner, check B-before-A execution and retention of failures, and exercise interruption accounting. They do not call a model or count as new experimental results.
+
+Historical model names and pricing are recorded configuration, not promises of current availability or prices.
