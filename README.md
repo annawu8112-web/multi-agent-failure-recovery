@@ -17,3 +17,5 @@ python3 phase2/reproduce.py --output /tmp/recovery-reproduction
 ```
 
 Use a new output directory. See [Phase 2 code and reproduction](phase2/source/README.md) and [Phase 1 source](phase1/source/). Python 3.10+ with SQLite and LZMA is required. Aggregate reproduction needs no API key; independent raw-data rescoring requires authorized BookSQL data.
+
+For a fresh model rerun of the report’s 48 + 36 controlled outcomes, use [the dedicated 84-outcome instructions](phase2/source/README.md#fresh-model-experiments). The default `python3 phase2/run_report84.py` previews the exact schedule without model calls.
