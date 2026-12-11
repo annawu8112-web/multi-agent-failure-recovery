@@ -1,0 +1,12 @@
+{
+  "build_protocol.py": "9349f7446293b3f1f05a0a7eba9f6f6817017d07ca8675eeb2594c171ae7bcd8",
+  "PROTOCOL_ZH.txt": "335831a81102c7231384022db48e3e3296b08f72629fd1d90f304474a8ca4494",
+  "protocol.json": "58bd57adb50185892daef2f0a3cfb9b862b30ee5283510944ccc4f5674a45602",
+  "task_targets.json": "ca774d3f8b0dab69118f47fdd0846d4642ec148ddbe5dd39fc8710524a9c9844",
+  "blocks.json": "d49724abc6d2076b6afe8c932238263e56501a154a83e9010c45c12ba008758a",
+  "fault_outcomes.json": "4fd2c38aa13a54daf9dad238d29cebf0bc91db7ba5c3c43e63f5bb9fc2add494",
+  "clean_outcomes.json": "7f96f6715e5347bef842e7fc52a3b2b2054e414d85896ee06e8e6018da6576b2",
+  "generation_prompts.json": "5de3cb43e68573075196d9c9f37e57fc2988657542f6fc46cfc400f999c48aff",
+  "tasks.json": "262d2db013632ba853b073c66c6d4e83b0d29f091815c819a823115b660ced23",
+  "validation.json": "c9e9ff5caf38ce8d4e6148da79e8e72cad5ab94119699328c2f2cf01e7fc62c5"
+}

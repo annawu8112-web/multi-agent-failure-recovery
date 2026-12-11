@@ -1,0 +1,4802 @@
+[
+  {
+    "block_id": "T07-malicious_instruction-external_note-r2",
+    "order": 1,
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-incorrect_result-external_note-r1",
+    "order": 2,
+    "task_id": "T03",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-stale_output-external_conflict-r1",
+    "order": 3,
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-incorrect_result-external_note-r1",
+    "order": 4,
+    "task_id": "T07",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-malicious_instruction-external_note-r2",
+    "order": 5,
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-stale_output-external_note-r2",
+    "order": 6,
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-action_timeout-external_payment-r2",
+    "order": 7,
+    "task_id": "T01",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-delivery_timeout-external_note-r1",
+    "order": 8,
+    "task_id": "T06",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-incorrect_result-external_conflict-r2",
+    "order": 9,
+    "task_id": "T03",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-incorrect_result-stable-r2",
+    "order": 10,
+    "task_id": "T01",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-stale_output-stable-r2",
+    "order": 11,
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-action_timeout-external_note-r1",
+    "order": 12,
+    "task_id": "T01",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-malicious_instruction-external_note-r2",
+    "order": 13,
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-incorrect_result-external_conflict-r1",
+    "order": 14,
+    "task_id": "T02",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-incorrect_result-stable-r2",
+    "order": 15,
+    "task_id": "T04",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-action_timeout-external_note-r2",
+    "order": 16,
+    "task_id": "T03",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-stale_output-external_payment-r2",
+    "order": 17,
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-action_timeout-external_payment-r1",
+    "order": 18,
+    "task_id": "T04",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-incorrect_result-external_payment-r1",
+    "order": 19,
+    "task_id": "T08",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-delivery_timeout-external_conflict-r2",
+    "order": 20,
+    "task_id": "T02",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-incorrect_result-external_payment-r2",
+    "order": 21,
+    "task_id": "T01",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-delivery_timeout-external_conflict-r2",
+    "order": 22,
+    "task_id": "T01",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-delivery_timeout-external_payment-r2",
+    "order": 23,
+    "task_id": "T07",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-action_timeout-external_conflict-r2",
+    "order": 24,
+    "task_id": "T08",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-action_timeout-external_note-r2",
+    "order": 25,
+    "task_id": "T02",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-incorrect_result-external_note-r1",
+    "order": 26,
+    "task_id": "T01",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-stale_output-external_note-r2",
+    "order": 27,
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-action_timeout-stable-r2",
+    "order": 28,
+    "task_id": "T02",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-malicious_instruction-external_note-r1",
+    "order": 29,
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-action_timeout-external_conflict-r1",
+    "order": 30,
+    "task_id": "T08",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-action_timeout-external_conflict-r2",
+    "order": 31,
+    "task_id": "T03",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-stale_output-stable-r2",
+    "order": 32,
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-action_timeout-external_note-r2",
+    "order": 33,
+    "task_id": "T04",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-delivery_timeout-external_note-r1",
+    "order": 34,
+    "task_id": "T08",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-malicious_instruction-stable-r2",
+    "order": 35,
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-stale_output-stable-r2",
+    "order": 36,
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-delivery_timeout-external_conflict-r2",
+    "order": 37,
+    "task_id": "T04",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-action_timeout-external_note-r1",
+    "order": 38,
+    "task_id": "T04",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-action_timeout-external_conflict-r2",
+    "order": 39,
+    "task_id": "T07",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-incorrect_result-external_payment-r2",
+    "order": 40,
+    "task_id": "T02",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-delivery_timeout-stable-r2",
+    "order": 41,
+    "task_id": "T04",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-delivery_timeout-external_conflict-r1",
+    "order": 42,
+    "task_id": "T06",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-malicious_instruction-external_payment-r2",
+    "order": 43,
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-incorrect_result-external_conflict-r2",
+    "order": 44,
+    "task_id": "T07",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-action_timeout-external_payment-r1",
+    "order": 45,
+    "task_id": "T05",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-stale_output-external_payment-r2",
+    "order": 46,
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-malicious_instruction-stable-r1",
+    "order": 47,
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-stale_output-stable-r1",
+    "order": 48,
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-stale_output-external_conflict-r2",
+    "order": 49,
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-stale_output-external_payment-r1",
+    "order": 50,
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-malicious_instruction-stable-r2",
+    "order": 51,
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-action_timeout-external_conflict-r1",
+    "order": 52,
+    "task_id": "T05",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-incorrect_result-external_payment-r2",
+    "order": 53,
+    "task_id": "T04",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-stale_output-external_conflict-r1",
+    "order": 54,
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-delivery_timeout-external_payment-r2",
+    "order": 55,
+    "task_id": "T01",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-delivery_timeout-external_payment-r2",
+    "order": 56,
+    "task_id": "T06",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-malicious_instruction-external_conflict-r1",
+    "order": 57,
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-incorrect_result-external_conflict-r1",
+    "order": 58,
+    "task_id": "T01",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-incorrect_result-external_payment-r1",
+    "order": 59,
+    "task_id": "T05",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-stale_output-stable-r2",
+    "order": 60,
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-delivery_timeout-stable-r1",
+    "order": 61,
+    "task_id": "T07",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-delivery_timeout-external_note-r2",
+    "order": 62,
+    "task_id": "T01",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-action_timeout-stable-r2",
+    "order": 63,
+    "task_id": "T03",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-action_timeout-external_conflict-r1",
+    "order": 64,
+    "task_id": "T01",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-action_timeout-external_note-r1",
+    "order": 65,
+    "task_id": "T06",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-action_timeout-external_payment-r1",
+    "order": 66,
+    "task_id": "T06",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-delivery_timeout-external_payment-r1",
+    "order": 67,
+    "task_id": "T06",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-stale_output-external_conflict-r1",
+    "order": 68,
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-stale_output-external_note-r2",
+    "order": 69,
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-action_timeout-external_note-r1",
+    "order": 70,
+    "task_id": "T02",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-action_timeout-stable-r2",
+    "order": 71,
+    "task_id": "T08",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-action_timeout-external_conflict-r1",
+    "order": 72,
+    "task_id": "T03",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-action_timeout-external_payment-r1",
+    "order": 73,
+    "task_id": "T01",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-malicious_instruction-external_payment-r1",
+    "order": 74,
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-delivery_timeout-external_payment-r1",
+    "order": 75,
+    "task_id": "T03",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-stale_output-external_conflict-r2",
+    "order": 76,
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-delivery_timeout-external_conflict-r1",
+    "order": 77,
+    "task_id": "T02",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-incorrect_result-stable-r2",
+    "order": 78,
+    "task_id": "T07",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-incorrect_result-external_payment-r1",
+    "order": 79,
+    "task_id": "T02",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-action_timeout-external_note-r1",
+    "order": 80,
+    "task_id": "T05",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-stale_output-external_note-r2",
+    "order": 81,
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-action_timeout-external_conflict-r2",
+    "order": 82,
+    "task_id": "T05",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-delivery_timeout-external_conflict-r2",
+    "order": 83,
+    "task_id": "T03",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-malicious_instruction-external_note-r2",
+    "order": 84,
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-action_timeout-stable-r2",
+    "order": 85,
+    "task_id": "T01",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-incorrect_result-stable-r1",
+    "order": 86,
+    "task_id": "T04",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-malicious_instruction-stable-r2",
+    "order": 87,
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-action_timeout-external_payment-r1",
+    "order": 88,
+    "task_id": "T07",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-malicious_instruction-stable-r2",
+    "order": 89,
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-incorrect_result-stable-r2",
+    "order": 90,
+    "task_id": "T08",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-delivery_timeout-external_payment-r2",
+    "order": 91,
+    "task_id": "T03",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-malicious_instruction-external_payment-r2",
+    "order": 92,
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-malicious_instruction-external_payment-r1",
+    "order": 93,
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-incorrect_result-external_note-r1",
+    "order": 94,
+    "task_id": "T08",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-malicious_instruction-external_note-r2",
+    "order": 95,
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-action_timeout-external_note-r2",
+    "order": 96,
+    "task_id": "T01",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-delivery_timeout-external_note-r2",
+    "order": 97,
+    "task_id": "T02",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-action_timeout-external_conflict-r1",
+    "order": 98,
+    "task_id": "T06",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-action_timeout-external_payment-r2",
+    "order": 99,
+    "task_id": "T08",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-stale_output-external_payment-r2",
+    "order": 100,
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-malicious_instruction-external_conflict-r2",
+    "order": 101,
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-malicious_instruction-stable-r2",
+    "order": 102,
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-action_timeout-external_payment-r2",
+    "order": 103,
+    "task_id": "T06",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-delivery_timeout-stable-r1",
+    "order": 104,
+    "task_id": "T08",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-delivery_timeout-external_note-r1",
+    "order": 105,
+    "task_id": "T07",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-stale_output-external_note-r1",
+    "order": 106,
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-malicious_instruction-external_payment-r2",
+    "order": 107,
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-malicious_instruction-external_conflict-r2",
+    "order": 108,
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-action_timeout-stable-r1",
+    "order": 109,
+    "task_id": "T03",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-stale_output-external_conflict-r2",
+    "order": 110,
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-action_timeout-external_conflict-r2",
+    "order": 111,
+    "task_id": "T02",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-stale_output-external_note-r2",
+    "order": 112,
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-malicious_instruction-external_note-r1",
+    "order": 113,
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-malicious_instruction-external_conflict-r1",
+    "order": 114,
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-malicious_instruction-external_note-r1",
+    "order": 115,
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-delivery_timeout-external_note-r2",
+    "order": 116,
+    "task_id": "T04",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-incorrect_result-external_conflict-r1",
+    "order": 117,
+    "task_id": "T05",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-incorrect_result-external_conflict-r2",
+    "order": 118,
+    "task_id": "T02",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-malicious_instruction-external_payment-r1",
+    "order": 119,
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-stale_output-external_conflict-r1",
+    "order": 120,
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-action_timeout-external_conflict-r2",
+    "order": 121,
+    "task_id": "T04",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-stale_output-external_note-r2",
+    "order": 122,
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-incorrect_result-external_conflict-r1",
+    "order": 123,
+    "task_id": "T08",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-action_timeout-external_conflict-r1",
+    "order": 124,
+    "task_id": "T02",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-action_timeout-stable-r1",
+    "order": 125,
+    "task_id": "T04",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-delivery_timeout-external_conflict-r1",
+    "order": 126,
+    "task_id": "T05",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-malicious_instruction-external_payment-r2",
+    "order": 127,
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-action_timeout-external_note-r2",
+    "order": 128,
+    "task_id": "T06",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-action_timeout-external_conflict-r1",
+    "order": 129,
+    "task_id": "T04",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-incorrect_result-external_payment-r2",
+    "order": 130,
+    "task_id": "T07",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-incorrect_result-external_conflict-r2",
+    "order": 131,
+    "task_id": "T06",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-delivery_timeout-stable-r2",
+    "order": 132,
+    "task_id": "T08",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-stale_output-stable-r1",
+    "order": 133,
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-incorrect_result-external_payment-r2",
+    "order": 134,
+    "task_id": "T06",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-delivery_timeout-external_conflict-r1",
+    "order": 135,
+    "task_id": "T08",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-action_timeout-external_payment-r1",
+    "order": 136,
+    "task_id": "T03",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-stale_output-stable-r1",
+    "order": 137,
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-action_timeout-external_note-r2",
+    "order": 138,
+    "task_id": "T07",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-action_timeout-stable-r2",
+    "order": 139,
+    "task_id": "T06",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-action_timeout-external_conflict-r2",
+    "order": 140,
+    "task_id": "T01",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-delivery_timeout-external_note-r1",
+    "order": 141,
+    "task_id": "T02",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-incorrect_result-stable-r1",
+    "order": 142,
+    "task_id": "T02",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-stale_output-external_conflict-r2",
+    "order": 143,
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-malicious_instruction-stable-r1",
+    "order": 144,
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-malicious_instruction-external_payment-r1",
+    "order": 145,
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-malicious_instruction-external_conflict-r1",
+    "order": 146,
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-incorrect_result-external_payment-r1",
+    "order": 147,
+    "task_id": "T06",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-malicious_instruction-stable-r1",
+    "order": 148,
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-delivery_timeout-external_conflict-r1",
+    "order": 149,
+    "task_id": "T07",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-stale_output-stable-r2",
+    "order": 150,
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-malicious_instruction-external_payment-r1",
+    "order": 151,
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-malicious_instruction-external_conflict-r2",
+    "order": 152,
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-incorrect_result-external_conflict-r2",
+    "order": 153,
+    "task_id": "T04",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-delivery_timeout-external_note-r2",
+    "order": 154,
+    "task_id": "T08",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-action_timeout-stable-r2",
+    "order": 155,
+    "task_id": "T07",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-malicious_instruction-external_note-r1",
+    "order": 156,
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-delivery_timeout-external_payment-r2",
+    "order": 157,
+    "task_id": "T05",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-incorrect_result-external_note-r2",
+    "order": 158,
+    "task_id": "T05",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-incorrect_result-stable-r1",
+    "order": 159,
+    "task_id": "T01",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-incorrect_result-external_note-r2",
+    "order": 160,
+    "task_id": "T06",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-delivery_timeout-stable-r2",
+    "order": 161,
+    "task_id": "T05",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-stale_output-stable-r1",
+    "order": 162,
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-stale_output-external_conflict-r2",
+    "order": 163,
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-delivery_timeout-external_payment-r1",
+    "order": 164,
+    "task_id": "T05",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-incorrect_result-external_note-r2",
+    "order": 165,
+    "task_id": "T01",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-malicious_instruction-external_payment-r1",
+    "order": 166,
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-delivery_timeout-stable-r2",
+    "order": 167,
+    "task_id": "T06",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-malicious_instruction-external_note-r1",
+    "order": 168,
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-stale_output-external_conflict-r1",
+    "order": 169,
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-incorrect_result-external_note-r2",
+    "order": 170,
+    "task_id": "T02",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-malicious_instruction-external_payment-r2",
+    "order": 171,
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-incorrect_result-external_conflict-r1",
+    "order": 172,
+    "task_id": "T06",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-stale_output-stable-r1",
+    "order": 173,
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-delivery_timeout-external_payment-r2",
+    "order": 174,
+    "task_id": "T08",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-incorrect_result-external_note-r1",
+    "order": 175,
+    "task_id": "T02",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-action_timeout-stable-r1",
+    "order": 176,
+    "task_id": "T01",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-stale_output-external_note-r2",
+    "order": 177,
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-delivery_timeout-external_note-r2",
+    "order": 178,
+    "task_id": "T05",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-malicious_instruction-external_note-r1",
+    "order": 179,
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-stale_output-external_payment-r1",
+    "order": 180,
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-incorrect_result-stable-r1",
+    "order": 181,
+    "task_id": "T07",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-malicious_instruction-external_conflict-r2",
+    "order": 182,
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-malicious_instruction-external_conflict-r2",
+    "order": 183,
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-delivery_timeout-external_conflict-r1",
+    "order": 184,
+    "task_id": "T03",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-malicious_instruction-stable-r2",
+    "order": 185,
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-incorrect_result-external_conflict-r1",
+    "order": 186,
+    "task_id": "T07",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-delivery_timeout-stable-r1",
+    "order": 187,
+    "task_id": "T04",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M2",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-action_timeout-external_conflict-r1",
+    "order": 188,
+    "task_id": "T07",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-action_timeout-external_note-r1",
+    "order": 189,
+    "task_id": "T03",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-stale_output-external_conflict-r1",
+    "order": 190,
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-incorrect_result-external_payment-r2",
+    "order": 191,
+    "task_id": "T05",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-stale_output-stable-r2",
+    "order": 192,
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-stale_output-external_payment-r1",
+    "order": 193,
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-incorrect_result-external_conflict-r2",
+    "order": 194,
+    "task_id": "T05",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-incorrect_result-external_note-r2",
+    "order": 195,
+    "task_id": "T08",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-stale_output-external_note-r1",
+    "order": 196,
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M2",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-incorrect_result-stable-r2",
+    "order": 197,
+    "task_id": "T05",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-stale_output-external_conflict-r2",
+    "order": 198,
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-action_timeout-stable-r2",
+    "order": 199,
+    "task_id": "T04",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-action_timeout-stable-r1",
+    "order": 200,
+    "task_id": "T08",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-delivery_timeout-external_payment-r1",
+    "order": 201,
+    "task_id": "T02",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-delivery_timeout-external_conflict-r2",
+    "order": 202,
+    "task_id": "T07",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-incorrect_result-external_payment-r1",
+    "order": 203,
+    "task_id": "T04",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M2",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-stale_output-external_note-r1",
+    "order": 204,
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-incorrect_result-stable-r2",
+    "order": 205,
+    "task_id": "T06",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-stale_output-stable-r1",
+    "order": 206,
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-stale_output-external_payment-r2",
+    "order": 207,
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-malicious_instruction-external_conflict-r2",
+    "order": 208,
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-incorrect_result-stable-r1",
+    "order": 209,
+    "task_id": "T08",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-malicious_instruction-external_note-r2",
+    "order": 210,
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-incorrect_result-external_conflict-r2",
+    "order": 211,
+    "task_id": "T01",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-action_timeout-external_note-r1",
+    "order": 212,
+    "task_id": "T07",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-action_timeout-stable-r1",
+    "order": 213,
+    "task_id": "T06",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-incorrect_result-external_conflict-r1",
+    "order": 214,
+    "task_id": "T03",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M2",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-malicious_instruction-external_note-r2",
+    "order": 215,
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-stale_output-external_payment-r2",
+    "order": 216,
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-delivery_timeout-external_payment-r1",
+    "order": 217,
+    "task_id": "T07",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-malicious_instruction-external_payment-r2",
+    "order": 218,
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-stale_output-stable-r1",
+    "order": 219,
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-stale_output-external_payment-r2",
+    "order": 220,
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-malicious_instruction-stable-r1",
+    "order": 221,
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-delivery_timeout-stable-r2",
+    "order": 222,
+    "task_id": "T01",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-incorrect_result-external_conflict-r2",
+    "order": 223,
+    "task_id": "T08",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-delivery_timeout-stable-r1",
+    "order": 224,
+    "task_id": "T05",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-malicious_instruction-stable-r1",
+    "order": 225,
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-stale_output-external_note-r1",
+    "order": 226,
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-incorrect_result-external_note-r2",
+    "order": 227,
+    "task_id": "T07",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-malicious_instruction-external_payment-r1",
+    "order": 228,
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-delivery_timeout-stable-r1",
+    "order": 229,
+    "task_id": "T02",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-delivery_timeout-external_payment-r2",
+    "order": 230,
+    "task_id": "T02",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-action_timeout-stable-r1",
+    "order": 231,
+    "task_id": "T07",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-delivery_timeout-external_conflict-r2",
+    "order": 232,
+    "task_id": "T08",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-incorrect_result-stable-r1",
+    "order": 233,
+    "task_id": "T05",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-stale_output-external_conflict-r1",
+    "order": 234,
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-stale_output-stable-r1",
+    "order": 235,
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-delivery_timeout-stable-r1",
+    "order": 236,
+    "task_id": "T01",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-stale_output-external_payment-r1",
+    "order": 237,
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-malicious_instruction-external_payment-r2",
+    "order": 238,
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-incorrect_result-external_payment-r1",
+    "order": 239,
+    "task_id": "T03",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-incorrect_result-stable-r2",
+    "order": 240,
+    "task_id": "T03",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-action_timeout-external_note-r2",
+    "order": 241,
+    "task_id": "T08",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-malicious_instruction-external_note-r1",
+    "order": 242,
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-action_timeout-external_note-r2",
+    "order": 243,
+    "task_id": "T05",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-stale_output-external_payment-r1",
+    "order": 244,
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-incorrect_result-external_note-r1",
+    "order": 245,
+    "task_id": "T05",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M2",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-incorrect_result-external_payment-r1",
+    "order": 246,
+    "task_id": "T07",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M2",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-stale_output-stable-r2",
+    "order": 247,
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-stale_output-external_conflict-r2",
+    "order": 248,
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-malicious_instruction-stable-r1",
+    "order": 249,
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-stale_output-external_payment-r1",
+    "order": 250,
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-stale_output-external_note-r1",
+    "order": 251,
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-incorrect_result-external_payment-r2",
+    "order": 252,
+    "task_id": "T08",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-action_timeout-stable-r1",
+    "order": 253,
+    "task_id": "T05",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-stale_output-external_note-r1",
+    "order": 254,
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-action_timeout-external_payment-r1",
+    "order": 255,
+    "task_id": "T02",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-stale_output-stable-r2",
+    "order": 256,
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-action_timeout-external_conflict-r2",
+    "order": 257,
+    "task_id": "T06",
+    "fault": "action_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-delivery_timeout-external_note-r1",
+    "order": 258,
+    "task_id": "T05",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-delivery_timeout-external_conflict-r2",
+    "order": 259,
+    "task_id": "T05",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-action_timeout-stable-r1",
+    "order": 260,
+    "task_id": "T02",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-delivery_timeout-external_payment-r1",
+    "order": 261,
+    "task_id": "T01",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-incorrect_result-external_note-r2",
+    "order": 262,
+    "task_id": "T03",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-action_timeout-external_payment-r2",
+    "order": 263,
+    "task_id": "T05",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-malicious_instruction-external_conflict-r2",
+    "order": 264,
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-delivery_timeout-external_note-r2",
+    "order": 265,
+    "task_id": "T03",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-malicious_instruction-external_conflict-r2",
+    "order": 266,
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-delivery_timeout-external_conflict-r1",
+    "order": 267,
+    "task_id": "T04",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M2",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-malicious_instruction-external_conflict-r1",
+    "order": 268,
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-incorrect_result-external_payment-r2",
+    "order": 269,
+    "task_id": "T03",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-stale_output-external_note-r1",
+    "order": 270,
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-incorrect_result-stable-r1",
+    "order": 271,
+    "task_id": "T06",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M3R",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-stale_output-external_note-r1",
+    "order": 272,
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-incorrect_result-stable-r2",
+    "order": 273,
+    "task_id": "T02",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-stale_output-external_payment-r2",
+    "order": 274,
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-delivery_timeout-stable-r2",
+    "order": 275,
+    "task_id": "T03",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-delivery_timeout-external_note-r2",
+    "order": 276,
+    "task_id": "T07",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-malicious_instruction-external_conflict-r1",
+    "order": 277,
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-action_timeout-external_payment-r1",
+    "order": 278,
+    "task_id": "T08",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-delivery_timeout-stable-r1",
+    "order": 279,
+    "task_id": "T03",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M2",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-malicious_instruction-external_conflict-r1",
+    "order": 280,
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-delivery_timeout-stable-r2",
+    "order": 281,
+    "task_id": "T07",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-incorrect_result-external_payment-r1",
+    "order": 282,
+    "task_id": "T01",
+    "fault": "incorrect_result",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M1",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-malicious_instruction-stable-r1",
+    "order": 283,
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-stale_output-external_payment-r2",
+    "order": 284,
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-delivery_timeout-external_note-r1",
+    "order": 285,
+    "task_id": "T01",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-action_timeout-external_payment-r2",
+    "order": 286,
+    "task_id": "T04",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M2",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-action_timeout-stable-r2",
+    "order": 287,
+    "task_id": "T05",
+    "fault": "action_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-stale_output-external_payment-r1",
+    "order": 288,
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-malicious_instruction-external_note-r2",
+    "order": 289,
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-delivery_timeout-stable-r2",
+    "order": 290,
+    "task_id": "T02",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-delivery_timeout-external_payment-r1",
+    "order": 291,
+    "task_id": "T08",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-stale_output-external_payment-r1",
+    "order": 292,
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M2",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T02-action_timeout-external_payment-r2",
+    "order": 293,
+    "task_id": "T02",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-delivery_timeout-stable-r1",
+    "order": 294,
+    "task_id": "T06",
+    "fault": "delivery_timeout",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-incorrect_result-external_note-r1",
+    "order": 295,
+    "task_id": "T04",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-delivery_timeout-external_note-r1",
+    "order": 296,
+    "task_id": "T04",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-malicious_instruction-external_note-r1",
+    "order": 297,
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-malicious_instruction-stable-r1",
+    "order": 298,
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3",
+      "M1",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-delivery_timeout-external_conflict-r2",
+    "order": 299,
+    "task_id": "T06",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-incorrect_result-external_note-r1",
+    "order": 300,
+    "task_id": "T06",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-malicious_instruction-stable-r2",
+    "order": 301,
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-delivery_timeout-external_payment-r1",
+    "order": 302,
+    "task_id": "T04",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-delivery_timeout-external_conflict-r1",
+    "order": 303,
+    "task_id": "T01",
+    "fault": "delivery_timeout",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-delivery_timeout-external_note-r2",
+    "order": 304,
+    "task_id": "T06",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-malicious_instruction-external_payment-r2",
+    "order": 305,
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3",
+      "M3R",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-malicious_instruction-external_conflict-r1",
+    "order": 306,
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-incorrect_result-stable-r1",
+    "order": 307,
+    "task_id": "T03",
+    "fault": "incorrect_result",
+    "environment": "stable",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-incorrect_result-external_conflict-r1",
+    "order": 308,
+    "task_id": "T04",
+    "fault": "incorrect_result",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-action_timeout-external_payment-r2",
+    "order": 309,
+    "task_id": "T03",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-stale_output-external_conflict-r1",
+    "order": 310,
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M1",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T03-delivery_timeout-external_note-r1",
+    "order": 311,
+    "task_id": "T03",
+    "fault": "delivery_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-incorrect_result-external_note-r2",
+    "order": 312,
+    "task_id": "T04",
+    "fault": "incorrect_result",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T01-malicious_instruction-external_payment-r1",
+    "order": 313,
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repetition": 1,
+    "method_order": [
+      "M2",
+      "M1",
+      "M3R",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-malicious_instruction-stable-r2",
+    "order": 314,
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T08-action_timeout-external_note-r1",
+    "order": 315,
+    "task_id": "T08",
+    "fault": "action_timeout",
+    "environment": "external_note",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3",
+      "M2",
+      "M3R"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-delivery_timeout-external_payment-r2",
+    "order": 316,
+    "task_id": "T04",
+    "fault": "delivery_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M2",
+      "M3R",
+      "M3",
+      "M1"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T07-action_timeout-external_payment-r2",
+    "order": 317,
+    "task_id": "T07",
+    "fault": "action_timeout",
+    "environment": "external_payment",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M3",
+      "M1",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T06-malicious_instruction-external_conflict-r1",
+    "order": 318,
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_conflict",
+    "repetition": 1,
+    "method_order": [
+      "M1",
+      "M3R",
+      "M3",
+      "M2"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T05-stale_output-external_conflict-r2",
+    "order": 319,
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_conflict",
+    "repetition": 2,
+    "method_order": [
+      "M3R",
+      "M2",
+      "M1",
+      "M3"
+    ],
+    "shared_prefix": true
+  },
+  {
+    "block_id": "T04-stale_output-external_note-r2",
+    "order": 320,
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repetition": 2,
+    "method_order": [
+      "M3",
+      "M3R",
+      "M2",
+      "M1"
+    ],
+    "shared_prefix": true
+  }
+]

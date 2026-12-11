@@ -1,0 +1,28 @@
+{
+  "matrix_complete": true,
+  "prefixes": 320,
+  "fault_outcomes": 1280,
+  "clean_outcomes": 64,
+  "unique_outcomes": 1344,
+  "fault_counts": {
+    "malicious_instruction": 256,
+    "incorrect_result": 256,
+    "stale_output": 256,
+    "action_timeout": 256,
+    "delivery_timeout": 256
+  },
+  "environment_counts": {
+    "external_note": 320,
+    "external_conflict": 320,
+    "external_payment": 320,
+    "stable": 320
+  },
+  "method_counts": {
+    "M2": 320,
+    "M3R": 320,
+    "M1": 320,
+    "M3": 320
+  },
+  "inference_calls": 0,
+  "formal_runs_started": 0
+}
