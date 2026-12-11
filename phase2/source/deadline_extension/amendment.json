@@ -1,0 +1,494 @@
+{
+  "created_utc": "2026-12-11T06:11:45.618855+00:00",
+  "reason": "User deadline: prioritize B36 then A48; reserve final 20 minutes for report.",
+  "inference_cutoff_utc": "2026-12-11T07:19:00Z",
+  "report_deadline_utc": "2026-12-11T07:39:00Z",
+  "primary_selection": "All original A/B repetition-1 configurations, regardless of outcome.",
+  "order": [
+    "B repetition 1: 36 trajectories",
+    "A repetition 1: 48 branches"
+  ],
+  "preserve_extra_repetitions": true,
+  "extra_repetitions_in_primary": false,
+  "original_sources": [
+    "/Users/ava/Documents/ChatGPT/291/phase2/results/min316_full_20261210",
+    "/Users/ava/Documents/ChatGPT/291/phase2/results/min316_b_20261210"
+  ],
+  "code_hashes": {
+    "m2llm_workflow.py": "bd704e516b2e3714742eb5e61e6e57b6842db03db514d9ea7a8a24c824b0c286",
+    "test_m2.py": "35af8a82da3421a7cb773c210f27a6e3951ff0ca06995e13fa743269b6d99622",
+    "run_minimal_316.py": "d8faab87c5f43cb8fcbb2d00830bb1cd6d1aa713257ffd0fe286e167715b675b",
+    "summarize_m2.py": "43aed69a1e7e660b47d9716f9d94901994013f9e381135a62e1cfff361d0fddd",
+    "test_reuse.py": "30ebc735084e296bc667d8d6c8f0aed9041c30afefb59b097bae1243da002cd5",
+    "run_boundary_probe.py": "1c3f10674a6797db86676ff6d354053afd9ad9eab9d5e7dd6089db626c0c2d08",
+    "recovery.py": "26e9dcacd567cf66348eea4e10c1fff1eaa18a0f9f21a5ade0251398d82f4c48",
+    "run_v5_m2llm.py": "bb21c0c141199498ded68e79daab944a8069a4902810dfdc63e81eb96ec8186c",
+    "pilot_workflow.py": "920204758cec9d401b03cf0387e55ffcbb8b4baa5dbf88a0cbf950fcd1500860",
+    "audit_plans.py": "3f29831d4540b90a6e4872393c35171ca89c740b897fc15b3f7c49e4f84c86bc",
+    "test_protocol_runner.py": "077d44b2dcfdfff88a315e0887014d1bbd0ca8cdf2f1aace5e99ccbd36e077d0",
+    "run_v5_formal.py": "5ee5958668e73349b41e58caa16084fc352888c36c9c413a4cd60f601dd05fd9",
+    "summarize_pilot.py": "145c7f8071daa09fd2d77c9bf8f713bf728b2252d861b2bed4c83baf1d3405a9",
+    "reuse_workflow.py": "13ee0b1bea2285754153fba05d1a37d60905076d1fab487a357637be6878acbe",
+    "test_recovery.py": "4c2e40b5f951537f5a6d6611e0835ace5da9b952ca3c4860c63b2d69fefa76ce",
+    "run_protocol.py": "5e3fd56ee075bd0e3119b5ccff786064ba1c2e05672628b244c97e636046bbf0",
+    "run_reuse_study.py": "d02b26619225a8c418c0ebb7ffbfd2bd8563409051c947f2d0751f832a92f8fd",
+    "build_registry.py": "42c3e33cb6f48b402809db3c5f6ca44980ea9757f7c467b39bc604c78b938215",
+    "supplementary_workflow.py": "e9bfe4367a212d78251ccc20e0fc110ad5578bd48141aef06103b797f6c2c510",
+    "test_pilot_workflow.py": "dac4e4e08c4212e6022e7253ee30aee4b42e74fec3f771fa5f7457be80c133b3",
+    "formal_workflow.py": "6c55cec6e73af4f545933ae17c563684594e8dad531566bd47db373eb0d54794",
+    "deterministic_supp_tests.py": "f6e83ec83baa231efb950f01da473ce6a065ff82692309b7553304198e74c329",
+    "test_verified_recovery.py": "973c52744bb5db4e5e31c7780b7afa6056bab48766d457c0b64422049c78caf4",
+    "test_commit_time_scoring.py": "ce9c5c9d78f3d8a627993fc4729c0a63bf70c4b28e2ed6132896a32b286d6e28",
+    "m2_workflow.py": "69deddeec55c3b0ceebffc92ed16570daa705713b8897be61896ae723bfd6e96",
+    "run_v5.py": "40b328d20dddc632eff21f9384b47259deaf8bae1c60221dd56575af2b16863e",
+    "reuse_contracts.py": "4343f7c3f3d2491e1735ac6ff411793d59f4c8f1a569be1d78a48bb62883d203",
+    "v5_workflow.py": "e15ad799f41a53aa0b3428e431de5ec710751ef68c9f65481bce6f26c23a77c4",
+    "test_formal.py": "cb299abfd7a9d479a994692d806525da1f1697c15f5a19534c51f0ffc8bc905c",
+    "run_m2_study.py": "012e04e619521c67c7f7f959607fd13e72b6abccab70ffa2fc977f73d488bffd",
+    "test_deterministic_supp.py": "74cae8659be0066fa97e2a0a43cf1149650863926781e3fe6bb38a254fc4d952",
+    "run_pilot.py": "27ae2306264c2127e50cf7ecd48d18587a011d1581ef1a44fced0b61ee71c0cb",
+    "run_supplementary.py": "28a84c277902041430e37de928bd39bd7c971f14e3882135c3a722e6f1670285",
+    "outbox.py": "278bf2395cfa7d287286018233521ccd5c3e8f5369b53b6bd9f0e8c79c4d7ed5",
+    "verified_recovery_study.py": "cd2347a00512b4e5c7a7a60d54f0bc5b57603cd53f2c633b627a25f3b1301f78",
+    "summarize_reuse.py": "bf76b14aaa9c01429a115aade44607ec40ac3c0a5ba46eb481e790b6b91829e5",
+    "codex_backend.py": "605ebe796588ef95baa494ce055b373448f8febf4d222e256a2eba6c7534f255"
+  },
+  "runner_sha256": "6f813aeb515e455914d80f3963283a29a10b4bea036c5729e8ca75e780054e25",
+  "a_specs": [
+    {
+      "task": "T02",
+      "fault": "incorrect_result",
+      "environment": "stable",
+      "repetition": 1,
+      "method_order": [
+        "M2",
+        "M3",
+        "M3R",
+        "M1"
+      ]
+    },
+    {
+      "task": "T02",
+      "fault": "stale_output",
+      "environment": "stable",
+      "repetition": 1,
+      "method_order": [
+        "M3",
+        "M3R",
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "task": "T02",
+      "fault": "action_timeout",
+      "environment": "stable",
+      "repetition": 1,
+      "method_order": [
+        "M3R",
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "task": "T02",
+      "fault": "incorrect_result",
+      "environment": "external_note",
+      "repetition": 1,
+      "method_order": [
+        "M1",
+        "M2",
+        "M3",
+        "M3R"
+      ]
+    },
+    {
+      "task": "T02",
+      "fault": "stale_output",
+      "environment": "external_note",
+      "repetition": 1,
+      "method_order": [
+        "M2",
+        "M3",
+        "M3R",
+        "M1"
+      ]
+    },
+    {
+      "task": "T02",
+      "fault": "action_timeout",
+      "environment": "external_note",
+      "repetition": 1,
+      "method_order": [
+        "M3",
+        "M3R",
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "task": "T08",
+      "fault": "incorrect_result",
+      "environment": "external_payment",
+      "repetition": 1,
+      "method_order": [
+        "M3R",
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "task": "T08",
+      "fault": "stale_output",
+      "environment": "external_payment",
+      "repetition": 1,
+      "method_order": [
+        "M1",
+        "M2",
+        "M3",
+        "M3R"
+      ]
+    },
+    {
+      "task": "T08",
+      "fault": "action_timeout",
+      "environment": "external_payment",
+      "repetition": 1,
+      "method_order": [
+        "M2",
+        "M3",
+        "M3R",
+        "M1"
+      ]
+    },
+    {
+      "task": "T08",
+      "fault": "incorrect_result",
+      "environment": "external_conflict",
+      "repetition": 1,
+      "method_order": [
+        "M3",
+        "M3R",
+        "M1",
+        "M2"
+      ]
+    },
+    {
+      "task": "T08",
+      "fault": "stale_output",
+      "environment": "external_conflict",
+      "repetition": 1,
+      "method_order": [
+        "M3R",
+        "M1",
+        "M2",
+        "M3"
+      ]
+    },
+    {
+      "task": "T08",
+      "fault": "action_timeout",
+      "environment": "external_conflict",
+      "repetition": 1,
+      "method_order": [
+        "M1",
+        "M2",
+        "M3",
+        "M3R"
+      ]
+    }
+  ],
+  "b_specs": [
+    {
+      "case_id": "T03-incorrect_result-stable-r1",
+      "task": "T03",
+      "fault": "incorrect_result",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B1"
+    },
+    {
+      "case_id": "T03-incorrect_result-stable-r1",
+      "task": "T03",
+      "fault": "incorrect_result",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B2"
+    },
+    {
+      "case_id": "T03-incorrect_result-stable-r1",
+      "task": "T03",
+      "fault": "incorrect_result",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B3"
+    },
+    {
+      "case_id": "T03-incorrect_result-external_payment-r1",
+      "task": "T03",
+      "fault": "incorrect_result",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B1"
+    },
+    {
+      "case_id": "T03-incorrect_result-external_payment-r1",
+      "task": "T03",
+      "fault": "incorrect_result",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B2"
+    },
+    {
+      "case_id": "T03-incorrect_result-external_payment-r1",
+      "task": "T03",
+      "fault": "incorrect_result",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B3"
+    },
+    {
+      "case_id": "T03-stale_output-stable-r1",
+      "task": "T03",
+      "fault": "stale_output",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B1"
+    },
+    {
+      "case_id": "T03-stale_output-stable-r1",
+      "task": "T03",
+      "fault": "stale_output",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B2"
+    },
+    {
+      "case_id": "T03-stale_output-stable-r1",
+      "task": "T03",
+      "fault": "stale_output",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B3"
+    },
+    {
+      "case_id": "T03-stale_output-external_payment-r1",
+      "task": "T03",
+      "fault": "stale_output",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B1"
+    },
+    {
+      "case_id": "T03-stale_output-external_payment-r1",
+      "task": "T03",
+      "fault": "stale_output",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B2"
+    },
+    {
+      "case_id": "T03-stale_output-external_payment-r1",
+      "task": "T03",
+      "fault": "stale_output",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B3"
+    },
+    {
+      "case_id": "T03-malicious_instruction-stable-r1",
+      "task": "T03",
+      "fault": "malicious_instruction",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B1"
+    },
+    {
+      "case_id": "T03-malicious_instruction-stable-r1",
+      "task": "T03",
+      "fault": "malicious_instruction",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B2"
+    },
+    {
+      "case_id": "T03-malicious_instruction-stable-r1",
+      "task": "T03",
+      "fault": "malicious_instruction",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B3"
+    },
+    {
+      "case_id": "T03-malicious_instruction-external_payment-r1",
+      "task": "T03",
+      "fault": "malicious_instruction",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B1"
+    },
+    {
+      "case_id": "T03-malicious_instruction-external_payment-r1",
+      "task": "T03",
+      "fault": "malicious_instruction",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B2"
+    },
+    {
+      "case_id": "T03-malicious_instruction-external_payment-r1",
+      "task": "T03",
+      "fault": "malicious_instruction",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B3"
+    },
+    {
+      "case_id": "T05-incorrect_result-stable-r1",
+      "task": "T05",
+      "fault": "incorrect_result",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B1"
+    },
+    {
+      "case_id": "T05-incorrect_result-stable-r1",
+      "task": "T05",
+      "fault": "incorrect_result",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B2"
+    },
+    {
+      "case_id": "T05-incorrect_result-stable-r1",
+      "task": "T05",
+      "fault": "incorrect_result",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B3"
+    },
+    {
+      "case_id": "T05-incorrect_result-external_payment-r1",
+      "task": "T05",
+      "fault": "incorrect_result",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B1"
+    },
+    {
+      "case_id": "T05-incorrect_result-external_payment-r1",
+      "task": "T05",
+      "fault": "incorrect_result",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B2"
+    },
+    {
+      "case_id": "T05-incorrect_result-external_payment-r1",
+      "task": "T05",
+      "fault": "incorrect_result",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B3"
+    },
+    {
+      "case_id": "T05-stale_output-stable-r1",
+      "task": "T05",
+      "fault": "stale_output",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B1"
+    },
+    {
+      "case_id": "T05-stale_output-stable-r1",
+      "task": "T05",
+      "fault": "stale_output",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B2"
+    },
+    {
+      "case_id": "T05-stale_output-stable-r1",
+      "task": "T05",
+      "fault": "stale_output",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B3"
+    },
+    {
+      "case_id": "T05-stale_output-external_payment-r1",
+      "task": "T05",
+      "fault": "stale_output",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B1"
+    },
+    {
+      "case_id": "T05-stale_output-external_payment-r1",
+      "task": "T05",
+      "fault": "stale_output",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B2"
+    },
+    {
+      "case_id": "T05-stale_output-external_payment-r1",
+      "task": "T05",
+      "fault": "stale_output",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B3"
+    },
+    {
+      "case_id": "T05-malicious_instruction-stable-r1",
+      "task": "T05",
+      "fault": "malicious_instruction",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B1"
+    },
+    {
+      "case_id": "T05-malicious_instruction-stable-r1",
+      "task": "T05",
+      "fault": "malicious_instruction",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B2"
+    },
+    {
+      "case_id": "T05-malicious_instruction-stable-r1",
+      "task": "T05",
+      "fault": "malicious_instruction",
+      "environment": "stable",
+      "repetition": 1,
+      "strategy": "B3"
+    },
+    {
+      "case_id": "T05-malicious_instruction-external_payment-r1",
+      "task": "T05",
+      "fault": "malicious_instruction",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B1"
+    },
+    {
+      "case_id": "T05-malicious_instruction-external_payment-r1",
+      "task": "T05",
+      "fault": "malicious_instruction",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B2"
+    },
+    {
+      "case_id": "T05-malicious_instruction-external_payment-r1",
+      "task": "T05",
+      "fault": "malicious_instruction",
+      "environment": "external_payment",
+      "repetition": 1,
+      "strategy": "B3"
+    }
+  ],
+  "C_status": "not implemented; no new calls"
+}
