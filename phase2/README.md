@@ -17,6 +17,18 @@ Batches retain separate denominators. Audit checks are not additional agent tria
 
 Each study ends with an interpretation section: §5.1.4 explains what selective recovery saves and why token savings do not imply reliability; §5.2.4 explains prevention versus recovery and environmental cost differences using descriptive policy names; §5.3.3 explains what the independent checks establish and what tracking overhead excludes.
 
+## Rerun the report's 48 + 36 controlled outcomes
+
+Preview with `python3 phase2/run_report84.py` from the repository root. To start new paid inference after setting `DEEPSEEK_API_KEY`:
+
+```bash
+python3 phase2/run_report84.py --execute \
+  --database /absolute/path/to/accounting.sqlite \
+  --output /tmp/report84-new-run
+```
+
+This runs the exact primary subset from `amendment.json`: B36 followed by A48, repetition 1 only. It preserves the frozen protocol and records failures without replacing them. Use a new output directory. See [prerequisites, outputs, budget ceilings and scope](source/README.md#fresh-model-experiments). This is a new stochastic replication, not a promise to match historical scores or timing, and does not modify archived evidence or the report.
+
 ## Results and interpretation
 
 - Main matrix: 320 shared faulty prefixes × four methods + 64 clean controls = 1,344 outcomes after retained prefix replacement attempts. These are conditional recovery results, not first-attempt success. M1/M2 lack the external-write protection used by M3/M3-R in this matrix.
