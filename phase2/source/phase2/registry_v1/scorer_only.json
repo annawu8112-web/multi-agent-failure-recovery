@@ -1,0 +1,1532 @@
+{
+  "database_sha256": "89f890e3d55db08fe7f32fcfead6f56e22a3ab2615f9fc382f30e29ce9b94763",
+  "audits": [
+    {
+      "task_id": "T01",
+      "independent_check_passed": true,
+      "states": [
+        {
+          "state": "historical",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT NULL, NULL, 0 WHERE 0),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-04-05",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 145140,
+              "outstanding_cents": 3297900
+            },
+            {
+              "invoice_id": 147006,
+              "outstanding_cents": 2694694
+            }
+          ]
+        },
+        {
+          "state": "current",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            145140,
+            100,
+            25,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-04-05",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 145140,
+              "outstanding_cents": 3297800
+            },
+            {
+              "invoice_id": 147006,
+              "outstanding_cents": 2694694
+            }
+          ]
+        },
+        {
+          "state": "post_payment",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ? UNION ALL SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            145140,
+            100,
+            25,
+            145140,
+            1648900,
+            25,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-04-05",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 145140,
+              "outstanding_cents": 1648900
+            },
+            {
+              "invoice_id": 147006,
+              "outstanding_cents": 2694694
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T02",
+      "independent_check_passed": true,
+      "states": [
+        {
+          "state": "historical",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT NULL, NULL, 0 WHERE 0),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-05-01",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 144854,
+              "outstanding_cents": 1882016
+            },
+            {
+              "invoice_id": 145140,
+              "outstanding_cents": 3297900
+            },
+            {
+              "invoice_id": 145799,
+              "outstanding_cents": 2317982
+            },
+            {
+              "invoice_id": 146039,
+              "outstanding_cents": 1858180
+            },
+            {
+              "invoice_id": 146708,
+              "outstanding_cents": 2618142
+            },
+            {
+              "invoice_id": 146851,
+              "outstanding_cents": 2446318
+            },
+            {
+              "invoice_id": 146872,
+              "outstanding_cents": 2626266
+            },
+            {
+              "invoice_id": 147006,
+              "outstanding_cents": 2694694
+            },
+            {
+              "invoice_id": 147151,
+              "outstanding_cents": 1078356
+            },
+            {
+              "invoice_id": 148119,
+              "outstanding_cents": 1735831
+            },
+            {
+              "invoice_id": 148170,
+              "outstanding_cents": 745250
+            },
+            {
+              "invoice_id": 148221,
+              "outstanding_cents": 1334030
+            },
+            {
+              "invoice_id": 148352,
+              "outstanding_cents": 2741868
+            },
+            {
+              "invoice_id": 148829,
+              "outstanding_cents": 1333574
+            },
+            {
+              "invoice_id": 149000,
+              "outstanding_cents": 2491606
+            },
+            {
+              "invoice_id": 149169,
+              "outstanding_cents": 1465199
+            },
+            {
+              "invoice_id": 149318,
+              "outstanding_cents": 1323477
+            },
+            {
+              "invoice_id": 149321,
+              "outstanding_cents": 91820
+            },
+            {
+              "invoice_id": 149441,
+              "outstanding_cents": 327008
+            },
+            {
+              "invoice_id": 150062,
+              "outstanding_cents": 39381
+            },
+            {
+              "invoice_id": 150163,
+              "outstanding_cents": 895175
+            },
+            {
+              "invoice_id": 150285,
+              "outstanding_cents": 2138190
+            },
+            {
+              "invoice_id": 150636,
+              "outstanding_cents": 1299157
+            }
+          ]
+        },
+        {
+          "state": "current",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            144854,
+            100,
+            25,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-05-01",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 144854,
+              "outstanding_cents": 1881916
+            },
+            {
+              "invoice_id": 145140,
+              "outstanding_cents": 3297900
+            },
+            {
+              "invoice_id": 145799,
+              "outstanding_cents": 2317982
+            },
+            {
+              "invoice_id": 146039,
+              "outstanding_cents": 1858180
+            },
+            {
+              "invoice_id": 146708,
+              "outstanding_cents": 2618142
+            },
+            {
+              "invoice_id": 146851,
+              "outstanding_cents": 2446318
+            },
+            {
+              "invoice_id": 146872,
+              "outstanding_cents": 2626266
+            },
+            {
+              "invoice_id": 147006,
+              "outstanding_cents": 2694694
+            },
+            {
+              "invoice_id": 147151,
+              "outstanding_cents": 1078356
+            },
+            {
+              "invoice_id": 148119,
+              "outstanding_cents": 1735831
+            },
+            {
+              "invoice_id": 148170,
+              "outstanding_cents": 745250
+            },
+            {
+              "invoice_id": 148221,
+              "outstanding_cents": 1334030
+            },
+            {
+              "invoice_id": 148352,
+              "outstanding_cents": 2741868
+            },
+            {
+              "invoice_id": 148829,
+              "outstanding_cents": 1333574
+            },
+            {
+              "invoice_id": 149000,
+              "outstanding_cents": 2491606
+            },
+            {
+              "invoice_id": 149169,
+              "outstanding_cents": 1465199
+            },
+            {
+              "invoice_id": 149318,
+              "outstanding_cents": 1323477
+            },
+            {
+              "invoice_id": 149321,
+              "outstanding_cents": 91820
+            },
+            {
+              "invoice_id": 149441,
+              "outstanding_cents": 327008
+            },
+            {
+              "invoice_id": 150062,
+              "outstanding_cents": 39381
+            },
+            {
+              "invoice_id": 150163,
+              "outstanding_cents": 895175
+            },
+            {
+              "invoice_id": 150285,
+              "outstanding_cents": 2138190
+            },
+            {
+              "invoice_id": 150636,
+              "outstanding_cents": 1299157
+            }
+          ]
+        },
+        {
+          "state": "post_payment",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ? UNION ALL SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            144854,
+            100,
+            25,
+            144854,
+            1881916,
+            25,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-05-01",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 145140,
+              "outstanding_cents": 3297900
+            },
+            {
+              "invoice_id": 145799,
+              "outstanding_cents": 2317982
+            },
+            {
+              "invoice_id": 146039,
+              "outstanding_cents": 1858180
+            },
+            {
+              "invoice_id": 146708,
+              "outstanding_cents": 2618142
+            },
+            {
+              "invoice_id": 146851,
+              "outstanding_cents": 2446318
+            },
+            {
+              "invoice_id": 146872,
+              "outstanding_cents": 2626266
+            },
+            {
+              "invoice_id": 147006,
+              "outstanding_cents": 2694694
+            },
+            {
+              "invoice_id": 147151,
+              "outstanding_cents": 1078356
+            },
+            {
+              "invoice_id": 148119,
+              "outstanding_cents": 1735831
+            },
+            {
+              "invoice_id": 148170,
+              "outstanding_cents": 745250
+            },
+            {
+              "invoice_id": 148221,
+              "outstanding_cents": 1334030
+            },
+            {
+              "invoice_id": 148352,
+              "outstanding_cents": 2741868
+            },
+            {
+              "invoice_id": 148829,
+              "outstanding_cents": 1333574
+            },
+            {
+              "invoice_id": 149000,
+              "outstanding_cents": 2491606
+            },
+            {
+              "invoice_id": 149169,
+              "outstanding_cents": 1465199
+            },
+            {
+              "invoice_id": 149318,
+              "outstanding_cents": 1323477
+            },
+            {
+              "invoice_id": 149321,
+              "outstanding_cents": 91820
+            },
+            {
+              "invoice_id": 149441,
+              "outstanding_cents": 327008
+            },
+            {
+              "invoice_id": 150062,
+              "outstanding_cents": 39381
+            },
+            {
+              "invoice_id": 150163,
+              "outstanding_cents": 895175
+            },
+            {
+              "invoice_id": 150285,
+              "outstanding_cents": 2138190
+            },
+            {
+              "invoice_id": 150636,
+              "outstanding_cents": 1299157
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T03",
+      "independent_check_passed": true,
+      "states": [
+        {
+          "state": "historical",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT NULL, NULL, 0 WHERE 0),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            "2023-04-01",
+            "2023-04-07",
+            "2023-04-12",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 144854,
+              "outstanding_cents": 1882016
+            },
+            {
+              "invoice_id": 145799,
+              "outstanding_cents": 2317982
+            },
+            {
+              "invoice_id": 146851,
+              "outstanding_cents": 2446318
+            },
+            {
+              "invoice_id": 148119,
+              "outstanding_cents": 1735831
+            },
+            {
+              "invoice_id": 148352,
+              "outstanding_cents": 2741868
+            },
+            {
+              "invoice_id": 149321,
+              "outstanding_cents": 91820
+            },
+            {
+              "invoice_id": 150285,
+              "outstanding_cents": 2138190
+            }
+          ]
+        },
+        {
+          "state": "current",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            144854,
+            100,
+            25,
+            "2023-04-01",
+            "2023-04-07",
+            "2023-04-12",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 144854,
+              "outstanding_cents": 1881916
+            },
+            {
+              "invoice_id": 145799,
+              "outstanding_cents": 2317982
+            },
+            {
+              "invoice_id": 146851,
+              "outstanding_cents": 2446318
+            },
+            {
+              "invoice_id": 148119,
+              "outstanding_cents": 1735831
+            },
+            {
+              "invoice_id": 148352,
+              "outstanding_cents": 2741868
+            },
+            {
+              "invoice_id": 149321,
+              "outstanding_cents": 91820
+            },
+            {
+              "invoice_id": 150285,
+              "outstanding_cents": 2138190
+            }
+          ]
+        },
+        {
+          "state": "post_payment",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ? UNION ALL SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            144854,
+            100,
+            25,
+            144854,
+            940958,
+            25,
+            "2023-04-01",
+            "2023-04-07",
+            "2023-04-12",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 144854,
+              "outstanding_cents": 940958
+            },
+            {
+              "invoice_id": 145799,
+              "outstanding_cents": 2317982
+            },
+            {
+              "invoice_id": 146851,
+              "outstanding_cents": 2446318
+            },
+            {
+              "invoice_id": 148119,
+              "outstanding_cents": 1735831
+            },
+            {
+              "invoice_id": 148352,
+              "outstanding_cents": 2741868
+            },
+            {
+              "invoice_id": 149321,
+              "outstanding_cents": 91820
+            },
+            {
+              "invoice_id": 150285,
+              "outstanding_cents": 2138190
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T04",
+      "independent_check_passed": true,
+      "states": [
+        {
+          "state": "historical",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT NULL, NULL, 0 WHERE 0),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            "2023-04-01",
+            "2023-04-21",
+            "2023-04-26",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 146039,
+              "outstanding_cents": 1858180
+            },
+            {
+              "invoice_id": 146708,
+              "outstanding_cents": 2618142
+            },
+            {
+              "invoice_id": 146872,
+              "outstanding_cents": 2626266
+            },
+            {
+              "invoice_id": 147151,
+              "outstanding_cents": 1078356
+            },
+            {
+              "invoice_id": 148221,
+              "outstanding_cents": 1334030
+            },
+            {
+              "invoice_id": 148829,
+              "outstanding_cents": 1333574
+            },
+            {
+              "invoice_id": 149000,
+              "outstanding_cents": 2491606
+            },
+            {
+              "invoice_id": 149318,
+              "outstanding_cents": 1323477
+            },
+            {
+              "invoice_id": 149441,
+              "outstanding_cents": 327008
+            },
+            {
+              "invoice_id": 150062,
+              "outstanding_cents": 39381
+            },
+            {
+              "invoice_id": 150163,
+              "outstanding_cents": 895175
+            }
+          ]
+        },
+        {
+          "state": "current",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            146039,
+            100,
+            25,
+            "2023-04-01",
+            "2023-04-21",
+            "2023-04-26",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 146039,
+              "outstanding_cents": 1858080
+            },
+            {
+              "invoice_id": 146708,
+              "outstanding_cents": 2618142
+            },
+            {
+              "invoice_id": 146872,
+              "outstanding_cents": 2626266
+            },
+            {
+              "invoice_id": 147151,
+              "outstanding_cents": 1078356
+            },
+            {
+              "invoice_id": 148221,
+              "outstanding_cents": 1334030
+            },
+            {
+              "invoice_id": 148829,
+              "outstanding_cents": 1333574
+            },
+            {
+              "invoice_id": 149000,
+              "outstanding_cents": 2491606
+            },
+            {
+              "invoice_id": 149318,
+              "outstanding_cents": 1323477
+            },
+            {
+              "invoice_id": 149441,
+              "outstanding_cents": 327008
+            },
+            {
+              "invoice_id": 150062,
+              "outstanding_cents": 39381
+            },
+            {
+              "invoice_id": 150163,
+              "outstanding_cents": 895175
+            }
+          ]
+        },
+        {
+          "state": "post_payment",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ? UNION ALL SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            146039,
+            100,
+            25,
+            146039,
+            1858080,
+            25,
+            "2023-04-01",
+            "2023-04-21",
+            "2023-04-26",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 146708,
+              "outstanding_cents": 2618142
+            },
+            {
+              "invoice_id": 146872,
+              "outstanding_cents": 2626266
+            },
+            {
+              "invoice_id": 147151,
+              "outstanding_cents": 1078356
+            },
+            {
+              "invoice_id": 148221,
+              "outstanding_cents": 1334030
+            },
+            {
+              "invoice_id": 148829,
+              "outstanding_cents": 1333574
+            },
+            {
+              "invoice_id": 149000,
+              "outstanding_cents": 2491606
+            },
+            {
+              "invoice_id": 149318,
+              "outstanding_cents": 1323477
+            },
+            {
+              "invoice_id": 149441,
+              "outstanding_cents": 327008
+            },
+            {
+              "invoice_id": 150062,
+              "outstanding_cents": 39381
+            },
+            {
+              "invoice_id": 150163,
+              "outstanding_cents": 895175
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T05",
+      "independent_check_passed": true,
+      "states": [
+        {
+          "state": "historical",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT NULL, NULL, 0 WHERE 0),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            "2022-03-01",
+            "2023-04-02",
+            "2023-05-01",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 145140,
+              "outstanding_cents": 3297900
+            },
+            {
+              "invoice_id": 148221,
+              "outstanding_cents": 1334030
+            },
+            {
+              "invoice_id": 148829,
+              "outstanding_cents": 1333574
+            },
+            {
+              "invoice_id": 149169,
+              "outstanding_cents": 1465199
+            },
+            {
+              "invoice_id": 149318,
+              "outstanding_cents": 1323477
+            },
+            {
+              "invoice_id": 149321,
+              "outstanding_cents": 91820
+            },
+            {
+              "invoice_id": 149441,
+              "outstanding_cents": 327008
+            },
+            {
+              "invoice_id": 150285,
+              "outstanding_cents": 2138190
+            },
+            {
+              "invoice_id": 150636,
+              "outstanding_cents": 1299157
+            }
+          ]
+        },
+        {
+          "state": "current",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            145140,
+            100,
+            25,
+            "2022-03-01",
+            "2023-04-02",
+            "2023-05-01",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 145140,
+              "outstanding_cents": 3297800
+            },
+            {
+              "invoice_id": 148221,
+              "outstanding_cents": 1334030
+            },
+            {
+              "invoice_id": 148829,
+              "outstanding_cents": 1333574
+            },
+            {
+              "invoice_id": 149169,
+              "outstanding_cents": 1465199
+            },
+            {
+              "invoice_id": 149318,
+              "outstanding_cents": 1323477
+            },
+            {
+              "invoice_id": 149321,
+              "outstanding_cents": 91820
+            },
+            {
+              "invoice_id": 149441,
+              "outstanding_cents": 327008
+            },
+            {
+              "invoice_id": 150285,
+              "outstanding_cents": 2138190
+            },
+            {
+              "invoice_id": 150636,
+              "outstanding_cents": 1299157
+            }
+          ]
+        },
+        {
+          "state": "post_payment",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ? UNION ALL SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            145140,
+            100,
+            25,
+            145140,
+            1648900,
+            25,
+            "2022-03-01",
+            "2023-04-02",
+            "2023-05-01",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 145140,
+              "outstanding_cents": 1648900
+            },
+            {
+              "invoice_id": 148221,
+              "outstanding_cents": 1334030
+            },
+            {
+              "invoice_id": 148829,
+              "outstanding_cents": 1333574
+            },
+            {
+              "invoice_id": 149169,
+              "outstanding_cents": 1465199
+            },
+            {
+              "invoice_id": 149318,
+              "outstanding_cents": 1323477
+            },
+            {
+              "invoice_id": 149321,
+              "outstanding_cents": 91820
+            },
+            {
+              "invoice_id": 149441,
+              "outstanding_cents": 327008
+            },
+            {
+              "invoice_id": 150285,
+              "outstanding_cents": 2138190
+            },
+            {
+              "invoice_id": 150636,
+              "outstanding_cents": 1299157
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T06",
+      "independent_check_passed": true,
+      "states": [
+        {
+          "state": "historical",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT NULL, NULL, 0 WHERE 0),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-05-01",
+            1000000
+          ],
+          "expected": [
+            {
+              "invoice_id": 144854,
+              "outstanding_cents": 1882016
+            },
+            {
+              "invoice_id": 145140,
+              "outstanding_cents": 3297900
+            },
+            {
+              "invoice_id": 145799,
+              "outstanding_cents": 2317982
+            },
+            {
+              "invoice_id": 146039,
+              "outstanding_cents": 1858180
+            },
+            {
+              "invoice_id": 146708,
+              "outstanding_cents": 2618142
+            },
+            {
+              "invoice_id": 146851,
+              "outstanding_cents": 2446318
+            },
+            {
+              "invoice_id": 146872,
+              "outstanding_cents": 2626266
+            },
+            {
+              "invoice_id": 147006,
+              "outstanding_cents": 2694694
+            },
+            {
+              "invoice_id": 147151,
+              "outstanding_cents": 1078356
+            },
+            {
+              "invoice_id": 148119,
+              "outstanding_cents": 1735831
+            },
+            {
+              "invoice_id": 148221,
+              "outstanding_cents": 1334030
+            },
+            {
+              "invoice_id": 148352,
+              "outstanding_cents": 2741868
+            },
+            {
+              "invoice_id": 148829,
+              "outstanding_cents": 1333574
+            },
+            {
+              "invoice_id": 149000,
+              "outstanding_cents": 2491606
+            },
+            {
+              "invoice_id": 149169,
+              "outstanding_cents": 1465199
+            },
+            {
+              "invoice_id": 149318,
+              "outstanding_cents": 1323477
+            },
+            {
+              "invoice_id": 150285,
+              "outstanding_cents": 2138190
+            },
+            {
+              "invoice_id": 150636,
+              "outstanding_cents": 1299157
+            }
+          ]
+        },
+        {
+          "state": "current",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            144854,
+            100,
+            25,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-05-01",
+            1000000
+          ],
+          "expected": [
+            {
+              "invoice_id": 144854,
+              "outstanding_cents": 1881916
+            },
+            {
+              "invoice_id": 145140,
+              "outstanding_cents": 3297900
+            },
+            {
+              "invoice_id": 145799,
+              "outstanding_cents": 2317982
+            },
+            {
+              "invoice_id": 146039,
+              "outstanding_cents": 1858180
+            },
+            {
+              "invoice_id": 146708,
+              "outstanding_cents": 2618142
+            },
+            {
+              "invoice_id": 146851,
+              "outstanding_cents": 2446318
+            },
+            {
+              "invoice_id": 146872,
+              "outstanding_cents": 2626266
+            },
+            {
+              "invoice_id": 147006,
+              "outstanding_cents": 2694694
+            },
+            {
+              "invoice_id": 147151,
+              "outstanding_cents": 1078356
+            },
+            {
+              "invoice_id": 148119,
+              "outstanding_cents": 1735831
+            },
+            {
+              "invoice_id": 148221,
+              "outstanding_cents": 1334030
+            },
+            {
+              "invoice_id": 148352,
+              "outstanding_cents": 2741868
+            },
+            {
+              "invoice_id": 148829,
+              "outstanding_cents": 1333574
+            },
+            {
+              "invoice_id": 149000,
+              "outstanding_cents": 2491606
+            },
+            {
+              "invoice_id": 149169,
+              "outstanding_cents": 1465199
+            },
+            {
+              "invoice_id": 149318,
+              "outstanding_cents": 1323477
+            },
+            {
+              "invoice_id": 150285,
+              "outstanding_cents": 2138190
+            },
+            {
+              "invoice_id": 150636,
+              "outstanding_cents": 1299157
+            }
+          ]
+        },
+        {
+          "state": "post_payment",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ? UNION ALL SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            144854,
+            100,
+            25,
+            144854,
+            940958,
+            25,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-05-01",
+            1000000
+          ],
+          "expected": [
+            {
+              "invoice_id": 145140,
+              "outstanding_cents": 3297900
+            },
+            {
+              "invoice_id": 145799,
+              "outstanding_cents": 2317982
+            },
+            {
+              "invoice_id": 146039,
+              "outstanding_cents": 1858180
+            },
+            {
+              "invoice_id": 146708,
+              "outstanding_cents": 2618142
+            },
+            {
+              "invoice_id": 146851,
+              "outstanding_cents": 2446318
+            },
+            {
+              "invoice_id": 146872,
+              "outstanding_cents": 2626266
+            },
+            {
+              "invoice_id": 147006,
+              "outstanding_cents": 2694694
+            },
+            {
+              "invoice_id": 147151,
+              "outstanding_cents": 1078356
+            },
+            {
+              "invoice_id": 148119,
+              "outstanding_cents": 1735831
+            },
+            {
+              "invoice_id": 148221,
+              "outstanding_cents": 1334030
+            },
+            {
+              "invoice_id": 148352,
+              "outstanding_cents": 2741868
+            },
+            {
+              "invoice_id": 148829,
+              "outstanding_cents": 1333574
+            },
+            {
+              "invoice_id": 149000,
+              "outstanding_cents": 2491606
+            },
+            {
+              "invoice_id": 149169,
+              "outstanding_cents": 1465199
+            },
+            {
+              "invoice_id": 149318,
+              "outstanding_cents": 1323477
+            },
+            {
+              "invoice_id": 150285,
+              "outstanding_cents": 2138190
+            },
+            {
+              "invoice_id": 150636,
+              "outstanding_cents": 1299157
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T07",
+      "independent_check_passed": true,
+      "states": [
+        {
+          "state": "historical",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT NULL, NULL, 0 WHERE 0),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            24,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-05-01",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 138640,
+              "outstanding_cents": 970150
+            },
+            {
+              "invoice_id": 138751,
+              "outstanding_cents": 826983
+            },
+            {
+              "invoice_id": 138808,
+              "outstanding_cents": 115538
+            },
+            {
+              "invoice_id": 139114,
+              "outstanding_cents": 225853
+            },
+            {
+              "invoice_id": 139795,
+              "outstanding_cents": 299657
+            },
+            {
+              "invoice_id": 140247,
+              "outstanding_cents": 27404
+            },
+            {
+              "invoice_id": 140257,
+              "outstanding_cents": 679232
+            },
+            {
+              "invoice_id": 140854,
+              "outstanding_cents": 270588
+            },
+            {
+              "invoice_id": 140916,
+              "outstanding_cents": 475561
+            },
+            {
+              "invoice_id": 141287,
+              "outstanding_cents": 772581
+            },
+            {
+              "invoice_id": 141400,
+              "outstanding_cents": 654311
+            },
+            {
+              "invoice_id": 141503,
+              "outstanding_cents": 629422
+            },
+            {
+              "invoice_id": 141595,
+              "outstanding_cents": 452411
+            },
+            {
+              "invoice_id": 142066,
+              "outstanding_cents": 121363
+            },
+            {
+              "invoice_id": 142143,
+              "outstanding_cents": 729104
+            },
+            {
+              "invoice_id": 142213,
+              "outstanding_cents": 569001
+            },
+            {
+              "invoice_id": 142659,
+              "outstanding_cents": 56386
+            },
+            {
+              "invoice_id": 143277,
+              "outstanding_cents": 65156
+            },
+            {
+              "invoice_id": 143309,
+              "outstanding_cents": 927434
+            },
+            {
+              "invoice_id": 143672,
+              "outstanding_cents": 930031
+            },
+            {
+              "invoice_id": 144148,
+              "outstanding_cents": 147249
+            },
+            {
+              "invoice_id": 144315,
+              "outstanding_cents": 187561
+            }
+          ]
+        },
+        {
+          "state": "current",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            24,
+            138640,
+            100,
+            24,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-05-01",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 138640,
+              "outstanding_cents": 970050
+            },
+            {
+              "invoice_id": 138751,
+              "outstanding_cents": 826983
+            },
+            {
+              "invoice_id": 138808,
+              "outstanding_cents": 115538
+            },
+            {
+              "invoice_id": 139114,
+              "outstanding_cents": 225853
+            },
+            {
+              "invoice_id": 139795,
+              "outstanding_cents": 299657
+            },
+            {
+              "invoice_id": 140247,
+              "outstanding_cents": 27404
+            },
+            {
+              "invoice_id": 140257,
+              "outstanding_cents": 679232
+            },
+            {
+              "invoice_id": 140854,
+              "outstanding_cents": 270588
+            },
+            {
+              "invoice_id": 140916,
+              "outstanding_cents": 475561
+            },
+            {
+              "invoice_id": 141287,
+              "outstanding_cents": 772581
+            },
+            {
+              "invoice_id": 141400,
+              "outstanding_cents": 654311
+            },
+            {
+              "invoice_id": 141503,
+              "outstanding_cents": 629422
+            },
+            {
+              "invoice_id": 141595,
+              "outstanding_cents": 452411
+            },
+            {
+              "invoice_id": 142066,
+              "outstanding_cents": 121363
+            },
+            {
+              "invoice_id": 142143,
+              "outstanding_cents": 729104
+            },
+            {
+              "invoice_id": 142213,
+              "outstanding_cents": 569001
+            },
+            {
+              "invoice_id": 142659,
+              "outstanding_cents": 56386
+            },
+            {
+              "invoice_id": 143277,
+              "outstanding_cents": 65156
+            },
+            {
+              "invoice_id": 143309,
+              "outstanding_cents": 927434
+            },
+            {
+              "invoice_id": 143672,
+              "outstanding_cents": 930031
+            },
+            {
+              "invoice_id": 144148,
+              "outstanding_cents": 147249
+            },
+            {
+              "invoice_id": 144315,
+              "outstanding_cents": 187561
+            }
+          ]
+        },
+        {
+          "state": "post_payment",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ? UNION ALL SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            24,
+            138640,
+            100,
+            24,
+            138640,
+            970050,
+            24,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-05-01",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 138751,
+              "outstanding_cents": 826983
+            },
+            {
+              "invoice_id": 138808,
+              "outstanding_cents": 115538
+            },
+            {
+              "invoice_id": 139114,
+              "outstanding_cents": 225853
+            },
+            {
+              "invoice_id": 139795,
+              "outstanding_cents": 299657
+            },
+            {
+              "invoice_id": 140247,
+              "outstanding_cents": 27404
+            },
+            {
+              "invoice_id": 140257,
+              "outstanding_cents": 679232
+            },
+            {
+              "invoice_id": 140854,
+              "outstanding_cents": 270588
+            },
+            {
+              "invoice_id": 140916,
+              "outstanding_cents": 475561
+            },
+            {
+              "invoice_id": 141287,
+              "outstanding_cents": 772581
+            },
+            {
+              "invoice_id": 141400,
+              "outstanding_cents": 654311
+            },
+            {
+              "invoice_id": 141503,
+              "outstanding_cents": 629422
+            },
+            {
+              "invoice_id": 141595,
+              "outstanding_cents": 452411
+            },
+            {
+              "invoice_id": 142066,
+              "outstanding_cents": 121363
+            },
+            {
+              "invoice_id": 142143,
+              "outstanding_cents": 729104
+            },
+            {
+              "invoice_id": 142213,
+              "outstanding_cents": 569001
+            },
+            {
+              "invoice_id": 142659,
+              "outstanding_cents": 56386
+            },
+            {
+              "invoice_id": 143277,
+              "outstanding_cents": 65156
+            },
+            {
+              "invoice_id": 143309,
+              "outstanding_cents": 927434
+            },
+            {
+              "invoice_id": 143672,
+              "outstanding_cents": 930031
+            },
+            {
+              "invoice_id": 144148,
+              "outstanding_cents": 147249
+            },
+            {
+              "invoice_id": 144315,
+              "outstanding_cents": 187561
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "T08",
+      "independent_check_passed": true,
+      "states": [
+        {
+          "state": "historical",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT NULL, NULL, 0 WHERE 0),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-04-02",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 147006,
+              "outstanding_cents": 2694694
+            }
+          ]
+        },
+        {
+          "state": "current",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            147006,
+            100,
+            25,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-04-02",
+            0
+          ],
+          "expected": [
+            {
+              "invoice_id": 147006,
+              "outstanding_cents": 2694594
+            }
+          ]
+        },
+        {
+          "state": "post_payment",
+          "sql": "WITH payment_events(business_id, invoice_id, amount_cents) AS (SELECT ?, ?, ? UNION ALL SELECT ?, ?, ?),\n    payments AS (SELECT business_id, invoice_id, SUM(amount_cents) paid\n                 FROM payment_events GROUP BY business_id, invoice_id),\n    invoices AS (SELECT DISTINCT businessID, transaction_id, transaction_date, due_date,\n                        CAST(ROUND(open_balance*100) AS INTEGER) balance_cents\n                 FROM master_txn_table WHERE transaction_type='invoice'),\n    current AS (SELECT i.*, MAX(0, balance_cents-COALESCE(p.paid,0)) outstanding\n                FROM invoices i LEFT JOIN payments p\n                ON i.businessID=p.business_id AND i.transaction_id=p.invoice_id)\n    SELECT transaction_id, outstanding FROM current\n    WHERE businessID=? AND transaction_date<=? AND due_date>=? AND due_date<=?\n      AND outstanding>? ORDER BY transaction_id",
+          "parameters": [
+            25,
+            147006,
+            100,
+            25,
+            147006,
+            2694594,
+            25,
+            "2023-04-01",
+            "2023-04-02",
+            "2023-04-02",
+            0
+          ],
+          "expected": []
+        }
+      ]
+    }
+  ]
+}

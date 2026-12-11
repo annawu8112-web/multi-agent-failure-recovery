@@ -1,0 +1,122 @@
+[
+  {
+    "unit_id": "pilot-01",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "methods": [
+      "M1_full_restart",
+      "M2_always_verify_plus_restart",
+      "M3_state_aware_recovery"
+    ]
+  },
+  {
+    "unit_id": "pilot-02",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "methods": [
+      "M1_full_restart",
+      "M2_always_verify_plus_restart",
+      "M3_state_aware_recovery"
+    ]
+  },
+  {
+    "unit_id": "pilot-03",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "methods": [
+      "M1_full_restart",
+      "M2_always_verify_plus_restart",
+      "M3_state_aware_recovery"
+    ]
+  },
+  {
+    "unit_id": "pilot-04",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "methods": [
+      "M1_full_restart",
+      "M2_always_verify_plus_restart",
+      "M3_state_aware_recovery"
+    ]
+  },
+  {
+    "unit_id": "pilot-05",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "methods": [
+      "M1_full_restart",
+      "M2_always_verify_plus_restart",
+      "M3_state_aware_recovery"
+    ]
+  },
+  {
+    "unit_id": "pilot-06",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "methods": [
+      "M1_full_restart",
+      "M2_always_verify_plus_restart",
+      "M3_state_aware_recovery"
+    ]
+  },
+  {
+    "unit_id": "pilot-07",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "methods": [
+      "M1_full_restart",
+      "M2_always_verify_plus_restart",
+      "M3_state_aware_recovery"
+    ]
+  },
+  {
+    "unit_id": "pilot-08",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "methods": [
+      "M1_full_restart",
+      "M2_always_verify_plus_restart",
+      "M3_state_aware_recovery"
+    ]
+  },
+  {
+    "unit_id": "pilot-09",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "methods": [
+      "M1_full_restart",
+      "M2_always_verify_plus_restart",
+      "M3_state_aware_recovery"
+    ]
+  },
+  {
+    "unit_id": "pilot-10",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "methods": [
+      "M1_full_restart",
+      "M2_always_verify_plus_restart",
+      "M3_state_aware_recovery"
+    ]
+  }
+]

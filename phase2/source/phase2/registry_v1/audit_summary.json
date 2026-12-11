@@ -1,0 +1,13 @@
+{
+  "status": "data_audited_not_model_validated",
+  "tasks": 8,
+  "oracle_comparisons": 24,
+  "meaningful_stale_changes": 8,
+  "meaningful_external_payment_changes": 8,
+  "formal_outcomes": 680,
+  "pilot_units": 10,
+  "pilot_method_outcomes": 30,
+  "model_calls": 0,
+  "source_hash": "89f890e3d55db08fe7f32fcfead6f56e22a3ab2615f9fc382f30e29ce9b94763",
+  "registry_hash": "f98964cd3a3369015a93afc1343a038e14064d3f0298879ea6d64f2f99786b41"
+}

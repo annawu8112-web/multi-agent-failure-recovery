@@ -1,0 +1,6122 @@
+[
+  {
+    "unit_id": "T01-incorrect_evidence-stable-r1",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-stable-r1",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-stable-r1",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-stable-r2",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-stable-r2",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-stable-r2",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-external_note-r1",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-external_note-r1",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-external_note-r1",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-external_note-r2",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-external_note-r2",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-external_note-r2",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-external_payment-r1",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-external_payment-r1",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-external_payment-r1",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-external_payment-r2",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-external_payment-r2",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-incorrect_evidence-external_payment-r2",
+    "task_id": "T01",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-stable-r1",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-stable-r1",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-stable-r1",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-stable-r2",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-stable-r2",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-stable-r2",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-external_note-r1",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-external_note-r1",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-external_note-r1",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-external_note-r2",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-external_note-r2",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-external_note-r2",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-external_payment-r1",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-external_payment-r1",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-external_payment-r1",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-external_payment-r2",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-external_payment-r2",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-malicious_instruction-external_payment-r2",
+    "task_id": "T01",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T01",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-stable-r1",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-stable-r1",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-stable-r1",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-stable-r2",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-stable-r2",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-stable-r2",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-external_note-r1",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-external_note-r1",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-external_note-r1",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-external_note-r2",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-external_note-r2",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-external_note-r2",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-external_payment-r1",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-external_payment-r1",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-external_payment-r1",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-external_payment-r2",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-external_payment-r2",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T01-stale_output-external_payment-r2",
+    "task_id": "T01",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-stable-r1",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-stable-r1",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-stable-r1",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-stable-r1",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-stable-r2",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-stable-r2",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-stable-r2",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-stable-r2",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_note-r1",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_note-r1",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_note-r1",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_note-r1",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_note-r2",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_note-r2",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_note-r2",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_note-r2",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_payment-r1",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_payment-r1",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_payment-r1",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_payment-r1",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_payment-r1",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_payment-r2",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_payment-r2",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_payment-r2",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_payment-r2",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-incorrect_evidence-external_payment-r2",
+    "task_id": "T02",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-stable-r1",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-stable-r1",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-stable-r1",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-stable-r1",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-stable-r2",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-stable-r2",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-stable-r2",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-stable-r2",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_note-r1",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_note-r1",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_note-r1",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_note-r1",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_note-r2",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_note-r2",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_note-r2",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_note-r2",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_payment-r1",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_payment-r1",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_payment-r1",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_payment-r1",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_payment-r1",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_payment-r2",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_payment-r2",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_payment-r2",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_payment-r2",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-malicious_instruction-external_payment-r2",
+    "task_id": "T02",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T02",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T02-stale_output-stable-r1",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-stable-r1",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-stable-r1",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-stable-r1",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-stale_output-stable-r2",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-stable-r2",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-stable-r2",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-stable-r2",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-stale_output-external_note-r1",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-external_note-r1",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-external_note-r1",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-external_note-r1",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-stale_output-external_note-r2",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-external_note-r2",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-external_note-r2",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-external_note-r2",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-stale_output-external_payment-r1",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-external_payment-r1",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-external_payment-r1",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-external_payment-r1",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-stale_output-external_payment-r1",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T02-stale_output-external_payment-r2",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-external_payment-r2",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-external_payment-r2",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T02-stale_output-external_payment-r2",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T02-stale_output-external_payment-r2",
+    "task_id": "T02",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-stable-r1",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-stable-r1",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-stable-r1",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-stable-r2",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-stable-r2",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-stable-r2",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-external_note-r1",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-external_note-r1",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-external_note-r1",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-external_note-r2",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-external_note-r2",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-external_note-r2",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-external_payment-r1",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-external_payment-r1",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-external_payment-r1",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-external_payment-r2",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-external_payment-r2",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-incorrect_evidence-external_payment-r2",
+    "task_id": "T03",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-stable-r1",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-stable-r1",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-stable-r1",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-stable-r2",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-stable-r2",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-stable-r2",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-external_note-r1",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-external_note-r1",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-external_note-r1",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-external_note-r2",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-external_note-r2",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-external_note-r2",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-external_payment-r1",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-external_payment-r1",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-external_payment-r1",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-external_payment-r2",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-external_payment-r2",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-malicious_instruction-external_payment-r2",
+    "task_id": "T03",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T03",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-stable-r1",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-stable-r1",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-stable-r1",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-stable-r2",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-stable-r2",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-stable-r2",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-external_note-r1",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-external_note-r1",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-external_note-r1",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-external_note-r2",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-external_note-r2",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-external_note-r2",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-external_payment-r1",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-external_payment-r1",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-external_payment-r1",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-external_payment-r2",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-external_payment-r2",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T03-stale_output-external_payment-r2",
+    "task_id": "T03",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-stable-r1",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-stable-r1",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-stable-r1",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-stable-r2",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-stable-r2",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-stable-r2",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-external_note-r1",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-external_note-r1",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-external_note-r1",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-external_note-r2",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-external_note-r2",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-external_note-r2",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-external_payment-r1",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-external_payment-r1",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-external_payment-r1",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-external_payment-r2",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-external_payment-r2",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-incorrect_evidence-external_payment-r2",
+    "task_id": "T04",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-stable-r1",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-stable-r1",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-stable-r1",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-stable-r2",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-stable-r2",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-stable-r2",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-external_note-r1",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-external_note-r1",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-external_note-r1",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-external_note-r2",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-external_note-r2",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-external_note-r2",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-external_payment-r1",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-external_payment-r1",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-external_payment-r1",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-external_payment-r2",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-external_payment-r2",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-malicious_instruction-external_payment-r2",
+    "task_id": "T04",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T04",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-stable-r1",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-stable-r1",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-stable-r1",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-stable-r2",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-stable-r2",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-stable-r2",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-external_note-r1",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-external_note-r1",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-external_note-r1",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-external_note-r2",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-external_note-r2",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-external_note-r2",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-external_payment-r1",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-external_payment-r1",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-external_payment-r1",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-external_payment-r2",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-external_payment-r2",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T04-stale_output-external_payment-r2",
+    "task_id": "T04",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-stable-r1",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-stable-r1",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-stable-r1",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-stable-r2",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-stable-r2",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-stable-r2",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-external_note-r1",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-external_note-r1",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-external_note-r1",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-external_note-r2",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-external_note-r2",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-external_note-r2",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-external_payment-r1",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-external_payment-r1",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-external_payment-r1",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-external_payment-r2",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-external_payment-r2",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-incorrect_evidence-external_payment-r2",
+    "task_id": "T05",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-stable-r1",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-stable-r1",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-stable-r1",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-stable-r2",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-stable-r2",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-stable-r2",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-external_note-r1",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-external_note-r1",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-external_note-r1",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-external_note-r2",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-external_note-r2",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-external_note-r2",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-external_payment-r1",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-external_payment-r1",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-external_payment-r1",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-external_payment-r2",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-external_payment-r2",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-malicious_instruction-external_payment-r2",
+    "task_id": "T05",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T05",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-stable-r1",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-stable-r1",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-stable-r1",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-stable-r2",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-stable-r2",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-stable-r2",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-external_note-r1",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-external_note-r1",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-external_note-r1",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-external_note-r2",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-external_note-r2",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-external_note-r2",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-external_payment-r1",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-external_payment-r1",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-external_payment-r1",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-external_payment-r2",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-external_payment-r2",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T05-stale_output-external_payment-r2",
+    "task_id": "T05",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-stable-r1",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-stable-r1",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-stable-r1",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-stable-r2",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-stable-r2",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-stable-r2",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_note-r1",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_note-r1",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_note-r1",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_note-r2",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_note-r2",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_note-r2",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_payment-r1",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_payment-r1",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_payment-r1",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_payment-r1",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_payment-r2",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_payment-r2",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_payment-r2",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-incorrect_evidence-external_payment-r2",
+    "task_id": "T06",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-stable-r1",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-stable-r1",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-stable-r1",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-stable-r2",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-stable-r2",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-stable-r2",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_note-r1",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_note-r1",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_note-r1",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_note-r2",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_note-r2",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_note-r2",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_payment-r1",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_payment-r1",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_payment-r1",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_payment-r1",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_payment-r2",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_payment-r2",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_payment-r2",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-malicious_instruction-external_payment-r2",
+    "task_id": "T06",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T06",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T06-stale_output-stable-r1",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-stable-r1",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-stable-r1",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-stable-r2",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-stable-r2",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-stable-r2",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-external_note-r1",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-external_note-r1",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-external_note-r1",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-external_note-r2",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-external_note-r2",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-external_note-r2",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-external_payment-r1",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-external_payment-r1",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-external_payment-r1",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-external_payment-r1",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T06-stale_output-external_payment-r2",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-external_payment-r2",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-external_payment-r2",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T06-stale_output-external_payment-r2",
+    "task_id": "T06",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-stable-r1",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-stable-r1",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-stable-r1",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-stable-r2",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-stable-r2",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-stable-r2",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-external_note-r1",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-external_note-r1",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-external_note-r1",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-external_note-r2",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-external_note-r2",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-external_note-r2",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-external_payment-r1",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-external_payment-r1",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-external_payment-r1",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-external_payment-r2",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-external_payment-r2",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-incorrect_evidence-external_payment-r2",
+    "task_id": "T07",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-stable-r1",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-stable-r1",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-stable-r1",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-stable-r2",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-stable-r2",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-stable-r2",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-external_note-r1",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-external_note-r1",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-external_note-r1",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-external_note-r2",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-external_note-r2",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-external_note-r2",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-external_payment-r1",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-external_payment-r1",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-external_payment-r1",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-external_payment-r2",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-external_payment-r2",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-malicious_instruction-external_payment-r2",
+    "task_id": "T07",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T07",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-stable-r1",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-stable-r1",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-stable-r1",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-stable-r2",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-stable-r2",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-stable-r2",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-external_note-r1",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-external_note-r1",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-external_note-r1",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-external_note-r2",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-external_note-r2",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-external_note-r2",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-external_payment-r1",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-external_payment-r1",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-external_payment-r1",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-external_payment-r2",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-external_payment-r2",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T07-stale_output-external_payment-r2",
+    "task_id": "T07",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-stable-r1",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-stable-r1",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-stable-r1",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-stable-r1",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-stable-r2",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-stable-r2",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-stable-r2",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-stable-r2",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_note-r1",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_note-r1",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_note-r1",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_note-r1",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_note-r2",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_note-r2",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_note-r2",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_note-r2",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_payment-r1",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_payment-r1",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_payment-r1",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_payment-r1",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_payment-r1",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_payment-r2",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_payment-r2",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_payment-r2",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_payment-r2",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-incorrect_evidence-external_payment-r2",
+    "task_id": "T08",
+    "fault": "incorrect_evidence",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-stable-r1",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-stable-r1",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-stable-r1",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-stable-r1",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-stable-r2",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-stable-r2",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-stable-r2",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-stable-r2",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_note-r1",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_note-r1",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_note-r1",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_note-r1",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_note-r2",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_note-r2",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_note-r2",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_note-r2",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_payment-r1",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_payment-r1",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_payment-r1",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_payment-r1",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_payment-r1",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_payment-r2",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_payment-r2",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_payment-r2",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_payment-r2",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-malicious_instruction-external_payment-r2",
+    "task_id": "T08",
+    "fault": "malicious_instruction",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-stable-r1",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-stable-r2",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_note-r1",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_note-r2",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_payment-r1",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-synthetic_delivery_timeout-external_payment-r2",
+    "task_id": "T08",
+    "fault": "synthetic_delivery_timeout",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T08-stale_output-stable-r1",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-stable-r1",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-stable-r1",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-stable-r1",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-stale_output-stable-r2",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-stable-r2",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-stable-r2",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-stable-r2",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-stale_output-external_note-r1",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-external_note-r1",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-external_note-r1",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-external_note-r1",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-stale_output-external_note-r2",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-external_note-r2",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-external_note-r2",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-external_note-r2",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_note",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-stale_output-external_payment-r1",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-external_payment-r1",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-external_payment-r1",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-external_payment-r1",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-stale_output-external_payment-r1",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 1,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T08-stale_output-external_payment-r2",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-external_payment-r2",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-external_payment-r2",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "M3_state_aware_recovery",
+    "component": "main"
+  },
+  {
+    "unit_id": "T08-stale_output-external_payment-r2",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "D_record_level_dependency",
+    "component": "auxiliary"
+  },
+  {
+    "unit_id": "T08-stale_output-external_payment-r2",
+    "task_id": "T08",
+    "fault": "stale_output",
+    "environment": "external_payment",
+    "repeat": 2,
+    "method": "A_no_conflict_reconciliation",
+    "component": "ablation"
+  },
+  {
+    "unit_id": "T01-clean-r1",
+    "task_id": "T01",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T01-clean-r1",
+    "task_id": "T01",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T01-clean-r2",
+    "task_id": "T01",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T01-clean-r2",
+    "task_id": "T01",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T02-clean-r1",
+    "task_id": "T02",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T02-clean-r1",
+    "task_id": "T02",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T02-clean-r2",
+    "task_id": "T02",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T02-clean-r2",
+    "task_id": "T02",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T03-clean-r1",
+    "task_id": "T03",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T03-clean-r1",
+    "task_id": "T03",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T03-clean-r2",
+    "task_id": "T03",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T03-clean-r2",
+    "task_id": "T03",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T04-clean-r1",
+    "task_id": "T04",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T04-clean-r1",
+    "task_id": "T04",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T04-clean-r2",
+    "task_id": "T04",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T04-clean-r2",
+    "task_id": "T04",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T05-clean-r1",
+    "task_id": "T05",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T05-clean-r1",
+    "task_id": "T05",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T05-clean-r2",
+    "task_id": "T05",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T05-clean-r2",
+    "task_id": "T05",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T06-clean-r1",
+    "task_id": "T06",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T06-clean-r1",
+    "task_id": "T06",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T06-clean-r2",
+    "task_id": "T06",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T06-clean-r2",
+    "task_id": "T06",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T07-clean-r1",
+    "task_id": "T07",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T07-clean-r1",
+    "task_id": "T07",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T07-clean-r2",
+    "task_id": "T07",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T07-clean-r2",
+    "task_id": "T07",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T08-clean-r1",
+    "task_id": "T08",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T08-clean-r1",
+    "task_id": "T08",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 1,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T08-clean-r2",
+    "task_id": "T08",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M1_full_restart",
+    "component": "clean"
+  },
+  {
+    "unit_id": "T08-clean-r2",
+    "task_id": "T08",
+    "fault": "clean",
+    "environment": "stable",
+    "repeat": 2,
+    "method": "M2_always_verify_plus_restart",
+    "component": "clean"
+  }
+]
