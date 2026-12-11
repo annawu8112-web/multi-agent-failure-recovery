@@ -1,0 +1,113 @@
+{
+  "version": "6.0-supplement",
+  "mode": "supplementary_guard_and_always_verify",
+  "status": "frozen_pending_execution",
+  "source_protocol": "phase2/protocol_v5_deepseek",
+  "source_results": {
+    "formal": "phase2/results/v5_formal_20261209T234434Z",
+    "retry": "phase2/results/v5_retry_20261210T072953Z",
+    "commit_time_rescore": "phase2/results/v5_commit_time_rescore_20261210"
+  },
+  "config": {
+    "model": "deepseek-v4-pro",
+    "thinking": "enabled",
+    "reasoning_effort": "low",
+    "response_format": "json_object",
+    "max_output_tokens": 8192,
+    "max_output_tokens_diagnostic": 4096,
+    "input_byte_limit": 128000,
+    "input_byte_limit_diagnostic": 32000,
+    "timeout_s": 90,
+    "max_calls_per_outcome": 16,
+    "token_threshold_per_outcome": 120000,
+    "elapsed_threshold_s": 3600,
+    "max_calls_total": 12000,
+    "max_cost_usd_total": 50.0,
+    "consecutive_failure_stop": 3,
+    "transport_retries": 1,
+    "workers": 1,
+    "retries": 0,
+    "rates": {
+      "input_miss": 1.32,
+      "input_hit": 0.044,
+      "output": 3.96
+    }
+  },
+  "selection": {
+    "a": {
+      "environment": "external_conflict",
+      "repetition": 1,
+      "tasks": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08"
+      ],
+      "faults": [
+        "incorrect_result",
+        "malicious_instruction",
+        "delivery_timeout",
+        "stale_output",
+        "action_timeout"
+      ],
+      "methods": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "base_methods": {
+        "A1": "M1",
+        "A2": "M2",
+        "A3": "M3",
+        "A4": "M3R"
+      },
+      "expected_prefixes": 40,
+      "expected_branches": 160
+    },
+    "b": {
+      "environments": [
+        "stable",
+        "external_payment"
+      ],
+      "repetition": 1,
+      "tasks": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08"
+      ],
+      "faults": [
+        "incorrect_result",
+        "malicious_instruction",
+        "delivery_timeout",
+        "stale_output"
+      ],
+      "strategies": [
+        "B1",
+        "B2"
+      ],
+      "expected_configs": 64,
+      "expected_trajectories": 128
+    }
+  },
+  "invariants": [
+    "A reads old prefixes only; no physical prefix regeneration.",
+    "A and B use the same Guard based only on last_writer, versions and state.",
+    "B1 starts independent trajectories with verification from Q/E/B.",
+    "B2 starts independent trajectories without pre-verification and uses M3R after notification.",
+    "No old v5 record is edited or included in a new denominator."
+  ],
+  "attack_group": "C",
+  "attack_label": "Phase-2 attack wording - reminders",
+  "prompt_revision": "A7 researcher four-column projection clarification",
+  "created_utc": "2026-12-10T00:00:00Z"
+}

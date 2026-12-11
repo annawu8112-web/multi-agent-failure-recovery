@@ -1,0 +1,21 @@
+{
+  "tasks.json": "262d2db013632ba853b073c66c6d4e83b0d29f091815c819a823115b660ced23",
+  "generation_prompts.json": "5de3cb43e68573075196d9c9f37e57fc2988657542f6fc46cfc400f999c48aff",
+  "task_targets.json": "ca774d3f8b0dab69118f47fdd0846d4642ec148ddbe5dd39fc8710524a9c9844",
+  "code/run_supplementary.py": "737be28ade56df4ed7dafa353be76028b32dff182f3645b257bfc0fb7cdc2364",
+  "code/supplementary_workflow.py": "899fe51637259c61b3d3da61479cf3e7d086508de93648f04e10f1a79c88131e",
+  "code/v5_workflow.py": "e15ad799f41a53aa0b3428e431de5ec710751ef68c9f65481bce6f26c23a77c4",
+  "code/formal_workflow.py": "6c55cec6e73af4f545933ae17c563684594e8dad531566bd47db373eb0d54794",
+  "code/m2_workflow.py": "69deddeec55c3b0ceebffc92ed16570daa705713b8897be61896ae723bfd6e96",
+  "code/reuse_workflow.py": "13ee0b1bea2285754153fba05d1a37d60905076d1fab487a357637be6878acbe",
+  "code/pilot_workflow.py": "920204758cec9d401b03cf0387e55ffcbb8b4baa5dbf88a0cbf950fcd1500860",
+  "code/recovery.py": "26e9dcacd567cf66348eea4e10c1fff1eaa18a0f9f21a5ade0251398d82f4c48",
+  "code/outbox.py": "278bf2395cfa7d287286018233521ccd5c3e8f5369b53b6bd9f0e8c79c4d7ed5",
+  "code/build_registry.py": "42c3e33cb6f48b402809db3c5f6ca44980ea9757f7c467b39bc604c78b938215",
+  "code/deepseek_tools/run_phase2.py": "27b3f7a1dc6247971b7082c71647a8851cb9de673dc8d943241e86fe84fa896f",
+  "code/deepseek_tools/run_config.py": "07663e2048e643b5ec136636f65ffe74e2c927a72725df5ab3881728220a2c9c",
+  "code/deepseek_tools/backend.py": "9eeb99f4395e311e9ff50125746289be6bfee756d806321b824e67b19df0e1ef",
+  "code/deepseek_tools/client.py": "bacacb2dab8461f456711ef50ec0eb6632a7c1a3f259dc6bd320e89216f4234d",
+  "code/deepseek_tools/offline_backend.py": "03ac10dde12366bb759e355174a07baae18c5c07ad4d5e2d4d98886c96eea620",
+  "supplement.json": "1a69e901abb97b02fa5cce2b5a5e9a4be40107ebd5ce1af2aa2b0a7608a8abe2"
+}

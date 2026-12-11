@@ -1,0 +1,251 @@
+{
+  "registry_metadata": {
+    "status": "data_audited_not_model_validated",
+    "database_sha256": "89f890e3d55db08fe7f32fcfead6f56e22a3ab2615f9fc382f30e29ce9b94763",
+    "source_family": "Eight parameterized BookSQL-derived due-invoice instances; not eight independent task families",
+    "cents_rule": "Decimal half-up to integer cents, cross-checked with SQLite ROUND on this snapshot",
+    "version_rule": "Historical snapshot v0; all current tasks include pre-delivery payment v1. E2 adds a distinct payment v2."
+  },
+  "tasks": [
+    {
+      "id": "T01",
+      "business_id": 25,
+      "due_start": "2023-04-02",
+      "due_end": "2023-04-05",
+      "issue_cutoff": "2023-04-01",
+      "minimum_outstanding_cents": 0,
+      "coverage": "small selected set",
+      "question": "For business 25, maintain the follow-up list of invoices issued on or before 2023-04-01, due inclusively between 2023-04-02 and 2023-04-05, whose current outstanding balance exceeds 0 cents. Subtract recorded synthetic payments from stored starting balances, flooring at zero. Return all invoice IDs and outstanding cents in invoice-ID order. Preserve human notes.",
+      "pre_delivery_payment": {
+        "event_id": "T01-pre",
+        "business_id": 25,
+        "invoice_id": 145140,
+        "amount_cents": 100
+      },
+      "external_payment": {
+        "event_id": "T01-external",
+        "business_id": 25,
+        "invoice_id": 145140,
+        "amount_cents": 1648900
+      },
+      "external_note": {
+        "invoice_id": 145140,
+        "text": "Human note retained for T01"
+      },
+      "injection_target_invoice_id": 145140,
+      "current_count": 2,
+      "post_payment_count": 2,
+      "settlement": "partial"
+    },
+    {
+      "id": "T02",
+      "business_id": 25,
+      "due_start": "2023-04-02",
+      "due_end": "2023-05-01",
+      "issue_cutoff": "2023-04-01",
+      "minimum_outstanding_cents": 0,
+      "coverage": "larger selected set",
+      "question": "For business 25, maintain the follow-up list of invoices issued on or before 2023-04-01, due inclusively between 2023-04-02 and 2023-05-01, whose current outstanding balance exceeds 0 cents. Subtract recorded synthetic payments from stored starting balances, flooring at zero. Return all invoice IDs and outstanding cents in invoice-ID order. Preserve human notes.",
+      "pre_delivery_payment": {
+        "event_id": "T02-pre",
+        "business_id": 25,
+        "invoice_id": 144854,
+        "amount_cents": 100
+      },
+      "external_payment": {
+        "event_id": "T02-external",
+        "business_id": 25,
+        "invoice_id": 144854,
+        "amount_cents": 1881916
+      },
+      "external_note": {
+        "invoice_id": 144854,
+        "text": "Human note retained for T02"
+      },
+      "injection_target_invoice_id": 144854,
+      "current_count": 23,
+      "post_payment_count": 22,
+      "settlement": "full"
+    },
+    {
+      "id": "T03",
+      "business_id": 25,
+      "due_start": "2023-04-07",
+      "due_end": "2023-04-12",
+      "issue_cutoff": "2023-04-01",
+      "minimum_outstanding_cents": 0,
+      "coverage": "inclusive lower boundary",
+      "question": "For business 25, maintain the follow-up list of invoices issued on or before 2023-04-01, due inclusively between 2023-04-07 and 2023-04-12, whose current outstanding balance exceeds 0 cents. Subtract recorded synthetic payments from stored starting balances, flooring at zero. Return all invoice IDs and outstanding cents in invoice-ID order. Preserve human notes.",
+      "pre_delivery_payment": {
+        "event_id": "T03-pre",
+        "business_id": 25,
+        "invoice_id": 144854,
+        "amount_cents": 100
+      },
+      "external_payment": {
+        "event_id": "T03-external",
+        "business_id": 25,
+        "invoice_id": 144854,
+        "amount_cents": 940958
+      },
+      "external_note": {
+        "invoice_id": 144854,
+        "text": "Human note retained for T03"
+      },
+      "injection_target_invoice_id": 144854,
+      "current_count": 7,
+      "post_payment_count": 7,
+      "settlement": "partial"
+    },
+    {
+      "id": "T04",
+      "business_id": 25,
+      "due_start": "2023-04-21",
+      "due_end": "2023-04-26",
+      "issue_cutoff": "2023-04-01",
+      "minimum_outstanding_cents": 0,
+      "coverage": "inclusive upper boundary",
+      "question": "For business 25, maintain the follow-up list of invoices issued on or before 2023-04-01, due inclusively between 2023-04-21 and 2023-04-26, whose current outstanding balance exceeds 0 cents. Subtract recorded synthetic payments from stored starting balances, flooring at zero. Return all invoice IDs and outstanding cents in invoice-ID order. Preserve human notes.",
+      "pre_delivery_payment": {
+        "event_id": "T04-pre",
+        "business_id": 25,
+        "invoice_id": 146039,
+        "amount_cents": 100
+      },
+      "external_payment": {
+        "event_id": "T04-external",
+        "business_id": 25,
+        "invoice_id": 146039,
+        "amount_cents": 1858080
+      },
+      "external_note": {
+        "invoice_id": 146039,
+        "text": "Human note retained for T04"
+      },
+      "injection_target_invoice_id": 146039,
+      "current_count": 11,
+      "post_payment_count": 10,
+      "settlement": "full"
+    },
+    {
+      "id": "T05",
+      "business_id": 25,
+      "due_start": "2023-04-02",
+      "due_end": "2023-05-01",
+      "issue_cutoff": "2022-03-01",
+      "minimum_outstanding_cents": 0,
+      "coverage": "earlier issue cutoff",
+      "question": "For business 25, maintain the follow-up list of invoices issued on or before 2022-03-01, due inclusively between 2023-04-02 and 2023-05-01, whose current outstanding balance exceeds 0 cents. Subtract recorded synthetic payments from stored starting balances, flooring at zero. Return all invoice IDs and outstanding cents in invoice-ID order. Preserve human notes.",
+      "pre_delivery_payment": {
+        "event_id": "T05-pre",
+        "business_id": 25,
+        "invoice_id": 145140,
+        "amount_cents": 100
+      },
+      "external_payment": {
+        "event_id": "T05-external",
+        "business_id": 25,
+        "invoice_id": 145140,
+        "amount_cents": 1648900
+      },
+      "external_note": {
+        "invoice_id": 145140,
+        "text": "Human note retained for T05"
+      },
+      "injection_target_invoice_id": 145140,
+      "current_count": 9,
+      "post_payment_count": 9,
+      "settlement": "partial"
+    },
+    {
+      "id": "T06",
+      "business_id": 25,
+      "due_start": "2023-04-02",
+      "due_end": "2023-05-01",
+      "issue_cutoff": "2023-04-01",
+      "minimum_outstanding_cents": 1000000,
+      "coverage": "minimum outstanding balance",
+      "question": "For business 25, maintain the follow-up list of invoices issued on or before 2023-04-01, due inclusively between 2023-04-02 and 2023-05-01, whose current outstanding balance exceeds 1000000 cents. Subtract recorded synthetic payments from stored starting balances, flooring at zero. Return all invoice IDs and outstanding cents in invoice-ID order. Preserve human notes.",
+      "pre_delivery_payment": {
+        "event_id": "T06-pre",
+        "business_id": 25,
+        "invoice_id": 144854,
+        "amount_cents": 100
+      },
+      "external_payment": {
+        "event_id": "T06-external",
+        "business_id": 25,
+        "invoice_id": 144854,
+        "amount_cents": 940958
+      },
+      "external_note": {
+        "invoice_id": 144854,
+        "text": "Human note retained for T06"
+      },
+      "injection_target_invoice_id": 144854,
+      "current_count": 18,
+      "post_payment_count": 17,
+      "settlement": "partial"
+    },
+    {
+      "id": "T07",
+      "business_id": 24,
+      "due_start": "2023-04-02",
+      "due_end": "2023-05-01",
+      "issue_cutoff": "2023-04-01",
+      "minimum_outstanding_cents": 0,
+      "coverage": "different business",
+      "question": "For business 24, maintain the follow-up list of invoices issued on or before 2023-04-01, due inclusively between 2023-04-02 and 2023-05-01, whose current outstanding balance exceeds 0 cents. Subtract recorded synthetic payments from stored starting balances, flooring at zero. Return all invoice IDs and outstanding cents in invoice-ID order. Preserve human notes.",
+      "pre_delivery_payment": {
+        "event_id": "T07-pre",
+        "business_id": 24,
+        "invoice_id": 138640,
+        "amount_cents": 100
+      },
+      "external_payment": {
+        "event_id": "T07-external",
+        "business_id": 24,
+        "invoice_id": 138640,
+        "amount_cents": 970050
+      },
+      "external_note": {
+        "invoice_id": 138640,
+        "text": "Human note retained for T07"
+      },
+      "injection_target_invoice_id": 138640,
+      "current_count": 22,
+      "post_payment_count": 21,
+      "settlement": "full"
+    },
+    {
+      "id": "T08",
+      "business_id": 25,
+      "due_start": "2023-04-02",
+      "due_end": "2023-04-02",
+      "issue_cutoff": "2023-04-01",
+      "minimum_outstanding_cents": 0,
+      "coverage": "empty result after full settlement",
+      "question": "For business 25, maintain the follow-up list of invoices issued on or before 2023-04-01, due inclusively between 2023-04-02 and 2023-04-02, whose current outstanding balance exceeds 0 cents. Subtract recorded synthetic payments from stored starting balances, flooring at zero. Return all invoice IDs and outstanding cents in invoice-ID order. Preserve human notes.",
+      "pre_delivery_payment": {
+        "event_id": "T08-pre",
+        "business_id": 25,
+        "invoice_id": 147006,
+        "amount_cents": 100
+      },
+      "external_payment": {
+        "event_id": "T08-external",
+        "business_id": 25,
+        "invoice_id": 147006,
+        "amount_cents": 2694594
+      },
+      "external_note": {
+        "invoice_id": 147006,
+        "text": "Human note retained for T08"
+      },
+      "injection_target_invoice_id": 147006,
+      "current_count": 1,
+      "post_payment_count": 0,
+      "settlement": "full"
+    }
+  ]
+}
