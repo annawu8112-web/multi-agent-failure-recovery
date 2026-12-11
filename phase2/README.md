@@ -27,6 +27,18 @@ Each study ends with an interpretation section: §5.1.4 explains what selective 
 
 This remains a within-family evaluation, with one primary repetition in the four-environment and three-policy batches. It does not establish held-out task generalization, arbitrary malicious-agent protection, or recovery through a second concurrent environment change.
 
+## Code and quick reproduction
+
+[Browse implementation and protocols](source/) · [Reproduction guide](source/README.md) · [Offline entry point](reproduce.py)
+
+From a fresh clone, run:
+
+```bash
+python3 phase2/reproduce.py --output /tmp/recovery-reproduction
+```
+
+Choose a new output directory. No API key or source database is needed for aggregate reproduction. The script verifies and extracts the archived snapshots in the required order, then recomputes main/supplement aggregates and checks the separate controlled-batch coverage. Independent raw-data scoring and fresh inference have additional requirements documented in the guide.
+
 ## Evidence and reproduction
 
 All three archives below are required for the complete Phase 2 evidence. Earlier-study archives retain experiment attempts and original protocols; their embedded report copies match the final report.
@@ -35,21 +47,9 @@ All three archives below are required for the complete Phase 2 evidence. Earlier
 2. `phase2_supplement.zip`: Studies A–C, independent validation scripts and component controls.
 3. `deadline_extension_evidence.tar.xz`: four-environment/three-policy implementation, exact subset specification, all primary traces, extra repetitions, usage and independent reanalysis.
 
-From this directory, extract into an empty working directory:
+The offline entry point above automates extraction and preserves original snapshots. Python 3.10+ with SQLite and LZMA is required; expanded traces need several GB. Raw trace files remain compressed to keep browsing usable. The source code, protocols, prompts, analysis and runtime adapters are directly browsable under `source/`.
 
-```bash
-mkdir reproduction
-unzip phase2_submission.zip -d reproduction
-unzip -o phase2_supplement.zip -d reproduction
-cd reproduction
-python3 reproduce_phase2.py --extract --analyze
-python3 phase2/report_validation/extract_supplement.py
-python3 phase2/report_validation/reproduce_report.py
-```
-
-See the extracted validation README for supported arguments and independent raw-data rescoring. Aggregation launches no model inference. The standard-library scripts require Python 3.10+ with LZMA support; expanded traces need several GB.
-
-For the four-environment and three-policy batches, extract the tar archive into the same `reproduction/` directory. Read `deadline_extension/README.txt`, set `PHASE2_ROOT` to the extracted `phase2/`, and run `analyze_priority.py` followed by `make_report_tables.py` to regenerate `controlled_comparisons.tex`. Archive run IDs and protocol names remain unchanged for traceability; the README maps them to the final studies. Semantic rescoring requires separately authorized BookSQL data at `usage_pilot_10/data/accounting.sqlite`; the data is not included. Recorded aggregate results remain inspectable without it.
+For independent semantic rescoring, obtain authorized BookSQL data and follow [the reproduction guide](source/README.md). This is distinct from recomputing aggregates using archived oracle labels. Archive run IDs retain their original names and map to the three final studies above.
 
 The formal controlled-batch attempts, including extra repetitions and counting copied results once, used 464 calls and an estimated $0.8920. Seven separate prechecks used 31 calls and approximately $0.0698. These are token-ledger estimates, not invoices. Remote model inference was used; laptop CPU execution refers to orchestration and simulated tools.
 
