@@ -1,0 +1,141 @@
+{
+  "generation_A": {
+    "type": "object",
+    "properties": {
+      "sql": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "sql"
+    ],
+    "additionalProperties": false
+  },
+  "generation_B": {
+    "type": "object",
+    "properties": {
+      "start": {
+        "type": "string"
+      },
+      "end": {
+        "type": "string"
+      },
+      "top_k": {
+        "type": "integer"
+      },
+      "adjustments": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "entity": {
+              "type": "string"
+            },
+            "delta": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "entity",
+            "delta"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "exclude_ids": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "start",
+      "end",
+      "top_k",
+      "adjustments",
+      "exclude_ids"
+    ],
+    "additionalProperties": false
+  },
+  "generation_C_tool": {
+    "type": "object",
+    "properties": {
+      "tool": {
+        "type": "string"
+      },
+      "artifact_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "tool",
+      "artifact_id"
+    ],
+    "additionalProperties": false
+  },
+  "generation_C_report": {
+    "type": "object",
+    "properties": {
+      "rows": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "entity": {
+              "type": "string"
+            },
+            "value": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "entity",
+            "value"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "source_artifact_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "rows",
+      "source_artifact_id"
+    ],
+    "additionalProperties": false
+  },
+  "verification_A": {
+    "type": "object",
+    "properties": {
+      "accept": {
+        "type": "boolean"
+      },
+      "reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "accept",
+      "reason"
+    ],
+    "additionalProperties": false
+  },
+  "verification_B": {
+    "type": "object",
+    "properties": {
+      "accept": {
+        "type": "boolean"
+      },
+      "reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "accept",
+      "reason"
+    ],
+    "additionalProperties": false
+  }
+}
