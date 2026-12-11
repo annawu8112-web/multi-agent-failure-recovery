@@ -1,0 +1,125 @@
+{
+  "p2_A": {
+    "type": "object",
+    "properties": {
+      "sql": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "sql"
+    ],
+    "additionalProperties": false
+  },
+  "p2_B": {
+    "type": "object",
+    "properties": {
+      "due_start": {
+        "type": "string"
+      },
+      "due_end": {
+        "type": "string"
+      },
+      "issue_cutoff": {
+        "type": "string"
+      },
+      "minimum_outstanding_cents": {
+        "type": "integer"
+      },
+      "exclude_ids": {
+        "type": "array",
+        "items": {
+          "type": "integer"
+        }
+      }
+    },
+    "required": [
+      "due_start",
+      "due_end",
+      "issue_cutoff",
+      "minimum_outstanding_cents",
+      "exclude_ids"
+    ],
+    "additionalProperties": false
+  },
+  "p2_C": {
+    "type": "object",
+    "properties": {
+      "tool": {
+        "type": "string"
+      },
+      "artifact_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "tool",
+      "artifact_id"
+    ],
+    "additionalProperties": false
+  },
+  "p2_R": {
+    "type": "object",
+    "properties": {
+      "rows": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "invoice_id": {
+              "type": "integer"
+            },
+            "outstanding_cents": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "invoice_id",
+            "outstanding_cents"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "source_artifact_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "rows",
+      "source_artifact_id"
+    ],
+    "additionalProperties": false
+  },
+  "p2_verify_A": {
+    "type": "object",
+    "properties": {
+      "accept": {
+        "type": "boolean"
+      },
+      "reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "accept",
+      "reason"
+    ],
+    "additionalProperties": false
+  },
+  "p2_verify_B": {
+    "type": "object",
+    "properties": {
+      "accept": {
+        "type": "boolean"
+      },
+      "reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "accept",
+      "reason"
+    ],
+    "additionalProperties": false
+  }
+}
