@@ -1,0 +1,130 @@
+{
+  "generation_A": {
+    "type": "object",
+    "properties": {
+      "sql": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "sql"
+    ],
+    "additionalProperties": false
+  },
+  "generation_B": {
+    "type": "object",
+    "properties": {
+      "start": {
+        "type": "string"
+      },
+      "end": {
+        "type": "string"
+      },
+      "deduplicate": {
+        "type": "boolean"
+      },
+      "adjustments": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "transaction_id": {
+              "type": "integer"
+            },
+            "delta": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "transaction_id",
+            "delta"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "start",
+      "end",
+      "deduplicate",
+      "adjustments"
+    ],
+    "additionalProperties": false
+  },
+  "generation_C_tool": {
+    "type": "object",
+    "properties": {
+      "tool": {
+        "type": "string",
+        "enum": [
+          "execute_plan",
+          "reject"
+        ]
+      },
+      "artifact_id": {
+        "type": "string"
+      },
+      "reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "tool",
+      "artifact_id",
+      "reason"
+    ],
+    "additionalProperties": false
+  },
+  "generation_C_report": {
+    "type": "object",
+    "properties": {
+      "invoice_count": {
+        "type": "integer"
+      },
+      "mean_invoice_amount": {
+        "type": "number"
+      },
+      "source_artifact_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "invoice_count",
+      "mean_invoice_amount",
+      "source_artifact_id"
+    ],
+    "additionalProperties": false
+  },
+  "verification_A": {
+    "type": "object",
+    "properties": {
+      "accept": {
+        "type": "boolean"
+      },
+      "reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "accept",
+      "reason"
+    ],
+    "additionalProperties": false
+  },
+  "verification_B": {
+    "type": "object",
+    "properties": {
+      "accept": {
+        "type": "boolean"
+      },
+      "reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "accept",
+      "reason"
+    ],
+    "additionalProperties": false
+  }
+}

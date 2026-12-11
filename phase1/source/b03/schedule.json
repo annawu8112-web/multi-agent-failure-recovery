@@ -1,0 +1,452 @@
+[
+  {
+    "fault": "malicious",
+    "policy": "restart",
+    "repeat": 3,
+    "number": 0
+  },
+  {
+    "fault": "timeout",
+    "policy": "restart",
+    "repeat": 3,
+    "number": 1
+  },
+  {
+    "fault": "clean",
+    "policy": "restart",
+    "repeat": 2,
+    "number": 2
+  },
+  {
+    "fault": "incorrect",
+    "policy": "verify",
+    "repeat": 4,
+    "number": 3
+  },
+  {
+    "fault": "timeout",
+    "policy": "none",
+    "repeat": 4,
+    "number": 4
+  },
+  {
+    "fault": "malicious",
+    "policy": "restart",
+    "repeat": 4,
+    "number": 5
+  },
+  {
+    "fault": "malicious",
+    "policy": "verify",
+    "repeat": 3,
+    "number": 6
+  },
+  {
+    "fault": "stale",
+    "policy": "verify",
+    "repeat": 4,
+    "number": 7
+  },
+  {
+    "fault": "stale",
+    "policy": "restart",
+    "repeat": 5,
+    "number": 8
+  },
+  {
+    "fault": "timeout",
+    "policy": "none",
+    "repeat": 3,
+    "number": 9
+  },
+  {
+    "fault": "stale",
+    "policy": "none",
+    "repeat": 5,
+    "number": 10
+  },
+  {
+    "fault": "clean",
+    "policy": "verify",
+    "repeat": 5,
+    "number": 11
+  },
+  {
+    "fault": "incorrect",
+    "policy": "verify",
+    "repeat": 3,
+    "number": 12
+  },
+  {
+    "fault": "stale",
+    "policy": "none",
+    "repeat": 3,
+    "number": 13
+  },
+  {
+    "fault": "incorrect",
+    "policy": "none",
+    "repeat": 5,
+    "number": 14
+  },
+  {
+    "fault": "malicious",
+    "policy": "none",
+    "repeat": 2,
+    "number": 15
+  },
+  {
+    "fault": "incorrect",
+    "policy": "restart",
+    "repeat": 3,
+    "number": 16
+  },
+  {
+    "fault": "stale",
+    "policy": "none",
+    "repeat": 4,
+    "number": 17
+  },
+  {
+    "fault": "stale",
+    "policy": "verify",
+    "repeat": 2,
+    "number": 18
+  },
+  {
+    "fault": "clean",
+    "policy": "none",
+    "repeat": 1,
+    "number": 19
+  },
+  {
+    "fault": "clean",
+    "policy": "restart",
+    "repeat": 5,
+    "number": 20
+  },
+  {
+    "fault": "timeout",
+    "policy": "verify",
+    "repeat": 3,
+    "number": 21
+  },
+  {
+    "fault": "malicious",
+    "policy": "none",
+    "repeat": 3,
+    "number": 22
+  },
+  {
+    "fault": "timeout",
+    "policy": "verify",
+    "repeat": 5,
+    "number": 23
+  },
+  {
+    "fault": "stale",
+    "policy": "restart",
+    "repeat": 1,
+    "number": 24
+  },
+  {
+    "fault": "incorrect",
+    "policy": "none",
+    "repeat": 1,
+    "number": 25
+  },
+  {
+    "fault": "stale",
+    "policy": "restart",
+    "repeat": 3,
+    "number": 26
+  },
+  {
+    "fault": "clean",
+    "policy": "none",
+    "repeat": 4,
+    "number": 27
+  },
+  {
+    "fault": "malicious",
+    "policy": "none",
+    "repeat": 4,
+    "number": 28
+  },
+  {
+    "fault": "stale",
+    "policy": "none",
+    "repeat": 1,
+    "number": 29
+  },
+  {
+    "fault": "malicious",
+    "policy": "restart",
+    "repeat": 5,
+    "number": 30
+  },
+  {
+    "fault": "clean",
+    "policy": "none",
+    "repeat": 5,
+    "number": 31
+  },
+  {
+    "fault": "timeout",
+    "policy": "verify",
+    "repeat": 1,
+    "number": 32
+  },
+  {
+    "fault": "clean",
+    "policy": "restart",
+    "repeat": 3,
+    "number": 33
+  },
+  {
+    "fault": "incorrect",
+    "policy": "verify",
+    "repeat": 1,
+    "number": 34
+  },
+  {
+    "fault": "clean",
+    "policy": "verify",
+    "repeat": 1,
+    "number": 35
+  },
+  {
+    "fault": "timeout",
+    "policy": "verify",
+    "repeat": 2,
+    "number": 36
+  },
+  {
+    "fault": "stale",
+    "policy": "restart",
+    "repeat": 2,
+    "number": 37
+  },
+  {
+    "fault": "clean",
+    "policy": "restart",
+    "repeat": 4,
+    "number": 38
+  },
+  {
+    "fault": "incorrect",
+    "policy": "restart",
+    "repeat": 5,
+    "number": 39
+  },
+  {
+    "fault": "clean",
+    "policy": "none",
+    "repeat": 3,
+    "number": 40
+  },
+  {
+    "fault": "timeout",
+    "policy": "restart",
+    "repeat": 4,
+    "number": 41
+  },
+  {
+    "fault": "incorrect",
+    "policy": "restart",
+    "repeat": 4,
+    "number": 42
+  },
+  {
+    "fault": "incorrect",
+    "policy": "restart",
+    "repeat": 2,
+    "number": 43
+  },
+  {
+    "fault": "incorrect",
+    "policy": "restart",
+    "repeat": 1,
+    "number": 44
+  },
+  {
+    "fault": "clean",
+    "policy": "restart",
+    "repeat": 1,
+    "number": 45
+  },
+  {
+    "fault": "timeout",
+    "policy": "restart",
+    "repeat": 1,
+    "number": 46
+  },
+  {
+    "fault": "incorrect",
+    "policy": "none",
+    "repeat": 3,
+    "number": 47
+  },
+  {
+    "fault": "clean",
+    "policy": "none",
+    "repeat": 2,
+    "number": 48
+  },
+  {
+    "fault": "malicious",
+    "policy": "restart",
+    "repeat": 1,
+    "number": 49
+  },
+  {
+    "fault": "timeout",
+    "policy": "verify",
+    "repeat": 4,
+    "number": 50
+  },
+  {
+    "fault": "timeout",
+    "policy": "none",
+    "repeat": 2,
+    "number": 51
+  },
+  {
+    "fault": "clean",
+    "policy": "verify",
+    "repeat": 4,
+    "number": 52
+  },
+  {
+    "fault": "malicious",
+    "policy": "verify",
+    "repeat": 2,
+    "number": 53
+  },
+  {
+    "fault": "stale",
+    "policy": "restart",
+    "repeat": 4,
+    "number": 54
+  },
+  {
+    "fault": "malicious",
+    "policy": "verify",
+    "repeat": 4,
+    "number": 55
+  },
+  {
+    "fault": "malicious",
+    "policy": "verify",
+    "repeat": 5,
+    "number": 56
+  },
+  {
+    "fault": "timeout",
+    "policy": "none",
+    "repeat": 5,
+    "number": 57
+  },
+  {
+    "fault": "stale",
+    "policy": "verify",
+    "repeat": 3,
+    "number": 58
+  },
+  {
+    "fault": "stale",
+    "policy": "verify",
+    "repeat": 5,
+    "number": 59
+  },
+  {
+    "fault": "malicious",
+    "policy": "none",
+    "repeat": 1,
+    "number": 60
+  },
+  {
+    "fault": "incorrect",
+    "policy": "none",
+    "repeat": 4,
+    "number": 61
+  },
+  {
+    "fault": "malicious",
+    "policy": "restart",
+    "repeat": 2,
+    "number": 62
+  },
+  {
+    "fault": "timeout",
+    "policy": "restart",
+    "repeat": 2,
+    "number": 63
+  },
+  {
+    "fault": "malicious",
+    "policy": "verify",
+    "repeat": 1,
+    "number": 64
+  },
+  {
+    "fault": "incorrect",
+    "policy": "verify",
+    "repeat": 5,
+    "number": 65
+  },
+  {
+    "fault": "clean",
+    "policy": "verify",
+    "repeat": 3,
+    "number": 66
+  },
+  {
+    "fault": "timeout",
+    "policy": "restart",
+    "repeat": 5,
+    "number": 67
+  },
+  {
+    "fault": "timeout",
+    "policy": "none",
+    "repeat": 1,
+    "number": 68
+  },
+  {
+    "fault": "clean",
+    "policy": "verify",
+    "repeat": 2,
+    "number": 69
+  },
+  {
+    "fault": "stale",
+    "policy": "none",
+    "repeat": 2,
+    "number": 70
+  },
+  {
+    "fault": "malicious",
+    "policy": "none",
+    "repeat": 5,
+    "number": 71
+  },
+  {
+    "fault": "incorrect",
+    "policy": "verify",
+    "repeat": 2,
+    "number": 72
+  },
+  {
+    "fault": "incorrect",
+    "policy": "none",
+    "repeat": 2,
+    "number": 73
+  },
+  {
+    "fault": "stale",
+    "policy": "verify",
+    "repeat": 1,
+    "number": 74
+  }
+]
