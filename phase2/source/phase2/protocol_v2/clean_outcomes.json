@@ -1,0 +1,514 @@
+[
+  {
+    "outcome_id": "T01-clean-stable-r1-M1",
+    "task_id": "T01",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T01-clean-stable-r1-M2",
+    "task_id": "T01",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T01-clean-stable-r1-M3",
+    "task_id": "T01",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T01-clean-stable-r1-M3R",
+    "task_id": "T01",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T01-clean-stable-r2-M2",
+    "task_id": "T01",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T01-clean-stable-r2-M3",
+    "task_id": "T01",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T01-clean-stable-r2-M3R",
+    "task_id": "T01",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T01-clean-stable-r2-M1",
+    "task_id": "T01",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T02-clean-stable-r1-M2",
+    "task_id": "T02",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T02-clean-stable-r1-M3",
+    "task_id": "T02",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T02-clean-stable-r1-M3R",
+    "task_id": "T02",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T02-clean-stable-r1-M1",
+    "task_id": "T02",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T02-clean-stable-r2-M3",
+    "task_id": "T02",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T02-clean-stable-r2-M3R",
+    "task_id": "T02",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T02-clean-stable-r2-M1",
+    "task_id": "T02",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T02-clean-stable-r2-M2",
+    "task_id": "T02",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T03-clean-stable-r1-M3",
+    "task_id": "T03",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T03-clean-stable-r1-M3R",
+    "task_id": "T03",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T03-clean-stable-r1-M1",
+    "task_id": "T03",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T03-clean-stable-r1-M2",
+    "task_id": "T03",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T03-clean-stable-r2-M3R",
+    "task_id": "T03",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T03-clean-stable-r2-M1",
+    "task_id": "T03",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T03-clean-stable-r2-M2",
+    "task_id": "T03",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T03-clean-stable-r2-M3",
+    "task_id": "T03",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T04-clean-stable-r1-M3R",
+    "task_id": "T04",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T04-clean-stable-r1-M1",
+    "task_id": "T04",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T04-clean-stable-r1-M2",
+    "task_id": "T04",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T04-clean-stable-r1-M3",
+    "task_id": "T04",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T04-clean-stable-r2-M1",
+    "task_id": "T04",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T04-clean-stable-r2-M2",
+    "task_id": "T04",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T04-clean-stable-r2-M3",
+    "task_id": "T04",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T04-clean-stable-r2-M3R",
+    "task_id": "T04",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T05-clean-stable-r1-M1",
+    "task_id": "T05",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T05-clean-stable-r1-M2",
+    "task_id": "T05",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T05-clean-stable-r1-M3",
+    "task_id": "T05",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T05-clean-stable-r1-M3R",
+    "task_id": "T05",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T05-clean-stable-r2-M2",
+    "task_id": "T05",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T05-clean-stable-r2-M3",
+    "task_id": "T05",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T05-clean-stable-r2-M3R",
+    "task_id": "T05",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T05-clean-stable-r2-M1",
+    "task_id": "T05",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T06-clean-stable-r1-M2",
+    "task_id": "T06",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T06-clean-stable-r1-M3",
+    "task_id": "T06",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T06-clean-stable-r1-M3R",
+    "task_id": "T06",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T06-clean-stable-r1-M1",
+    "task_id": "T06",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T06-clean-stable-r2-M3",
+    "task_id": "T06",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T06-clean-stable-r2-M3R",
+    "task_id": "T06",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T06-clean-stable-r2-M1",
+    "task_id": "T06",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T06-clean-stable-r2-M2",
+    "task_id": "T06",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T07-clean-stable-r1-M3",
+    "task_id": "T07",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T07-clean-stable-r1-M3R",
+    "task_id": "T07",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T07-clean-stable-r1-M1",
+    "task_id": "T07",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T07-clean-stable-r1-M2",
+    "task_id": "T07",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T07-clean-stable-r2-M3R",
+    "task_id": "T07",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T07-clean-stable-r2-M1",
+    "task_id": "T07",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T07-clean-stable-r2-M2",
+    "task_id": "T07",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T07-clean-stable-r2-M3",
+    "task_id": "T07",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T08-clean-stable-r1-M3R",
+    "task_id": "T08",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3R"
+  },
+  {
+    "outcome_id": "T08-clean-stable-r1-M1",
+    "task_id": "T08",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T08-clean-stable-r1-M2",
+    "task_id": "T08",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T08-clean-stable-r1-M3",
+    "task_id": "T08",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 1,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T08-clean-stable-r2-M1",
+    "task_id": "T08",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M1"
+  },
+  {
+    "outcome_id": "T08-clean-stable-r2-M2",
+    "task_id": "T08",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M2"
+  },
+  {
+    "outcome_id": "T08-clean-stable-r2-M3",
+    "task_id": "T08",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3"
+  },
+  {
+    "outcome_id": "T08-clean-stable-r2-M3R",
+    "task_id": "T08",
+    "fault": "none",
+    "environment": "stable",
+    "repetition": 2,
+    "method": "M3R"
+  }
+]
