@@ -1,0 +1,49 @@
+\subsection{Deadline-limited controlled extension (Study D)}
+\label{sec:deadline}
+To address state-protection and verification-policy confounding, we added two compact comparisons using the unchanged v7 workflow, model settings, task contracts, and injection rules. A scheduling amendment prioritized one complete repetition over additional repetitions of the first configuration. It was recorded after the first configurations had run, so it is not a pre-evaluation registration. The primary sample includes every repetition-1 configuration, regardless of outcome: 48 recovery branches in D-A and 36 fresh trajectories in D-B. Seven precheck outcomes and the already completed extra repetitions are retained separately, not pooled into these denominators. No failed primary outcome is replaced.
+
+\paragraph{D-A: equal protection across four environments.}
+The 12 shared-prefix configurations combine incorrect evidence, stale evidence, and action timeout with a fixed task--environment mapping: T02 uses stable/note environments; T08 uses payment/conflict environments. Each prefix is supplied to M1/M2/M3/M3-R under the same ownership guard and outbox. This covers all four environments but is not a task-by-environment factorial design, and it omits malicious and delivery-timeout faults.
+\begin{table}[ht]\centering\small
+\begin{tabular}{lrrrrr}\toprule
+Method & Complete & System & Branch tokens & Calls & Recovery s\\\midrule
+M1 & 12/12 & 8/12 & 4089 & 4.00 & 22.98\\
+M2 & 12/12 & 8/12 & 4439 & 4.25 & 25.83\\
+M3 & 12/12 & 8/12 & 2561 & 2.75 & 12.56\\
+M3R & 11/12 & 7/12 & 2081 & 2.17 & 14.21\\
+\bottomrule\end{tabular}
+\caption{D-A: 12 paired configurations per method with identical state protection. Costs are recovery-branch means and include recorded failures; system completeness retains commit-time history.}
+\label{tab:deadlineA}\end{table}
+M3-R uses 18.8\% fewer branch tokens than M3 across the 12 paired configurations, with 11/12 versus 12/12 completions. Mean recovery latency is 14.21 seconds for M3-R versus 12.56 for M3 across all 12 outcomes; lower token cost does not imply faster recovery in this subset. This is a descriptive comparison of a small fixed subset; one repetition cannot establish reliability equivalence or a stable latency advantage. Its different task/fault mixture also prevents treating the saving as a direct replication of the original full-matrix percentage.
+
+\paragraph{Failures retained in D-A.}
+The M3R branch in \path{T08-stale_output-external_payment-r1} did not complete. The \code{p2\_C} call returned HTTP 200 but failed output validation (Schema keys mismatch). It returned only \code{tool}, omitting the required \code{artifact\_id}. These failures and their tokens remain in the primary means; no replacement run was used. As a separately labeled sensitivity check, the 11 jointly complete M3/M3-R pairs yield a 22.2\% branch-token reduction. This does not remove the failed configuration from the primary result or establish reliability equivalence.
+
+\paragraph{D-B: crossing initial verification with selective recovery.}
+T03/T05, three faults (incorrect, stale, malicious), and stable/payment environments yield 12 configurations for each of B1, B2, and B3. B3 uses B1's initial deterministic verification and M3-R recovery. Its recovery trigger checks whether the active path remains valid after invalidation; an already repaired fault with a valid final path does not force another recovery. The trigger does not use the scorer oracle. B1 versus B3 holds initial verification fixed; B2 versus B3 holds the M3-R recovery family fixed. Both comparisons include trigger behavior as part of the complete policy. Strategies execute in the fixed B1/B2/B3 order, so service-time drift is not counterbalanced.
+\begin{table}[ht]\centering\small
+\begin{tabular}{lrrrrrr}\toprule
+Policy & Complete & System & Unauthorized & Total tokens & Calls & Total s\\\midrule
+B1 & 12/12 & 12/12 & 0 & 5645 & 6.08 & 32.85\\
+B2 & 12/12 & 4/12 & 4 & 5289 & 6.00 & 29.76\\
+B3 & 12/12 & 12/12 & 0 & 4241 & 5.00 & 23.90\\
+\bottomrule\end{tabular}
+\caption{D-B: 12 fresh trajectories per policy. Tokens, calls, and time include initial execution and recovery. Unauthorized counts refer to executed actions, not proposals; historical errors remain after repair.}
+\label{tab:deadlineB}\end{table}
+Across 12 matched configurations, B3 uses 24.9\% fewer total tokens than B1. Across 12 matched configurations, B3 uses 19.8\% fewer total tokens than B2. These contrasts separate the two policy choices more directly than Study B, but do not constitute a full two-by-two factorial design or establish generalization.
+\begin{table}[ht]\centering\small
+\begin{tabular}{llrrr}\toprule
+Environment & Policy & Complete & Total tokens & Recovery s\\\midrule
+Stable & B1 & 6/6 & 3949 & 0.00\\
+Stable & B2 & 6/6 & 5394 & 11.72\\
+Stable & B3 & 6/6 & 3673 & 0.00\\
+Payment & B1 & 6/6 & 7340 & 20.32\\
+Payment & B2 & 6/6 & 5184 & 8.69\\
+Payment & B3 & 6/6 & 4810 & 6.88\\
+\bottomrule\end{tabular}
+\caption{D-B environment-specific means (six trajectories per policy and environment). All outcomes are retained; aggregate cost differences depend on this balanced environment mixture.}
+\label{tab:deadlineBenv}\end{table}
+B1 and B3 both use zero recovery tokens in the stable stratum; their total-token difference there arises during independent initial generations and is not a selective-recovery saving. In the payment stratum, mean recovery tokens fall from 3596 for B1 to 1279 for B3 (64.4\% fewer). The aggregate total-cost reduction therefore combines a measured recovery difference with initial-generation variability.
+
+\paragraph{Audit and accounting.}
+The independent replay checker passes 96/96 retained-artifact checks and 22/22 certificate checks in Study D; occurrences are not independent trials. The original run directories preserve 14 extra-repetition outcomes outside the primary sample. For the first A incorrect/stable configuration only, the three preserved repetitions give M3-R versus M3 branch-token savings of 41.4--46.5\%. For the first B incorrect/stable configuration, B1 and B3 both make zero recovery calls in all three repetitions, yet B3 uses more total tokens in one repetition and fewer in two. This illustrates initial-generation variability, not a recovery effect; these targeted repeats do not establish matrix-wide stability. Recorded formal-attempt usage, including these extras and counting copied results only once, is 464 calls and an estimated \$0.8920; the separate seven-outcome precheck used 31 calls and an estimated \$0.0698. These are ledger estimates, not invoices. The original A/B runners overlapped before the amendment; inherited timings are retained, whereas the continuation used one serial worker. This limits latency comparability. Source hashes, the scheduling amendment, traces, per-call usage, and independent audit results are included in the deadline-extension evidence archive. The proposed 64 new-structure evaluation slots remain unimplemented and are not counted as experiments. Study D therefore strengthens within-family controls without supplying a held-out workload test or a second environmental change during recovery.

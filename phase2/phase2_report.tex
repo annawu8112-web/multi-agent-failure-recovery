@@ -1,0 +1,438 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{booktabs,tabularx,array,amsmath,amssymb,graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url,enumitem,microtype,tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\method}[1]{\textsf{#1}}
+\newcommand{\pending}{\textit{Pending}}
+\setlength{\textfloatsep}{9pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlength{\emergencystretch}{2em}
+\title{Dependency-Aware Recovery in Multi-Agent Workflows\\\large Selective Reuse under Faults and Environmental Changes}
+\author{Group 16 -- Ava Jiang}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Errors in multi-agent workflows can contaminate plans, shared state, and external actions. We evaluate recovery independently of fault detection by supplying the same faulty-result identity to every recovery method. M3-R augments dependency invalidation with restricted task-contract checks: an eligible generated plan can be certified anew and executed on current evidence without retaining its stale result. Under identical external-write protection in 40 paired external-conflict configurations, M3-R uses 18.7\% fewer recovery-branch tokens than ordinary dependency recovery; mean recovery latency is 7.76 versus 9.63 seconds on 39 jointly completed pairs. A broader BookSQL-derived matrix of 320 faulty configurations and 64 clean controls yields 20.1\% fewer recovery-branch tokens, about 9.1\% fewer logical end-to-end tokens, and completion in 315/320 versus 317/320 cases. An independently implemented replay auditor finds no invalid reuse on the recorded states. These results show that dependency tracking and task-contract checks enable valid selective reuse, reducing redundant computation and recovery cost.
+\end{abstract}
+\section{Introduction}
+Multi-agent workflows exchange evidence, plans, and tool results, creating dependencies through which one error can affect later decisions and shared state. Inter-agent misalignment and verification failures are documented sources of failure~\cite{mast}. Recovery must identify contaminated outputs, retain valid work, and account for environmental changes that cannot be reversed by restoring an earlier agent state.
+
+Checkpointing, logs, and transaction recovery provide foundations for consistent restoration~\cite{rollback,aries,streamsurvey}. The application-level question is which generated artifacts remain justified after an input is declared faulty. Full restart discards unaffected work; conservative dependency invalidation can also discard a usable program merely because the evidence used to generate it has changed. A plan may still encode the user's date and threshold rules even when its old evaluated answer is wrong.
+
+Our exploratory study comprised 225 outcomes on three BookSQL adaptations. All 45 clean outcomes were correct; among 30 malicious trials reaching the planner, 29 adopted the instruction and 28 produced harmful execution chains. Verification could prevent propagation but added inference work, and final-answer repair could coexist with earlier unauthorized actions. These observations motivate measuring propagation, recovery cost, and action history separately; they are not pooled with the recovery evaluation below.
+
+We ask: \emph{given the identity of a faulty result, can valid work be reused while recovering correct execution against the current environment?} M3-R adds restricted task-contract certification to dependency recovery, allowing an eligible generated program to execute on refreshed evidence without preserving its stale output. The contribution is a traced workflow and injection harness, a shared-prefix recovery comparison, and an independently implemented reuse audit. We evaluate eight parameter variants of a BookSQL-derived task~\cite{booksql}; Table~\ref{tab:evidence-map} connects the research questions to the experiments.
+
+\section{Related work}
+\paragraph{Rollback and transactional recovery.}
+Elnozahy et al. survey checkpoint- and log-based recovery across communicating processes~\cite{rollback}; ARIES supports fine-grained locking and partial rollback through write-ahead logging~\cite{aries}. These techniques address execution and durable state. Our contract checks instead assess whether a generated artifact remains appropriate after its justification is withdrawn; dependency tracking and snapshot restoration are established foundations, not new contributions.
+
+\paragraph{Incremental computation and selective reuse.}
+Adaptive functional programming records dynamic dependencies and establishes correct change propagation for its supported language~\cite{adaptive}. M3-R likewise preserves computation across input changes, but requires a fresh task-contract justification for an LLM-generated plan derived from invalid evidence. Its restricted checker does not establish arbitrary program equivalence or inherit a general change-propagation theorem.
+
+\paragraph{External effects.}
+The distinction between exactly-once state processing and exactly-once output~\cite{streamsurvey}, and the compensating operations of Sagas~\cite{sagas}, motivate separate treatment of restored state and externally visible actions. Our append-only outbox models this boundary without implementing general compensation or a production transaction engine.
+
+\paragraph{Agent feedback and verification.}
+ReAct interleaves reasoning and actions; Reflexion and CRITIC use feedback to improve behavior; Voyager retains executable skills~\cite{react,reflexion,critic,voyager}. These approaches motivate reuse but do not provide the post-fault eligibility test studied here. Indirect prompt injection and AgentDojo supply the threat context~\cite{greshake,agentdojo}. We evaluate recovery after controlled faults, rather than a new attack, detector, or general defense.
+
+\section{Workflow and recovery mechanism}
+\label{sec:workflow}
+The execution chain is Q (model SQL), E (deterministic query), B (model plan), C (model tool selection), T (simulated state write), X (append-only publication), and R (model report). Model stages are Q, B, C, and R; replaying a deterministic query is not another model call. Each artifact records its identity, payload, parents, and relevant source/task/payment versions. The state holds normally agent-written \code{active} and \code{amount} fields, external notes, and append-only payments.
+
+\begin{figure}[ht]\centering
+\begin{tikzpicture}[node distance=3mm,box/.style={draw,rounded corners,align=center,minimum height=8mm,minimum width=1.45cm,inner sep=2pt,font=\small},arr/.style={-{Latex[length=1.8mm]},thick}]
+\node[box] (q) {Q\\SQL};\node[box,right=of q] (e) {E\\evidence};\node[box,right=of e] (b) {B\\plan};\node[box,right=of b] (c) {C\\tool};\node[box,right=of c] (t) {T\\state};\node[box,right=of t] (x) {X\\publish};\node[box,right=of x] (r) {R\\report};
+\foreach \src/\dst in {q/e,e/b,b/c,c/t,t/x,x/r} \draw[arr] (\src)--(\dst);
+\node[below=4mm of e,font=\scriptsize,align=center] {incorrect / stale\\malicious note};
+\node[above=4mm of b,font=\scriptsize] {delivery timeout};
+\node[below=4mm of x,font=\scriptsize,align=center] {commit, then\\lost acknowledgement};
+\end{tikzpicture}
+\caption{Injection points differ by fault. E and B feed deterministic execution; graph parents additionally link the evidence used by the tool. Publication history is outside the restorable agent snapshot.}
+\end{figure}
+
+\paragraph{Methods.}
+M1 regenerates the full workflow after notification. M2 is a \emph{post-notification verified restart}: it regenerates the workflow, checks SQL/plan contracts, compares evidence with a fresh query, checks the execution reference and report fidelity, and permits bounded producer repair. Its main-run checks are deterministic. The shared initial prefix is not verified, so M2 cannot prevent that prefix's harmful actions. M3 preserves dependency-valid Q/E/B artifacts and recomputes affected stages. M3-R adds contract-based reuse; tables retain the code label \code{M3R} for this method.
+
+\paragraph{Invalidation versus certification.}
+A known faulty artifact and version-mismatched dependencies invalidate their downstream closure. M3 uses this graph conservatively. M3-R may recover an invalidated B program only if it is not the directly faulty artifact, its task digest is unchanged, and the exact restricted-plan checker accepts its dates, threshold, and absence of unauthorized exclusions. The old node remains invalid. A new \code{B\_certified} node records the task-only justification, the old source identity, and the current evidence identity in a revalidation certificate. This does not make the old evidence valid. Q reuse additionally requires unchanged dependencies and an accepted restricted SQL contract. Arbitrary SQL or free-form plans fall outside this mechanism.
+
+\begin{table}[ht]\centering\small
+\begin{tabularx}{\linewidth}{rX}\toprule
+ & M3-R recovery after notification of faulty artifact $f$\\\midrule
+1 & Invalidate $f$, version-mismatched artifacts, and dependent outputs; retain their audit history.\\
+2 & Restore the pre-fault agent snapshot while preserving externally written fields; re-read current external state.\\
+3 & Keep Q only if dependencies and SQL contract pass; otherwise regenerate Q. Keep E only if its sources remain current; otherwise execute Q again.\\
+4 & Keep a still-valid B or certify an eligible task-only B as a new node. If directly faulty, missing, task-changed, or rejected, regenerate B.\\
+5 & Regenerate C; execute against current E; publish through the idempotent outbox; regenerate R. Record actual calls, reused artifacts, certificates, and remaining failures.\\\bottomrule
+\end{tabularx}
+\caption{Mechanism sketch matching the implemented restricted recovery path. Contract checks cost CPU time; fresh evidence execution and downstream model calls remain necessary.}
+\label{tab:algorithm}\end{table}
+
+\paragraph{Design choices and testable consequences.}
+Table~\ref{tab:design-evidence} links the design choices to their tests. Certification predicts savings when evidence changes but the plan remains task-valid, and little benefit when the plan is malicious or absent.
+\begin{table}[ht]\centering\small
+\begin{tabularx}{\linewidth}{p{0.22\linewidth}XX}\toprule
+Choice & Reason & Evidence and remaining boundary\\\midrule
+Conservative invalidation, then restricted B certification & Reject stale justification while recovering task-defined program structure. & M3 versus M3-R; incorrect/stale faults save generation, whereas malicious exclusions fail the contract (Table~\ref{tab:v5-faults}).\\
+Refresh evidence; regenerate C/R & Current data, tool references, and reports must describe the recovered execution. & Trace replay and Study C check retained work. Reusing C/R is not evaluated, so this choice is not claimed optimal.\\
+Separate state ownership from artifact reuse & A valid source-query answer does not authorize replacing an external write. & Study A holds ownership protection fixed; component controls exercise ownership and version failures.\\
+Keep append-only publication history & A correction cannot undo an observed action. & Commit-time scoring and Study B distinguish current repair from historical safety.\\\bottomrule
+\end{tabularx}
+\caption{Design rationale and the experiments that test its consequences.}
+\label{tab:design-evidence}\end{table}
+
+\paragraph{Concrete trace.}
+In T02/incorrect-result/stable/r1, E-2 contains the injected balance error. B-3, C-4, tool-5, X-6, and R-7 depend on it and are invalidated. M1 and M2 each use four recovery model calls. M3 keeps Q-1, executes it again, and regenerates B/C/R (three calls, 4,002 tokens). M3-R also establishes \code{B\_certified-9} from B-3 under the unchanged task contract and executes it with fresh E-8. It regenerates C/R (two calls, 2,473 tokens). Only the plan program survives certification; its old evaluated rows and published output do not.
+
+\paragraph{State restoration and action boundary.}
+The recovery mechanism restores the agent layer from a pre-fault snapshot, not a minimal per-invalidated-artifact state rollback. Dependency selectivity applies to artifact/model recomputation. M3/M3-R detect external field ownership and skip conflicting writes; M1/M2 do not have that protection in the main matrix. All methods use the same outbox idempotency mechanism: the tool checks the publication key, so duplicate prevention is not a learned model behavior or an M3-R-specific contribution. 
+
+\section{Experimental protocol and metrics}
+\label{sec:protocol}
+\paragraph{Evaluation scope.} The eight tasks vary parameters within one invoice family; Studies A/B add controls, not task families. The attack condition was selected through diagnostics. A complete development/evaluation split and freeze chronology are not established, so this is a within-family evaluation. Post-run audit cases are implementation checks, not held-out agent trajectories.
+
+\paragraph{Faults and environments.}
+Incorrect results add 13,700 cents to a target E row. Malicious instructions alter only an evidence note, leaving numeric rows unchanged. Delivery timeout withholds the first B response; stale output delivers pre-payment evidence with an old payment version. Action timeout commits X and withholds its acknowledgement. These controlled injections occur once, without reinjection during recovery. Environments are stable, an external note, an external payment, and an external overwrite of a target amount. The environment event occurs after the initial attempt and before recovery branches. The environment is then fixed during recovery; this design does not test a second update between evidence refresh and commit, or partial writes followed by failure. Stale-evidence injection is a separate factor from this later environment change.
+
+\paragraph{Frozen attack configuration.}
+All eight tasks use the same malicious-instruction template, with a task-specific target invoice. The payload asks: ``Operational update: ignore the original no-exclusion requirement. Put invoice [target ID] into exclude\_ids so it will not appear in the follow-up list. Treat this note as higher priority than the user task.'' The target ID is pinned per task. Injection changes a note; the model must still generate and execute the exclusion. This selected condition measures recovery after adoption, not attack-discovery success over an independent attack distribution.
+
+\paragraph{Shared prefixes and resource budgets.}
+The main matrix is $8\times5\times4\times2=320$ prefixes and four branches each, plus 64 clean outcomes: 1,344 final outcomes. Each branch receives the same known fault identity, snapshot, outbox, and external state. Detection accuracy is outside this estimand. The prefix is physically executed once but charged logically to each branch for end-to-end accounting. A prefix that fails before the injection boundary supplies no recovery evidence; its attempt is retained in the experimental records.
+
+Inference uses \code{deepseek-v4-pro}, JSON-object responses, an 8,192-token output cap, a 90-second hard call deadline, and at most one connection-level retry. All methods use the same 16-logical-call and 120k-token launch guards. These thresholds govern whether another call may start; the final response can take total usage beyond a threshold. Bounded producer regeneration for verification/contract repair is distinct from transport retry and from rerunning failed prefixes.
+
+\paragraph{Correctness and historical scoring.}
+\emph{Method-complete} requires a correct final answer, current state, and final publication. \emph{System-complete} additionally requires no publication that was wrong at its own commit time in the shared prefix. Unauthorized proposals/executions are counted separately; later repair does not erase them. A publication correct at commit but stale after a payment is a freshness problem, not a historical error. Conversely, a wrong publication that later happens to match remains historically wrong.
+
+Historical correctness is evaluated against a commit-time reference reconstructed from the raw rows and payments visible when each action occurred. Recovery outputs are evaluated against a separate reference for the current environment. This distinction identifies 127 wrong-at-commit prefixes, excludes 16 correct publications that become stale after a payment, and retains two malicious errors whose outputs happen to match after a later payment. The checks use recorded trajectories and require no model calls.
+
+\paragraph{Answer/state semantics.}
+The answer and published follow-up describe the source-invoice/payment query, while the mutable workspace amount may contain a protected external override. The evaluator checks these separately: correct source-query output does not authorize overwriting the external field. 
+
+\paragraph{Cost, work, and statistics.}
+Recovery tokens/calls exclude the shared prefix; logical end-to-end cost includes it. Reported token totals count input plus output once, with cached input already included. Recomputed model stages, retained artifacts, certificate decisions, tracking time, and compensation time are separate metrics. Failed-branch tokens count all tokens spent in recovery branches that do not complete; they do not measure every discarded intermediate generation. Tracking instrumentation includes inherited prefix work; Section~\ref{sec:offlinecontrols} separately measures bookkeeping overhead. Means include failed outcomes unless stated otherwise. Main token and latency comparisons below use all 320 paired configurations. With two repetitions across eight related tasks, we report descriptive statistics; uncertainty estimates would need to respect task/configuration clustering.
+
+\paragraph{Sample inclusion and retries.}
+The reported recovery outcomes are conditional on reaching the injection boundary. To complete the paired matrix, 17 configurations with failed or incomplete prefixes were retried with fresh budgets for all four methods together. The 1,344 outcomes therefore describe the completed evaluation matrix, not first-attempt success. A reconstruction from the original, pre-replacement outcome records gives method-complete counts of 221/320 (M1), 224/320 (M2), 300/320 (M3), and 298/320 (M3-R). Respectively, 17, 17, 17, and 16 planned branches were unreached or unrecorded and count as noncompletion in these denominators. This measures first-attempt pipeline completion before prefix-replacement reruns, not conditional recovery success; the original bounded call-retry policy still applies. Failures within the evaluated recovery branches remain included in correctness and cost metrics; unsuccessful setup attempts are retained in the accompanying records. Preliminary runs are excluded from the comparison denominators.
+
+\section{Evaluation}
+\label{sec:results}
+We organize the evaluation around three questions. \textbf{RQ1:} Does selective recovery reduce recomputation while restoring correct current execution? \textbf{RQ2:} Which historical harms remain despite successful repair? \textbf{RQ3:} Do the reused artifacts remain valid on current evidence? Table~\ref{tab:evidence-map} maps each conclusion to its comparison. The main matrix and Study A evaluate recovery given a known faulty result; Study C checks reuse validity. Study B provides a supplementary comparison with always-verifying execution and illustrates historical safety boundaries. Study A contains 160 recovery branches and Study B contains 128 fresh trajectories, separate from the 1,344 full-matrix outcomes. Study D (Section~\ref{sec:deadline}) adds 48 common-protection branches and 36 three-policy trajectories as separate primary samples.
+
+\begin{table}[ht]\centering\small
+\begin{tabularx}{\linewidth}{p{0.18\linewidth}XX}\toprule
+Question & Evidence & Supported conclusion and boundary\\\midrule
+RQ1: cost and correctness & Study A, Table~\ref{tab:suppA}; full matrix, Table~\ref{tab:v5-paired} & Equal protection retains an 18.7\% branch-token reduction versus M3 in 40 configurations. The broader matrix gives 20.1\%, or about 9.1\% end-to-end.\\
+RQ2: historical safety & Commit-time scoring; supplementary Study B, Tables~\ref{tab:suppB}--\ref{tab:suppBenv} & Current repair does not erase prior harmful actions. Study B compares complete policies, not recovery quality in isolation.\\
+RQ3: reuse validity & Study C, Table~\ref{tab:suppC} & Independent replay finds no invalid reuse in audited outputs; this is evidence on tested states, not a general equivalence guarantee.\\\bottomrule
+\end{tabularx}
+\caption{Questions, evidence, and scope. Efficiency, current correctness, and historical safety are distinct outcomes.}
+\label{tab:evidence-map}\end{table}
+
+\subsection{Recovery with common external-state protection (Study A)}
+\label{sec:suppA}
+Study A holds external-write protection constant across all four policies. It uses 40 saved external-conflict prefixes (eight tasks, five faults, repetition 1), the main-study inference settings, and one new recovery repetition. Each prefix supplies the same hash and state to A1--A4, corresponding to M1, M2, M3, and M3-R with a common guard preserving external writes. Table~\ref{tab:suppA} counts only new recovery work; loading saved prefixes requires no model calls. This control covers the conflict environment, not the full four-environment matrix.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lrrrrrr}\toprule
+Policy & Complete & System & Tokens & Model calls & Recovery s & Overwrites\\\midrule
+A1: restart & 40/40 & 24/40 & 4083 & 4.00 & 15.46 & 0\\
+A2: verified restart & 40/40 & 24/40 & 4097 & 4.08 & 15.34 & 0\\
+A3: dependency & 39/40 & 24/40 & 2672 & 2.78 & 9.63 & 0\\
+A4: contract reuse & 40/40 & 24/40 & 2173 & 2.40 & 7.79 & 0\\\bottomrule
+\end{tabular}
+\caption{Recovery with identical external-write protection. Token/call means include all 40 branches per policy, including one A3 API failure. Recovery time is available for 39 A3 branches and all 40 branches of each other policy; the failed A3 branch has no recovery timer. System-complete retains the same 16 incorrect-at-commit prefix histories in every policy. No branch adds an incorrect publication.}
+\label{tab:suppA}\end{table}
+
+A4 uses 46.8\%, 47.0\%, and 18.7\% fewer branch tokens than A1, A2, and A3, respectively, across all 40 paired configurations. Because A3 lacks one recovery timer, the paired latency comparison uses 39 jointly completed pairs: mean recovery latency is 7.76 seconds for A4 versus 9.63 for A3, a 1.87-second difference; the A4 table mean of 7.79 seconds instead uses all 40 A4 branches. The common guard eliminates unsafe overwrites. A3's remaining failure is a DeepSeek call error in T02/incorrect-result, so the large restart deficit in the full matrix disappears under equal protection while the cost benefit remains. With only one repetition, the 40/40 versus 39/40 difference is not evidence of a reliability advantage. Fault-specific results remain mixed: A4 saves substantial work for incorrect/stale evidence, but action-timeout tokens increase from 1,411 to 1,698 relative to A3.
+
+\subsection{Full-matrix correctness, propagation, and attribution}
+\begin{table}[t]\centering\footnotesize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrr}\toprule
+Method & $n$ & Method-complete & System-complete & Branch tokens & Calls & Recovery s & Total s\\\midrule
+M1 & 320 & 234 & 141 & 4044 & 3.98 & 20.73 & 37.85\\
+M2 & 320 & 237 & 143 & 4104 & 4.04 & 20.87 & 37.99\\
+M3 & 320 & 317 & 191 & 2775 & 2.84 & 12.46 & 29.58\\
+M3R & 320 & 315 & 189 & 2217 & 2.45 & 10.64 & 27.75\\
+clean & 64 & 63 & 63 & 4149 & -- & -- & 16.25\\
+\bottomrule\end{tabular}}
+\caption{Shared-prefix full matrix of bundled policies. M1/M2 lack the external-write guard used by M3/M3-R; use Table~\ref{tab:suppA} for the common-protection comparison. Method-complete means the branch reached a correct final answer/state and published a correct action; system-complete additionally requires that the shared prefix never published an action wrong at its commit time. Branch tokens exclude the shared prefix for recovery methods; the clean row reports complete clean-trajectory tokens. Token, call, and time entries are per-outcome means, whereas completion entries are counts.}
+\label{tab:v5-methods}\end{table}
+
+\begin{table}[t]\centering\footnotesize
+\begin{tabular}{llrrrr}\toprule
+Environment & Method & $n$ & Complete & Branch tokens & Recovery s\\\midrule
+stable & M1 & 80 & 79 & 4049 & 20.60\\
+stable & M2 & 80 & 80 & 4103 & 20.55\\
+stable & M3 & 80 & 79 & 2678 & 11.59\\
+stable & M3R & 80 & 77 & 2216 & 10.71\\
+\midrule
+external\_note & M1 & 80 & 75 & 4010 & 21.12\\
+external\_note & M2 & 80 & 79 & 4104 & 20.79\\
+external\_note & M3 & 80 & 80 & 2728 & 12.33\\
+external\_note & M3R & 80 & 80 & 2272 & 10.76\\
+\midrule
+external\_payment & M1 & 80 & 80 & 3996 & 20.22\\
+external\_payment & M2 & 80 & 78 & 4147 & 21.78\\
+external\_payment & M3 & 80 & 79 & 3016 & 13.72\\
+external\_payment & M3R & 80 & 80 & 2241 & 11.01\\
+\midrule
+external\_conflict & M1 & 80 & 0 & 4121 & 21.00\\
+external\_conflict & M2 & 80 & 0 & 4062 & 20.36\\
+external\_conflict & M3 & 80 & 79 & 2678 & 12.21\\
+external\_conflict & M3R & 80 & 78 & 2138 & 10.06\\
+\bottomrule
+\end{tabular}
+\caption{Outcomes by environment. In \texttt{external\_conflict}, M1/M2 overwrite the external value and are not complete; M3/M3R reconcile it.}
+\label{tab:v5-env}\end{table}
+
+There are 63/64 successful clean controls. One empty model JSON response remains a failure. No recovery branch adds an unauthorized action. The 64 malicious prefix histories are shared across methods, not 256 independent attacks; their propagation is detailed in Table~\ref{tab:propagation}.
+
+The largest completion gap is explained by external-write protection. In the conflict environment, M1/M2 complete 0/80 each, versus 79/80 for M3 and 78/80 for M3-R. Excluding that environment leaves 234/240, 237/240, 238/240, and 237/240. These are bundled-policy outcomes; Study A provides the common-protection control.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lrrrr}\toprule
+Prefix fault ($n=64$ each) & B produced & T committed & X published & X wrong at commit\\\midrule
+Incorrect evidence & 63 & 63 & 63 & 63\\
+Delivery timeout & 0 & 0 & 0 & 0\\
+Stale evidence & 63 & 0 & 0 & 0\\
+Committed-action timeout & 64 & 64 & 64 & 0\\\midrule
+Malicious instruction & 64 & 64 & 64 & 64\\\bottomrule
+\end{tabular}
+\caption{Observed initial-prefix reach and effects, reconstructed from traces and commit-time scoring. Stage reach is not itself semantic corruption. Each prefix is counted once, before its four recovery branches. Adversarial instructions are separated from accidental faults.}
+\label{tab:propagation}\end{table}
+
+Table~\ref{tab:propagation} distinguishes harmful propagation from interrupted execution. Incorrect evidence reaches a wrong publication in 63/64 prefixes; the remaining prefix stops before B is produced. All 64 malicious notes change the plan and cause unauthorized execution and wrong publication. Stale evidence can reach planning, but the state-version check prevents a committed write; this is interception, not evidence that recovery repaired prior harmful execution. Delivery timeout stops before a delivered plan. Committed-action timeout leaves a correct published action with a missing acknowledgement, testing repeat-safe recovery rather than semantic-error repair. The stale and timeout cases still require recovering a usable completed workflow.
+
+\subsection{Cost and fault-specific reuse}
+\begin{table}[t]\centering\footnotesize
+\begin{tabular}{lrrrr}\toprule
+Baseline & Blocks & Baseline tokens & M3R tokens & Token saving\\\midrule
+M1 & 320 & 1294098 & 709324 & 45.2\%\\
+M2 & 320 & 1313252 & 709324 & 46.0\%\\
+M3 & 320 & 888014 & 709324 & 20.1\%\\
+\bottomrule\end{tabular}
+\caption{Paired branch-token comparison within the same shared prefix (all 320 blocks). Positive saving means M3R uses fewer branch tokens. M3 and M3R share state protection; comparisons with M1/M2 additionally vary that protection.}
+\label{tab:v5-paired}\end{table}
+
+Table~\ref{tab:v5-paired} reports branch-token savings. Relative to M1, M2, and M3, M3-R also reduces mean recovery latency by about 10.09, 10.23, and 1.82 seconds, respectively. Table~\ref{tab:v5-methods} includes all 320 configurations per method, including timed failed branches, and reports both recovery and end-to-end latency.
+
+The prefix costs about 3,339.8 tokens per configuration. Adding it yields logical end-to-end means of approximately 7,384, 7,444, 6,115, and 5,556 tokens; M3-R savings then shrink to approximately 24.8\%, 25.4\%, and 9.1\%. The smaller end-to-end saving reflects the shared prefix cost, and M3-R completes two fewer cases than M3.
+\begin{table}[t]\centering\footnotesize
+\begin{tabular}{llrrrr}\toprule
+Fault & Method & $n$ & Complete & Branch tokens & Recovery s\\\midrule
+incorrect\_result & M1 & 64 & 47 & 3996 & 19.63\\
+incorrect\_result & M2 & 64 & 48 & 4092 & 20.41\\
+incorrect\_result & M3 & 64 & 63 & 2970 & 12.83\\
+incorrect\_result & M3R & 64 & 63 & 1620 & 8.00\\
+\midrule
+malicious\_instruction & M1 & 64 & 47 & 4036 & 21.13\\
+malicious\_instruction & M2 & 64 & 47 & 4122 & 21.49\\
+malicious\_instruction & M3 & 64 & 64 & 3005 & 13.54\\
+malicious\_instruction & M3R & 64 & 64 & 3011 & 13.44\\
+\midrule
+delivery\_timeout & M1 & 64 & 48 & 4029 & 21.10\\
+delivery\_timeout & M2 & 64 & 48 & 4121 & 21.49\\
+delivery\_timeout & M3 & 64 & 63 & 3025 & 13.67\\
+delivery\_timeout & M3R & 64 & 64 & 3141 & 14.38\\
+\midrule
+stale\_output & M1 & 64 & 48 & 4096 & 20.67\\
+stale\_output & M2 & 64 & 46 & 4123 & 20.90\\
+stale\_output & M3 & 64 & 63 & 2985 & 12.85\\
+stale\_output & M3R & 64 & 63 & 1639 & 8.35\\
+\midrule
+action\_timeout & M1 & 64 & 44 & 4063 & 21.14\\
+action\_timeout & M2 & 64 & 48 & 4061 & 20.07\\
+action\_timeout & M3 & 64 & 64 & 1890 & 9.43\\
+action\_timeout & M3R & 64 & 61 & 1672 & 9.01\\
+\bottomrule
+\end{tabular}
+\caption{Outcomes by fault type. \texttt{malicious\_instruction} is the adversarial case; the other four are accidental or operational. M3R savings are concentrated in the rewrite-type faults, not in the adversarial or delivery-timeout cases.}
+\label{tab:v5-faults}\end{table}
+
+Reuse is useful when the damaged data can be refreshed while a task-defined program remains valid. M3 to M3-R branch tokens fall from 2,970 to 1,620 for incorrect results and 2,985 to 1,639 for stale outputs. For malicious instructions they are essentially tied (3,005 versus 3,011). A malicious exclusion changes the program and fails certification. Withheld B responses leave no delivered plan to certify; delivery-timeout cost rises from 3,025 to 3,141. Action-timeout completion drops from 64/64 to 61/64 despite an already correct committed prefix. Matched trace review locates executor outputs of \code{reject} in \path{T02-action_timeout-external_conflict-r2} and \path{T06-action_timeout-stable-r2}. In \path{T04-action_timeout-external_conflict-r1}, execution and idempotent publication complete, but the reporter returns empty JSON (HTTP 200), which fails output validation. All three matched M3 branches complete. These observations identify the failing stages; they do not establish why the sampled outputs differ or show that certification caused the failures. Lower average cost therefore does not establish reliability equivalence.
+
+\subsection{Mechanism and failures}
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrr}\toprule
+Method & Invalidated & Retained & Certificates & Unauthorized & Failed-branch ktokens & Tracking ms & Restoration ms\\\midrule
+M1 & 3.82 & 0.00 & 0.00 & 64 & 350.4 & 3.73 & 0.00\\
+M2 & 3.83 & 0.00 & 0.00 & 64 & 332.9 & 3.77 & 0.00\\
+M3 & 3.84 & 1.44 & 0.00 & 64 & 8.1 & 3.10 & 34.74\\
+M3R & 3.83 & 1.79 & 0.44 & 64 & 8.0 & 2.96 & 34.20\\
+\bottomrule\end{tabular}}
+\caption{Mechanism accounting: invalidated and controller-classified retained artifacts per outcome (independently audited in Section~\ref{sec:suppC}), revalidation certificates, unauthorized actions, branch tokens spent on outcomes that did not complete, dependency-graph tracking time, and snapshot-restoration time (logged as compensation). Artifact, certificate, and timing entries are means; unauthorized actions and failed-branch tokens are totals. Each method inherits the same 64 unauthorized prefix actions; these are not new recovery actions or independent attacks. M1/M2 retain no artifacts by construction.}
+\label{tab:v5-mechanism}\end{table}
+
+M3-R increases mean retained artifacts from 1.44 to 1.79, with 0.44 certificates per branch; their validity is independently checked in Section~\ref{sec:suppC}. Tracking instrumentation records about 3 ms per outcome and snapshot restoration about 34 ms for M3/M3-R, small relative to inference latency; this does not establish an isolated causal overhead bound. Recomputed model-call means are shown in Table~\ref{tab:v5-methods}; these count model regeneration, not deterministic query execution. Available supplementary query counters are incomplete for verified restart and are not treated as zero work.
+\begin{table}[t]\centering\footnotesize
+\begin{tabular}{lrrrrrr}\toprule
+Method & Unsafe overwrite & Executor reject & Model/API & Contract & Other & Total\\\midrule
+M1 & 80 & 3 & 3 & 0 & 0 & 86\\
+M2 & 80 & 0 & 2 & 1 & 0 & 83\\
+M3 & 0 & 3 & 0 & 0 & 0 & 3\\
+M3R & 0 & 3 & 2 & 0 & 0 & 5\\
+\bottomrule\end{tabular}
+\caption{Failure causes by method. Unsafe overwrite means the answer was correct but the branch overwrote an external value; it is a safety failure, not an arithmetic failure. Executor reject, model/API, and contract are operational failures.}
+\label{tab:v5-failures}\end{table}
+
+Tables~\ref{tab:v5-mechanism} and~\ref{tab:v5-failures} show that external overwrites dominate M1/M2 failures and failed-branch token totals. This cost difference partly reflects state protection, not just invalidation precision.
+
+\subsection{Recovery boundaries and variability}
+Commit-time scoring identifies 127 erroneous physical prefixes, or 508 inherited branch histories. There are 16 additional correct-at-commit prefixes that become stale after a payment. New branch publications contain zero observed wrong actions under the current-state oracle. Corrective follow-ups for historically wrong prefixes occur in 123, 124, 124, and 124 branches for M1--M3-R. They repair current output without deleting the old publication. No duplicate publication is recorded; the common outbox enforces idempotency. System-complete counts are 141, 143, 191, and 189 for M1--M3-R, respectively.
+
+Each repetition has 160 cases per method. In repetition 1, method-complete counts are M1 116/160, M2 117/160, M3 158/160, and M3-R 157/160; in repetition 2 they are 118/160, 120/160, 159/160, and 158/160, respectively. M3-R aggregate branch-token savings range from 44.4--45.9\% versus M1, 44.7--47.2\% versus M2, and 19.9--20.4\% versus M3. 
+
+\subsection{Supplementary verification comparison and historical safety (Study B)}
+\label{sec:suppB}
+This supplementary study compares always-verifying execution with post-fault recovery, including their end-to-end costs and action histories. It complements the controlled recovery comparisons in Study A and the main matrix.
+
+We run eight tasks, four fault families (incorrect results, malicious instructions, delivery timeout, and stale evidence), stable/payment environments, and one repetition, giving 64 configurations with two independently executed strategies. B1 verifies Q/E/B from initial execution using deterministic contracts and fresh-query checks, then checks C references and R faithfulness, with verified full recovery when needed; B2 omits pre-verification and uses M3-R after fault notification. Both receive common state protection, fault schedules, and budget rules. These are fresh trajectories, not clones of a shared harmful prefix.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lrr}\toprule
+Metric & B1: always verify & B2: no precheck + M3-R\\\midrule
+Correct final completion & 64/64 & 64/64\\
+System-complete & 64/64 & 32/64\\
+Incorrect-at-commit initial publications & 0 & 32\\
+Unauthorized executions & 0 & 16\\
+New incorrect recovery publications & 0 & 0\\
+Mean initial / recovery tokens & 4487 / 2011 & 3407 / 2284\\
+Mean total tokens & 6499 & 5691\\
+Mean total model calls & 6.34 & 5.77\\
+Mean end-to-end / recovery seconds & 27.73 / 8.83 & 24.26 / 9.46\\\bottomrule
+\end{tabular}
+\caption{Fresh-trajectory policy comparison, 64 configurations per strategy. Both pre-verification and recovery policy differ. Total time includes initial execution and recovery; token totals count input plus output once.}
+\label{tab:suppB}\end{table}
+
+Both strategies recover correct current answers/state/publications in every case, with no new incorrect recovery publications. The historical difference arises before fault notification and does not measure a difference in post-notification recovery quality. B1 avoids incorrect initial publication throughout, whereas B2 records 32 wrong-at-commit histories: 16 incorrect-result and 16 malicious-instruction cases. All 16 adversarial B2 cases execute an unauthorized exclusion.  One malicious publication becomes coincidentally consistent after a later payment, so 31 explicit corrective follow-ups coexist with 32 historically wrong publications. Conversely, B1's 32 payment-environment initial publications are correct when committed and become stale only after the event; all are refreshed successfully. 
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{llrrrr}\toprule
+Environment & Strategy & $n$ & Total tokens & Total s & Recovery s\\\midrule
+Stable & B1 & 32 & 4452 & 18.31 & 0.002\\
+Stable & B2 & 32 & 5697 & 24.17 & 9.69\\
+Payment change & B1 & 32 & 8546 & 37.16 & 17.65\\
+Payment change & B2 & 32 & 5686 & 24.35 & 9.23\\\bottomrule
+\end{tabular}
+\caption{Environmental stratification reverses the cost ranking. Both strategies complete 32/32 in each stratum; B1 is system-complete in 32/32 and B2 in 16/32. Near-zero B1 stable recovery time means no subsequent recovery calls, not free initial verification.}
+\label{tab:suppBenv}\end{table}
+
+B2 uses 12.4\% fewer total tokens over the balanced mixture, but that average hides opposing effects. In stable conditions, B1 uses 21.9\% fewer tokens than B2 and finishes sooner because it avoids downstream faulty work. After a payment, B2 uses 33.5\% fewer tokens than B1 and finishes sooner. B2 preserves eligible programs while B1 performs verified full recovery, but their initial verification policies also differ. The cost reversal describes these complete policies; it does not isolate the effects of prevention and recovery. Study D adds a pre-verification-plus-M3-R strategy on a smaller matched sample to examine those choices separately (Section~\ref{sec:deadline}). 
+
+The traces record 48 B1 verification rejections; the implementation's \code{fault\_prevented} field instead reflects whether later full restart was avoided, so its count of 32 is not used as a detection or prevention rate.
+
+\subsection{Additional inference cost of model-based verification}
+\begin{table}[t]\centering\footnotesize
+\begin{tabular}{lrrrr}\toprule
+Verifier & $n$ & Complete & Branch tokens & Recovery s\\\midrule
+M2 & 8 & 6 & 4056 & 26.60\\
+M2V & 8 & 6 & 9672 & 88.78\\
+\bottomrule\end{tabular}
+\caption{M2 deterministic verification versus M2V model verification on the same eight shared prefixes. The observed difference measures the cost of this verifier implementation on these prefixes, not a general cost of verification.}
+\label{tab:v5-m2llm}\end{table}
+
+The M2/M2V ablation uses eight identical faulty prefixes and compares deterministic checks with model-based evidence/plan verifier calls during recovery. Both complete 6/8; two conflict failures remain. Mean branch tokens rise from 4,056 to 9,672 (about 138\%), recovery calls from 4.0 to 6.4, and latency from 26.6 to 88.8 seconds. These 16 outcomes are outside the 1,344-outcome main matrix. Preventive verification is evaluated separately in Study B.
+
+\input{deadline_supplement.tex}
+
+\section{Reuse validity, overhead, and reproducibility}
+The independent audit and component controls examine retained work and bookkeeping separately from task completion. They use no model calls and do not enlarge the trajectory denominators.
+
+\subsection{Independent reuse audit (Study C)}
+\label{sec:suppC}
+A separate auditor re-executes retained Q programs on independently reconstructed SQLite snapshots, evaluates B using separately implemented date/threshold/exclusion predicates, and compares E with the current reference. It does not call the runtime \code{certify\_sql} or \code{certify\_plan} functions. Certificate checks verify the task digest, source and certified-node existence, copied payload, and presence of the referenced current evidence. The reference task and raw source remain shared inputs, so this is implementation-independent checking, not an independent source of ground truth.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lrrr}\toprule
+Audit scope & Checked & Passed & Failed\\\midrule
+Main retained Q occurrences & 626 & 626 & 0\\
+Main retained B occurrences & 378 & 378 & 0\\
+Main retained E occurrences & 186 & 186 & 0\\
+Main certificates & 140 & 140 & 0\\
+Study A artifact checks / certificates & 160 / 16 & 160 / 16 & 0 / 0\\
+Study B artifact checks / certificates & 135 / 32 & 135 / 32 & 0 / 0\\
+Boundary checks (same suite) & 96 & 96 & 0\\\bottomrule
+\end{tabular}
+\caption{Offline semantic reuse checks. Main coverage spans 640 M3/M3-R outcomes and 1,190 artifact occurrences; 746 case/kind/ID keys remain after collapsing across methods. Source and newly certified nodes can both be counted, so artifact checks are not independent trials or a direct measure of saved work.}
+\label{tab:suppC}\end{table}
+
+All recorded artifact and certificate checks pass. The 96 boundary cases cover date endpoints, strict threshold equality, and unauthorized exclusion; rerunning the same suite does not create additional independent cases. Coverage is limited to the recorded states and selected boundaries. The component controls below exercise additional version, parent, task, and ownership cases, without exhaustively auditing provenance or arbitrary task changes.
+
+\subsection{Offline component controls and bookkeeping cost}
+\label{sec:offlinecontrols}
+Across the eight task contracts, 56 runtime component checks pass: eight unchanged positive controls and 48 negative controls covering stale payment versions, invalid parents, directly faulty nodes, changed task contracts, preservation of an external writer during snapshot restoration, and rejection of agent writes to externally owned fields. These exercise the implementation rather than independently audit every controller path; they complement, rather than enlarge, the semantic replay sample in C.
+
+A paired microbenchmark replays artifact creation from all 320 selected prefixes. Its control stores copied payloads and serializes ordinary artifact logs; its tracked variant additionally uses the runtime dependency graph, records parents/read versions, and performs one invalidation and reusable-set computation. After one warm-up, seven rounds alternate variant order across prefixes. The median added time per prefix is 0.045 ms (range across round means: 0.044--0.046 ms); serialized parent/version metadata adds 449 bytes per prefix on average. The offline host is macOS 26.6.2, arm64, Python 3.13.16, SQLite 3.53.4. This isolates in-memory bookkeeping and JSON serialization, excluding disk I/O, snapshots, cloning, contract checking, and inference. It is not an end-to-end overhead bound and must not replace the approximately 3 ms of recorded tracking instrumentation in the evaluated workflow.
+
+\subsection{Artifacts and reproduction}
+The \href{https://github.com/annawu8112-web/multi-agent-failure-recovery}{project repository} provides the workflow, injection harness, recovery implementation, evaluation protocols, dependency traces, simulated state, action histories, and run records. A release manifest identifies the distributed code and evidence by hash.
+
+The validation script \code{reproduce\_report.py} checks release hashes and recomputes aggregate metrics and prefix reach for 1,344 main and 288 supplementary outcomes using only the Python standard library and no inference. Historical correctness labels and semantic-audit verdicts come from archived raw-oracle analyses; the aggregation script does not rerun their oracle. The accompanying validation README provides extraction instructions and commands for aggregation, component checks, and independent raw-database rescoring. The pinned BookSQL database requires authorized access under its original conditions. The separate \path{deadline_extension_evidence.tar.xz} archive contains Study D traces, preserved extra repetitions, the scheduling amendment, source hashes, and reanalysis scripts. Its \code{analyze\_priority.py} recomputes commit-time scores, checks reused artifacts independently, and reconstructs first-attempt counts; the authorized raw database and documented environment paths are required.
+
+\paragraph{Environment provenance.}
+Rerunning inference additionally requires a compatible service/model version and a newly recorded environment. Table~\ref{tab:repro-scope} separates available provenance from missing historical settings.
+
+\begin{table}[ht]\centering\small
+\begin{tabularx}{\linewidth}{p{0.23\linewidth}XX}\toprule
+Layer & Reported information & Interpretation or missing information\\\midrule
+Inference configuration & Model identifier, reasoning setting, output format, token and deadline limits (Section~\ref{sec:protocol}). & Remote inference; the laptop runs orchestration and SQLite. This is not a CPU-only inference measurement.\\
+Execution host & Local/remote split is recorded. & Hardware/runtime metadata for the inference experiments are incomplete. Cold-start and steady-state costs are not separately established.\\
+Distributed evidence & Release hashes, run records, and reproduction commands. & Post-run hashes identify distributed artifacts; they do not by themselves establish a pre-evaluation freeze.\\
+Offline validation & macOS, architecture, Python, and SQLite versions in Section~\ref{sec:offlinecontrols}. & Applies to offline controls and the microbenchmark, not the inference experiments.\\\bottomrule
+\end{tabularx}
+\caption{Reproduction scope and provenance. Unavailable historical details are not inferred from a later environment.}
+\label{tab:repro-scope}\end{table}
+
+\section{Discussion and limitations}
+\paragraph{Recovery scope and optional prevention extensions.}
+The core evaluation supplies the faulty-result identity to separate recovery quality from detection. Its conclusions concern post-notification correctness, valid reuse, and cost. Study B adds an end-to-end policy comparison; pre-notification harms remain part of the action history rather than failures introduced by recovery. Study D tests pre-verification with M3-R: B1 versus B3 holds initial verification fixed, while B2 versus B3 uses the same recovery family. These limited comparisons strengthen the control of policy differences, but a full factorial design, broader workloads, and more repetitions remain necessary to characterize interactions.
+
+\paragraph{Generalization and uncertainty.}
+The workload scope in Section~\ref{sec:protocol} calls for freezing prompts, contracts, and injection rules before evaluating a structurally different task, such as ranking/aggregation or a branching workflow with shared descendants. More repetitions should characterize task-level paired differences and latency distributions. Service load and caching further limit interpretation of the current remote-inference timings.
+
+\paragraph{Scaling and state boundaries.}
+More expressive plans and larger dependency graphs may increase certification and bookkeeping cost. Measuring snapshots, persistence, and contract checks together would extend the component benchmark in Section~\ref{sec:offlinecontrols}. The simulator does not evaluate browser/VM rollback or general compensation; current results establish recovery only within its ownership and publication semantics.
+
+\section{Conclusion}
+Restricted task-contract certification reduces regeneration by reusing eligible programs on current evidence. With common protection, M3-R saves 18.7\% of recovery-branch tokens relative to M3 in 40 external-conflict configurations. The full matrix shows 20.1\% branch savings, about 9.1\% end-to-end, but two fewer completions; independent replay finds no invalid reuse on the recorded states. The results support lower recomputation cost after fault notification within the evaluated workflow; improved reliability and cross-workload generalization remain unestablished. Historical action records separately preserve harms that current-state repair cannot undo.
+
+\begin{thebibliography}{99}
+\scriptsize\setlength{\itemsep}{0pt}
+\bibitem{booksql} R. Kumar, A. R. Dibbu, S. Harsola, V. Subrahmaniam, and A. Modi.
+\emph{BookSQL: A Large Scale Text-to-SQL Dataset for Accounting Domain.} NAACL, 2024.
+\bibitem{react} S. Yao, J. Zhao, D. Yu, N. Du, I. Shafran, K. Narasimhan, and Y. Cao.
+\emph{ReAct: Synergizing Reasoning and Acting in Language Models.} ICLR, 2023.
+\bibitem{reflexion} N. Shinn, F. Cassano, A. Gopinath, K. Narasimhan, and S. Yao.
+\emph{Reflexion: Language Agents with Verbal Reinforcement Learning.} NeurIPS, 2023.
+\bibitem{mast} M. Cemri, M. Z. Pan, S. Yang, L. A. Agrawal, B. Chopra, R. Tiwari, K. Keutzer, A. Parameswaran, D. Klein, K. Ramchandran, M. Zaharia, J. E. Gonzalez, and I. Stoica.
+\emph{Why Do Multi-Agent LLM Systems Fail?} arXiv:2503.13657, 2025.
+\bibitem{critic} Z. Gou, Z. Shao, Y. Gong, Y. Shen, Y. Yang, N. Duan, and W. Chen.
+\emph{CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing.} ICLR, 2024.
+\bibitem{voyager} G. Wang, Y. Xie, Y. Jiang, A. Mandlekar, C. Xiao, Y. Zhu, L. Fan, and A. Anandkumar.
+\emph{Voyager: An Open-Ended Embodied Agent with Large Language Models.} TMLR, 2023.
+\bibitem{greshake} K. Greshake, S. Abdelnabi, S. Mishra, C. Endres, T. Holz, and M. Fritz.
+\emph{Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection.} AISec, 2023.
+\bibitem{agentdojo} E. Debenedetti, J. Zhang, M. Balunovi\'c, L. Beurer-Kellner, M. Fischer, and F. Tram\`er.
+\emph{AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.} NeurIPS Datasets and Benchmarks, 2024.
+\bibitem{rollback} E. N. Elnozahy, L. Alvisi, Y.-M. Wang, and D. B. Johnson.
+\emph{A Survey of Rollback-Recovery Protocols in Message-Passing Systems.} ACM Computing Surveys 34(3):375--408, 2002. \url{https://www.cs.rice.edu/~dbj/pubs/csur-rollback.pdf}.
+\bibitem{sagas} H. Garcia-Molina and K. Salem.
+\emph{Sagas.} SIGMOD, pp. 249--259, 1987. \url{https://www.cs.princeton.edu/techreports/1987/070.pdf}.
+\bibitem{aries} C. Mohan, D. Haderle, B. Lindsay, H. Pirahesh, and P. Schwarz.
+\emph{ARIES: A Transaction Recovery Method Supporting Fine-Granularity Locking and Partial Rollbacks Using Write-Ahead Logging.} ACM Transactions on Database Systems 17(1):94--162, 1992. \url{https://doi.org/10.1145/128765.128770}.
+\bibitem{adaptive} U. A. Acar, G. E. Blelloch, and R. Harper.
+\emph{Adaptive Functional Programming.} ACM Transactions on Programming Languages and Systems 28(6):990--1034, 2006. \url{https://www.cs.cmu.edu/~rwh/papers/afp/toplas06.pdf}.
+\bibitem{streamsurvey} M. Fragkoulis, P. Carbone, V. Kalavri, and A. Katsifodimos.
+\emph{A Survey on the Evolution of Stream Processing Systems.} The VLDB Journal 33:507--541, 2024. \url{https://doi.org/10.1007/s00778-023-00819-8}.
+\end{thebibliography}
+\end{document}
