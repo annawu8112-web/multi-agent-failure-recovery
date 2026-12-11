@@ -1,3 +1,49 @@
+# Failure propagation and recovery in multi-agent workflows
+
+CSE 291A Option 5 — Phase 1 propagation pilot and Phase 2 dependency-aware recovery.
+
+## Phase 2 submission snapshot — 10 December 2026
+
+- [Current combined report (PDF)](phase2_report.pdf) · [Overleaf-compatible LaTeX](phase2_report.tex)
+- [Phase 2 complete submission archive](phase2_submission.zip) (about 15.5 MB)
+- [Upload SHA-256 checksums](PHASE2_SHA256SUMS.txt)
+
+The archive contains **210 packaged files**, including source/protocols, documentation, report, reproduction scripts, and **36 nested result archives preserving 34,063 original files**: messages, API requests/responses, artifacts, dependency traces, simulated state, outbox actions, outcomes, usage and failed attempts. It retains the main run and all 17 replacement prefixes, both M2/M2V attempts, and corrected commit-time scoring. Compression is lossless; extraction requires several GB. Credentials and the gated source accounting database are excluded.
+
+From a downloaded/cloned repository:
+
+```bash
+mkdir phase2_submission
+unzip phase2_submission.zip -d phase2_submission
+cd phase2_submission
+python3 reproduce_phase2.py --extract --analyze
+```
+
+Python 3.10+ standard library with LZMA support is sufficient. This command uses no API key and launches no inference. The archive's `README.md` maps each teacher requirement to code/evidence, and `docs/PHASE2_REPRODUCTION.md` explains authorized data access, independent rescoring and optional paid replication. Main model: `deepseek-v4-pro`.
+
+### Current results and limits
+
+Phase 2 main coverage: **320 shared faulty prefixes × 4 methods + 64 clean controls = 1,344 final outcomes**. Eight tasks are parameter variants of one invoice family. Four required fault families are represented, with an additional committed-action timeout subtype. Clean success: 63/64.
+
+| Method | Recovery complete / 320 | Commit-time system-complete / 320 | Mean recovery tokens | Mean recovery seconds |
+|---|---:|---:|---:|---:|
+| M1 full restart | 234 | 141 | 4,044 | 20.73 |
+| M2 post-notification verified restart | 237 | 143 | 4,104 | 20.87 |
+| M3 dependency recovery | 317 | 191 | 2,775 | 12.46 |
+| M3-R contract reuse | 315 | 189 | 2,217 | 10.64 |
+
+M3-R saves 20.1% of branch tokens relative to M3 (about 9.1% end-to-end), with two fewer completions. Benefits are concentrated in incorrect/stale evidence. The raw completion gap against M1/M2 largely reflects unequal external-write protection: excluding conflict gives 234/240, 237/240, 238/240 and 237/240. Main M2 verifies after notification and does not measure prevention from the initial stage.
+
+Offline correction scores historical publications at commit time: **127** wrong prefixes, **16** correct-then-stale prefixes, and **2** historical errors masked by later payments. Original records are preserved; old post-event historical counts are superseded. All 64 malicious prefixes produced unauthorized execution, shared across the four methods rather than independent attacks per method. A corrected answer does not undo prior harm.
+
+All attempts and failures remain available. Final coverage is complete after retrying 17 prefixes; it is not a zero-failure history. One original invocation has unknown usage, so cost estimates are incomplete rather than guaranteed billing totals.
+
+**Pending supplemental integration:** A (160 planned common-state-guard branches), B (128 planned end-to-end always-verify/reactive-recovery trajectories), and C (independent offline reuse audit). Sections 8.1–8.3 of the report contain explicit placeholders. These planned outcomes are not counted as results. Exact historical Phase 2 host metadata and the final supplemental manifests remain to be added. The original root `report.tex` below remains the Phase 1 report.
+
+Upload validation: all 36 archive hashes and 165 source-file hashes checked; 34,063 records extracted; 1,344 final outcomes reproduced; 21 deterministic software tests passed. These checks are not additional model experiments.
+
+---
+
 # Failure propagation and recovery in multi-agent financial workflows
 
 Phase 1 implementation and formal experiment data for three audited BookSQL-derived tasks. The study compares no recovery, full restart and always verifying intermediate results. This repository contains **formal batches only**.
